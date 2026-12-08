@@ -1,0 +1,86 @@
+name: Lophius relationship reconstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'context-study/**'
+      - '.github/workflows/context-study.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lophius-context-study
+  cancel-in-progress: false
+jobs:
+  context:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - id: qwen-small
+            model: Qwen/Qwen2.5-0.5B-Instruct
+            revision: 7ae557604adf67be50417f59c2c2f167def9a775
+          - id: qwen-medium
+            model: Qwen/Qwen2.5-1.5B-Instruct
+            revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      RESEARCH_MODEL: ${{ matrix.model }}
+      RESEARCH_REVISION: ${{ matrix.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Lophius
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install lophius==1.0.0
+          python -m pip freeze > environment.txt
+      - name: Compare exact same dependency facts across presentation conditions
+        run: python context-study/run.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: context-${{ matrix.id }}
+          path: |
+            context-results/report.json
+            environment.txt
+          retention-days: 14
+  compare:
+    needs: context
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: context-*
+          path: inputs
+      - name: Compare missed and extraneous dependencies
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          files=list(pathlib.Path("inputs").rglob("report.json"))
+          assert len(files)==2
+          result=[]
+          for f in files:
+              d=json.loads(f.read_text()); rows=d["rows"]
+              assert len(rows)==64 and len({(r["case"],r["arm"]) for r in rows})==64
+              base={r["case"]:r for r in rows if r["arm"]=="plain"}
+              for s in d["summary"]:
+                  rr=[r for r in rows if r["arm"]==s["arm"]]
+                  result.append({"model":d["model"],"revision":d["revision"],**s,"exact_gains":sum(not base[r["case"]]["exact"] and r["exact"] for r in rr),"exact_losses":sum(base[r["case"]]["exact"] and not r["exact"] for r in rr),"missed_nodes":sum(len(r["missed"]) for r in rr),"extra_nodes":sum(len(r["extra"]) for r in rr)})
+          pathlib.Path("context-summary.json").write_text(json.dumps({"results":result,"limitations":"Synthetic paired experiment; no efficacy claim about ChatGPT. Format compliance and logical recovery are distinct outcomes."},indent=2))
+          for r in result: print(json.dumps(r))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: context-comparison
+          path: context-summary.json
+          retention-days: 14
