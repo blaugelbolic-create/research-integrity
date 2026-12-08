@@ -1,0 +1,35 @@
+name: Lophius matched selection bias
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/selection-bias.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lophius-matched-selection-bias
+  cancel-in-progress: false
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Lophius
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install lophius==1.0.0
+      - run: python selection-bias/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-selection-report
+          path: selection-output/report.json
+          retention-days: 30
