@@ -1,0 +1,101 @@
+name: Source-linked research orchestration
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/research-orchestration.yml'
+      - 'orchestration/**'
+  workflow_run:
+    workflows: ['Lophius relationship reconstruction']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: research-orchestration-${{ github.event_name }}-${{ github.event.workflow_run.id || github.sha }}
+  cancel-in-progress: false
+jobs:
+  evidence:
+    if: github.event_name != 'workflow_run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch pinned public Lean source, never private files
+        run: |
+          git init public-lean
+          git -C public-lean remote add origin https://github.com/blaugelbolic-create/crystalline-lean-public-ci.git
+          git -C public-lean fetch --depth 1 origin 58ae95b6f96af6f7955a19b6ef8699cb4f520ec0
+          git -C public-lean checkout --detach FETCH_HEAD
+          python orchestration/evidence.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-evidence
+          path: evidence-output/packet.json
+          retention-days: 30
+  interpretation:
+    if: github.event_name != 'workflow_run'
+    needs: evidence
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: source-evidence
+          path: evidence-output
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Lophius
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install lophius==1.0.0
+      - name: Test actual source context against theorem-name-only context
+        run: python orchestration/research_questions.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-model-review
+          path: evidence-output/model-review.json
+          retention-days: 14
+  analyze:
+    if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          pattern: context-qwen-*
+          path: inputs
+      - name: Reanalyze existing outputs without another inference run
+        run: python orchestration/analyze.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: relationship-decision
+          path: decision.json
+          retention-days: 30
+  upstream-failure:
+    if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion != 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Record failure without launching redundant inference
+        env:
+          RESULT: ${{ github.event.workflow_run.conclusion }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: printf 'Upstream run %s ended with %s; inspect failed jobs before retry.\n' "$RUN_ID" "$RESULT" >> "$GITHUB_STEP_SUMMARY"
