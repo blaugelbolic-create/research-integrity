@@ -4,7 +4,7 @@ from .core import analyze,regression,plan,compare_observations,review
 from . import adapters
 from .registry import registry
 from .integrity import guarded_review
-from . import state, evaluation, falsify
+from . import state, evaluation, falsify, ledger, samplers
 
 def load(p):
     if p=="-":s=sys.stdin.read(4000001)
@@ -23,6 +23,10 @@ def main():
         q=sub.add_parser(name);q.add_argument("input")
         if name=="analyze":q.add_argument("--remove",action="append",default=[])
     sub.add_parser("registry")
+    q=sub.add_parser("ledger-create");q.add_argument("database");q.add_argument("input")
+    q=sub.add_parser("ledger-read");q.add_argument("database")
+    q=sub.add_parser("ledger-apply");q.add_argument("database");q.add_argument("input")
+    q=sub.add_parser("samplers");q.add_argument("source");q.add_argument("model");q.add_argument("revision");q.add_argument("input")
     q=sub.add_parser("regression");q.add_argument("before");q.add_argument("after")
     q=sub.add_parser("receipt");q.add_argument("input");q.add_argument("sha256")
     q=sub.add_parser("lophius");q.add_argument("input");q.add_argument("model");q.add_argument("revision");q.add_argument("--max-tokens",type=int,default=32)
@@ -42,6 +46,10 @@ def main():
         elif a.command=="blind-score":out=evaluation.score(**load(a.input))
         elif a.command=="falsify":out=falsify.minimize_regression(**load(a.input))
         elif a.command=="registry":out=registry()
+        elif a.command=="ledger-create":out=ledger.create(a.database,**load(a.input))
+        elif a.command=="ledger-read":out=ledger.read(a.database)
+        elif a.command=="ledger-apply":out=ledger.apply(a.database,**load(a.input))
+        elif a.command=="samplers":out=samplers.controlled_run(a.source,a.model,a.revision,load(a.input))
         elif a.command=="regression":out=regression(load(a.before),load(a.after))
         elif a.command=="receipt":out=adapters.receipt(a.input,a.sha256)
         elif a.command=="lophius":out=adapters.lophius_run(a.model,a.revision,load(a.input),a.max_tokens)
