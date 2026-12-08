@@ -16,7 +16,7 @@ for file in files:
         losses=sum(b["correct"] and not r["correct"] for b,r in zip(base,rows))
         n=gains+losses
         p=min(1.,2*sum(math.comb(n,k) for k in range(min(gains,losses)+1))/2**n) if n else 1.
-        consistent=sum(by[(arm,c[:-3]+"yes")]["correct"] and by[(arm,c)]["correct"] for c in cases if c.endswith("-no"))
+        consistent=sum(by[(arm,c[:-2]+"yes")]["correct"] and by[(arm,c)]["correct"] for c in cases if c.endswith("-no"))
         summary.append({"model":d["model"],"revision":d["revision"],"arm":arm,"correct":sum(r["correct"] for r in rows),"n":len(rows),"both_polarities_correct":consistent,"gains":gains,"losses":losses,"exploratory_exact_mcnemar_p":p,"input_tokens":sum(r["input_tokens"] for r in rows),"output_tokens":sum(r["output_tokens"] for r in rows),"mean_entropy":statistics.mean(r["mean_entropy"] for r in rows)})
 # Independent reviewer must examine justifications, not just first words.
 pathlib.Path("summary.json").write_text(json.dumps({"results":summary,"limitations":"Paired questions within a family are dependent; p-values exploratory and unadjusted; no generalization to ChatGPT; blind justification review pending."},indent=2))
