@@ -1,0 +1,34 @@
+[
+  {
+    "id": "o1",
+    "pair": "p1",
+    "relation": "invariance",
+    "condition": "orderA",
+    "expected": "YES",
+    "actual": "NO"
+  },
+  {
+    "id": "o2",
+    "pair": "p1",
+    "relation": "invariance",
+    "condition": "orderB",
+    "expected": "YES",
+    "actual": "NO"
+  },
+  {
+    "id": "o3",
+    "pair": "p2",
+    "relation": "evidence_change",
+    "condition": "original",
+    "expected": "YES",
+    "actual": "YES"
+  },
+  {
+    "id": "o4",
+    "pair": "p2",
+    "relation": "evidence_change",
+    "condition": "changed",
+    "expected": "NO",
+    "actual": "NO"
+  }
+]
