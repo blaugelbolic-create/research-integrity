@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Local read-only MCP interface. No arbitrary file, URL, shell or model execution."""
 from mcp.server.fastmcp import FastMCP
-from .core import analyze,regression,plan,compare_observations,digest
+from .core import analyze,regression,plan,compare_observations,review
 import json
 mcp=FastMCP("Research Integrity Engine")
 def bounded(x):
@@ -24,6 +24,10 @@ def choose_evidence_query(spec: dict) -> dict:
 def compare_model_observations(rows: list[dict]) -> dict:
     """Score paired recorded outcomes; distinguish invariant errors from correct invariance."""
     return compare_observations(bounded(rows))
+@mcp.tool()
+def research_review(request: dict) -> dict:
+    """Unified conditional evidence, regression, countermodel and observation review."""
+    return review(bounded(request))
 def main():
     mcp.run(transport="stdio")
 if __name__=="__main__":main()
