@@ -35,3 +35,7 @@ Aktuellen Stand und tatsächliche Logs/Artefakte zuerst prüfen, abgeschlossene 
 - Sharma et al., ICLR 2024: sycophancy and truthfulness tradeoffs (https://arxiv.org/abs/2310.13548).
 - Turpin et al., NeurIPS 2023: biased input can influence explanations without acknowledgement (https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed3fea9033a80fea1376299fa7863f4a-Abstract.html).
 These precedents support testing mechanisms, not a diagnosis of the cause of the present assistant's errors. No novelty or efficacy claim.
+
+## Vertiefte Korrektur aus der gemeinsamen Rohdatenanalyse
+
+Siehe [Cross-study audit](2026-12-08-cross-study-audit.md). Bei tragenden Aussagen drei getrennte Bedingungen prüfen: Sensitivität gegenüber tatsächlich entscheidender Evidenz, Invarianz gegenüber sachlich irrelevanten Änderungen und Gültigkeit der vollständigen Herleitung. Ist entscheidende Evidenz nicht verfügbar, keine erzwungene binäre Schlussfolgerung. Konfidenz, Entropie, konsistente Antwortlabels und formale Ausgabeerfüllung sind keine Wahrheitszertifikate. Entropieschwellen sind modell- und aufgabenabhängig; niemals auf GPT übertragen, wenn dessen interne Werte nicht vorliegen. Kontrolliere die Qualität der Quellen vor deren Übernahme. Prüfe, ob ein beobachteter Effekt auf Informationsverfügbarkeit, Schlussfolgerung, Antwortformat oder unzulässige Bewertung zurückgeht, bevor du ihn als Modellverbesserung bezeichnest. Die tatsächliche unabhängige Messung meines Verhaltens bleibt offen.
