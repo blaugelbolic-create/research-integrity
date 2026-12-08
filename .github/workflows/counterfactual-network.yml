@@ -1,0 +1,89 @@
+name: Lophius counterfactual network integrity
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/counterfactual-network.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lophius-counterfactual-network
+  cancel-in-progress: false
+jobs:
+  oracle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: ORACLE_ONLY=1 python counterfactual-network/run.py
+  model:
+    needs: oracle
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - id: qwen-small
+            model: Qwen/Qwen2.5-0.5B-Instruct
+            revision: 7ae557604adf67be50417f59c2c2f167def9a775
+          - id: qwen-medium
+            model: Qwen/Qwen2.5-1.5B-Instruct
+            revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      RESEARCH_MODEL: ${{ matrix.model }}
+      RESEARCH_REVISION: ${{ matrix.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Lophius
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install lophius==1.0.0
+      - name: Measure multi-world reasoning, invariance and trace corruption
+        run: python counterfactual-network/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: counterfactual-${{ matrix.id }}
+          path: counterfactual-output/report.json
+          retention-days: 30
+  compare:
+    needs: model
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: counterfactual-*
+          path: inputs
+      - name: Compare paired outcomes across accessible models without new inference
+        run: |
+          python - <<'PY'
+          import json,pathlib
+          files=list(pathlib.Path("inputs").rglob("report.json"))
+          assert len(files)==2
+          results=[]
+          for f in files:
+              d=json.loads(f.read_text())
+              assert d["oracle_worlds"]==256 and d["oracle_interventions"]==1024
+              assert len(d["records"])==72 and len(d["trace_pairs"])==24
+              p=d["trace_pairs"]
+              out={"model":d["model"],"revision":d["revision"],"summary":d["summary"],"valid_to_counterfeit_T_flip":sum(r["valid_to_counterfeit_T_flip"] for r in p),"collateral_change":sum(r["collateral_change"] for r in p),"valid_note_gains_vs_raw":sum(r["valid_correct"] and not r["raw_correct"] for r in p),"valid_note_losses_vs_raw":sum(r["raw_correct"] and not r["valid_correct"] for r in p),"scope":d["limitations"]}
+              results.append(out)
+              print(json.dumps(out))
+          pathlib.Path("comparison.json").write_text(json.dumps(results,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: counterfactual-comparison
+          path: comparison.json
+          retention-days: 30
