@@ -1,0 +1,47 @@
+name: Weidmann verifier holdout
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weidmann-verifier-holdout.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: weidmann-verifier-holdout
+  cancel-in-progress: false
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ./rie huggingface_hub pyarrow
+      - name: Fetch previous records without rerunning inference
+        uses: actions/download-artifact@v4
+        with:
+          name: external-behavior-records
+          run-id: 48068808074
+          github-token: ${{ github.token }}
+          path: development
+      - name: Repackage original report for holdout exclusion
+        run: |
+          python - <<'PY'
+          import zipfile,pathlib
+          p=list(pathlib.Path("development").rglob("report.json"))
+          assert len(p)==1
+          with zipfile.ZipFile("development.zip","w") as z:
+              z.write(p[0],"benchmark-output/report.json")
+          PY
+      - name: Verify frozen compiler against disjoint theory texts
+        run: python weidmann-behavior/holdout.py development.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verifier-holdout
+          path: holdout-output/
+          retention-days: 30
