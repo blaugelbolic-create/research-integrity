@@ -125,6 +125,11 @@ class KernelTests(unittest.TestCase):
         r=compare_observations(req()["observations"])
         self.assertEqual(r["pairs"]["invariance_invariant_wrong"],1)
         self.assertEqual(r["pairs"]["evidence_change_both_correct"],1)
+    def test_registry(self):
+        from rie.registry import registry
+        r=registry();self.assertEqual(r["schema"],1)
+        self.assertGreaterEqual(len(r["studies"]),7)
+        self.assertTrue(all(x["url"] and x["limit"] for x in r["studies"]))
     def test_unified_review(self):
         x=review(req())
         self.assertEqual(x["evidence"]["conclusions"]["P"]["status"],"BOTH")
