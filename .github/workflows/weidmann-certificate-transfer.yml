@@ -1,0 +1,114 @@
+name: Weidmann certificate and transfer
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weidmann-certificate-transfer.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: weidmann-certificate-transfer
+  cancel-in-progress: false
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ./rie
+      - uses: actions/download-artifact@v4
+        with:
+          name: verifier-holdout
+          run-id: 48077475815
+          github-token: ${{ github.token }}
+          path: holdout-input
+      - run: ORACLE_ONLY=1 python weidmann-behavior/certificate_transfer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: certificate-reference
+          path: certificate-output/manifest.json
+          retention-days: 30
+  model:
+    needs: reference
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - id: small
+            model: Qwen/Qwen2.5-0.5B-Instruct
+            revision: 7ae557604adf67be50417f59c2c2f167def9a775
+          - id: medium
+            model: Qwen/Qwen2.5-1.5B-Instruct
+            revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      RESEARCH_MODEL: ${{ matrix.model }}
+      RESEARCH_REVISION: ${{ matrix.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: verifier-holdout
+          run-id: 48077475815
+          github-token: ${{ github.token }}
+          path: holdout-input
+      - uses: actions/download-artifact@v4
+        with:
+          name: certificate-reference
+          path: preflight
+      - name: Install original Weidmann tools
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install './rie[lophius,heretic]'
+          python -m pip freeze > environment.txt
+      - name: Execute certificate and demonstration arms
+        run: |
+          python weidmann-behavior/certificate_transfer.py
+          cmp preflight/manifest.json certificate-output/manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: certificate-${{ matrix.id }}
+          path: |
+            certificate-output/report.json
+            environment.txt
+          retention-days: 30
+  compare:
+    needs: model
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: certificate-*
+          path: inputs
+      - run: |
+          python - <<'PY'
+          import json,pathlib
+          p=list(pathlib.Path("inputs").rglob("report.json"))
+          assert len(p)==2
+          reports=[json.loads(f.read_text()) for f in p]
+          for r in reports:
+              assert len(r["records"])==192
+              print(json.dumps({"model":r["model"],"summary":r["summary"]}))
+          pathlib.Path("comparison.json").write_text(json.dumps([{"model":r["model"],"revision":r["revision"],"summary":r["summary"],"limits":r["limits"]} for r in reports],indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: certificate-comparison
+          path: comparison.json
+          retention-days: 30
