@@ -1,0 +1,68 @@
+name: Weidmann original tools
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/**'
+      - '.github/workflows/weidmann-tools.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: weidmann-tools
+  cancel-in-progress: true
+jobs:
+  lophius:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Lophius and CPU PyTorch
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install lophius==1.0.0
+          python -m pip freeze > environment.txt
+      - name: Run Lophius on matched scientific reasoning cases
+        run: python experiments/lophius_research.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lophius-research-diagnostics
+          path: |
+            results/
+            environment.txt
+          retention-days: 7
+  heretic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Heretic and inspect CLI
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install heretic-llm==2.1.0
+          python -m pip show heretic-llm
+          heretic --help
+  llm-beliefs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original LLM-Beliefs
+        run: |
+          python -m pip install uv
+          git clone --depth 1 https://github.com/p-e-w/llm-beliefs.git upstream-beliefs
+          cd upstream-beliefs
+          git rev-parse HEAD
+          uv sync --frozen
+          uv run python -c "import llm_beliefs; print(llm_beliefs.__file__)"
