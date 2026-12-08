@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "scope": "synthetic:proof-network:v1",
+  "origins": [
+    {
+      "id": "rootA"
+    },
+    {
+      "id": "copyA",
+      "parents": [
+        "rootA"
+      ]
+    },
+    {
+      "id": "rootB"
+    },
+    {
+      "id": "rootC"
+    },
+    {
+      "id": "rootD"
+    },
+    {
+      "id": "rootH"
+    },
+    {
+      "id": "rootJ"
+    },
+    {
+      "id": "rules"
+    },
+    {
+      "id": "rootN"
+    }
+  ],
+  "facts": [
+    {
+      "id": "a",
+      "literal": "A",
+      "origin": "copyA",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:a",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "a_copy",
+      "literal": "A",
+      "origin": "rootA",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:a_copy",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "b",
+      "literal": "B",
+      "origin": "rootB",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:b",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "c",
+      "literal": "C",
+      "origin": "rootC",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:c",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "d",
+      "literal": "D",
+      "origin": "rootD",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:d",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "h",
+      "literal": "H",
+      "origin": "rootH",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:h",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "j",
+      "literal": "J",
+      "origin": "rootJ",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:j",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "n",
+      "literal": "!P",
+      "origin": "rootN",
+      "status": "candidate",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:n",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "if": [
+        "A",
+        "B"
+      ],
+      "then": "P",
+      "origin": "rules",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:r1",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "r2",
+      "if": [
+        "C",
+        "D"
+      ],
+      "then": "P",
+      "origin": "rules",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:r2",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "r3",
+      "if": [
+        "P",
+        "H"
+      ],
+      "then": "T",
+      "origin": "rules",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:r3",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    },
+    {
+      "id": "r4",
+      "if": [
+        "H",
+        "J"
+      ],
+      "then": "Q",
+      "origin": "rules",
+      "status": "admitted",
+      "scope": "synthetic:proof-network:v1",
+      "source": {
+        "uri": "urn:rie:synthetic:r4",
+        "version": "1",
+        "locator": "declared synthetic fixture"
+      }
+    }
+  ],
+  "targets": [
+    "P",
+    "T",
+    "Q",
+    "!P",
+    "Z"
+  ]
+}
