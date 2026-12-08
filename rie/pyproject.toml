@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-integrity-engine"
+version = "0.1.0"
+description = "Open evidence, countermodel and regression tools for model-assisted research"
+requires-python = ">=3.10"
+license = {text = "AGPL-3.0-or-later"}
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.12,<2"]
+lophius = ["lophius==1.0.0"]
+heretic = ["heretic-llm==2.1.0"]
+
+[project.scripts]
+rie = "rie.cli:main"
+rie-mcp = "rie.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
