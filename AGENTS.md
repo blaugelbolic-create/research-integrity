@@ -13,3 +13,7 @@ For any substantial research task:
 Workflow discipline: independent concurrency groups; no cancelling active valid experiments; batch edits before triggering heavy jobs; use public, synthetic or explicitly published inputs only; no secrets or private manuscripts in artifacts. Keep jobs bounded. No automatic publication.
 
 This contract is repository guidance for agents that actually read it, not a guarantee of automatic enforcement inside ChatGPT.
+
+## Mandatory consolidated operating standard
+
+Read [feedback/RESEARCH_OPERATING_STANDARD.md](feedback/RESEARCH_OPERATING_STANDARD.md) before substantive research decisions. It extends, does not replace, the prior research contract and records the observed Weidmann diagnostic failure corrections. Apply it to actual decisions, not merely to answer wording. Do not equate compliance claims with independently measured improvement.
