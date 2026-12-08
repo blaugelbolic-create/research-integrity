@@ -1,0 +1,55 @@
+name: Research context dossier
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research-context/**'
+      - '.github/workflows/research-context.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: research-context-dossier
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48029702641
+          github-token: ${{ github.token }}
+          name: source-evidence
+          path: inputs/evidence
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48029702641
+          github-token: ${{ github.token }}
+          name: source-model-review
+          path: inputs/model-review
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48031105210
+          github-token: ${{ github.token }}
+          name: relationship-decision
+          path: inputs/decision
+      - name: Fetch immutable public source revision
+        run: |
+          git init public-lean
+          git -C public-lean remote add origin https://github.com/blaugelbolic-create/crystalline-lean-public-ci.git
+          git -C public-lean fetch --depth 1 origin 58ae95b6f96af6f7955a19b6ef8699cb4f520ec0
+          git -C public-lean checkout --detach FETCH_HEAD
+      - name: Validate source excerpts and reconstruct candidate references
+        run: python research-context/build.py
+      - name: Show decision and research obligations
+        run: cat research-dossier/CONTEXT.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reusable-research-context
+          path: research-dossier/
+          retention-days: 30
