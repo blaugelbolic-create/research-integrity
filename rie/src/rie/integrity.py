@@ -4,11 +4,11 @@ from collections import defaultdict
 import hashlib
 from .core import analyze, digest, mapping, ident, array, plan
 
-def source_audit(packet, receipts=None):
+def source_audit(packet, receipts=None, removed=None):
     """Match independently supplied retrieval bytes (UTF-8 text) and exact spans.
     The caller must actually obtain the text; the tool cannot authenticate its origin.
     """
-    base=analyze(packet)
+    base=analyze(packet,removed)
     receipts=[] if receipts is None else receipts
     if not isinstance(receipts,list) or len(receipts)>256:raise ValueError("bounded receipt list required")
     by={}
@@ -61,7 +61,7 @@ def source_audit(packet, receipts=None):
 def guarded_review(request):
     from .core import review
     result=review(request)
-    audit=source_audit(request["packet"],request.get("receipts"))
+    audit=source_audit(request["packet"],request.get("receipts"),request.get("removed"))
     result["source_audit"]=audit
     for t,row in audit["targets"].items():
         if row["unmatched_items"]:
