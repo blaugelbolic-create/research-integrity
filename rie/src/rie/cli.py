@@ -3,6 +3,8 @@ import argparse,json,sys,pathlib
 from .core import analyze,regression,plan,compare_observations,review
 from . import adapters
 from .registry import registry
+from .integrity import guarded_review
+from . import state, evaluation, falsify
 
 def load(p):
     if p=="-":s=sys.stdin.read(4000001)
@@ -15,9 +17,9 @@ def load(p):
 
 def main():
     p=argparse.ArgumentParser(description="Research Integrity Engine: external research checks")
-    p.add_argument("--version",action="version",version="0.1.0")
+    p.add_argument("--version",action="version",version="0.2.0")
     sub=p.add_subparsers(dest="command",required=True)
-    for name in ("analyze","plan","compare","review","beliefs-replay"):
+    for name in ("analyze","plan","compare","review","guarded-review","state-init","state-replay","state-preview","state-commit","blind","blind-score","falsify","beliefs-replay"):
         q=sub.add_parser(name);q.add_argument("input")
         if name=="analyze":q.add_argument("--remove",action="append",default=[])
     sub.add_parser("registry")
@@ -30,7 +32,15 @@ def main():
         if a.command=="analyze":out=analyze(load(a.input),a.remove)
         elif a.command=="plan":out=plan(load(a.input))
         elif a.command=="compare":out=compare_observations(load(a.input))
-        elif a.command=="review":out=review(load(a.input))
+        elif a.command=="review":out=guarded_review(load(a.input))
+        elif a.command=="guarded-review":out=guarded_review(load(a.input))
+        elif a.command=="state-init":out=state.initialize(load(a.input))
+        elif a.command=="state-replay":out=state.replay(load(a.input))
+        elif a.command=="state-preview":out=state.preview(**load(a.input))
+        elif a.command=="state-commit":out=state.commit(**load(a.input))
+        elif a.command=="blind":out=evaluation.blind(load(a.input))
+        elif a.command=="blind-score":out=evaluation.score(**load(a.input))
+        elif a.command=="falsify":out=falsify.minimize_regression(**load(a.input))
         elif a.command=="registry":out=registry()
         elif a.command=="regression":out=regression(load(a.before),load(a.after))
         elif a.command=="receipt":out=adapters.receipt(a.input,a.sha256)
