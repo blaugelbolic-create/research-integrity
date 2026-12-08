@@ -1,0 +1,65 @@
+name: Heretic targeted scientific replay
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/heretic-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: heretic-targeted-replay
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48024469676
+          github-token: ${{ github.token }}
+          pattern: paired-*
+          path: inputs
+      - name: Install original Heretic
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install heretic-llm==2.1.0
+      - name: Replay scientific scorer with actual model identity
+        run: |
+          python - <<'PY'
+          import sys, pathlib, json
+          from types import SimpleNamespace
+          sys.path.insert(0, "experiments")
+          from heretic_scientific_scorer import ResearchAccuracy
+          from heretic.config import Settings
+          files = sorted(pathlib.Path("inputs").rglob("paired.json"))
+          assert len(files) == 3
+          scores = []
+          for f in files:
+              d = json.loads(f.read_text())
+              assert len(d["records"]) == 64
+              scorer = ResearchAccuracy(heretic_settings=Settings(model=d["model"], model_commit=d["revision"]))
+              for arm in sorted({r["arm"] for r in d["records"]}):
+                  rs = [r for r in d["records"] if r["arm"] == arm]
+                  assert len(rs) == 16
+                  scorer.prompts = [r["case"] for r in rs]
+                  scorer.expected = [r["expected"] for r in rs]
+                  result = scorer.get_score(SimpleNamespace(get_responses=lambda prompts: [r["text"] for r in rs]))
+                  assert abs(result.value - sum(r["correct"] for r in rs)/len(rs)) < 1e-12
+                  scores.append({"model": d["model"], "revision": d["revision"], "arm": arm, "score": result.value})
+          assert len(scores) == 12
+          pathlib.Path("heretic-scores.json").write_text(json.dumps({"source_run":48024469676,"scores":scores,"scope":"Replay of original Heretic scorer interface against existing outputs; no optimization, no new inference, not independent mathematical proof."}, indent=2))
+          print("Heretic replay validated:",len(scores),"scores across 192 existing responses.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: heretic-replay-scores
+          path: heretic-scores.json
+          retention-days: 14
