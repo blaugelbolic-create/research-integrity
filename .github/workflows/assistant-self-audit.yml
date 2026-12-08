@@ -1,0 +1,62 @@
+name: Assistant behavior feedback
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/assistant-self-audit.yml', 'self-audit/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: assistant-behavior-feedback
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Heretic and LLM-Beliefs
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install heretic-llm==2.1.0
+          git init upstream-beliefs
+          git -C upstream-beliefs remote add origin https://github.com/p-e-w/llm-beliefs.git
+          git -C upstream-beliefs fetch --depth 1 origin 720152ef878c789d054521cb50a215871e316724
+          git -C upstream-beliefs checkout --detach FETCH_HEAD
+          python -m pip install -e ./upstream-beliefs
+      - name: Replay actual assistant-authored answers and adversarial controls
+        run: python self-audit/replay.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: assistant-output-replay
+          path: self-audit-results/replay.json
+          retention-days: 30
+  proxy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original Lophius
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install lophius==1.0.0
+      - name: Diagnose the same observed operational failures in an accessible proxy
+        run: python self-audit/diagnostic.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: open-model-proxy-diagnostics
+          path: self-audit-results/proxy.json
+          retention-days: 14
