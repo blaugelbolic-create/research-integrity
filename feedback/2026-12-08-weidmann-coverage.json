@@ -1,0 +1,754 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "scope": "Public GitHub owner repository census and authored external PR search; not exhaustive career history, commits, reviews, non-GitHub work or private work. Project classifications are RIE assessment, not upstream statements of intent.",
+  "queries": {
+    "repositories": "user:p-e-w",
+    "pull_requests": "author:p-e-w -user:p-e-w is:pr"
+  },
+  "counts": {
+    "repositories": 38,
+    "external_authored_prs": 37,
+    "merged": 27,
+    "external_pr_repositories": 20
+  },
+  "repositories": [
+    {
+      "name": "heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "integrated_partial",
+      "application": "Original scorer; modifier experiments, Grimoire manifests, signed releases still missing."
+    },
+    {
+      "name": "maybe",
+      "url": "https://github.com/p-e-w/maybe",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "priority_design_only",
+      "application": "Preview tool effects before execution. Original archived alpha explicitly unsafe for untrusted code; use isolated read-only dry-run and explicit authorization, not as sandbox."
+    },
+    {
+      "name": "finalterm",
+      "url": "https://github.com/p-e-w/finalterm",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "design_only",
+      "application": "Semantic command interface; archived, not a dependency."
+    },
+    {
+      "name": "argos",
+      "url": "https://github.com/p-e-w/argos",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Executable-output panels and async refresh; lightweight human-accessible dashboards."
+    },
+    {
+      "name": "ternimal",
+      "url": "https://github.com/p-e-w/ternimal",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "low",
+      "application": "Procedural animation and compact implementation; not evidence reasoning."
+    },
+    {
+      "name": "plotinus",
+      "url": "https://github.com/p-e-w/plotinus",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Runtime action discovery via GTK introspection; searchable tool capability catalog."
+    },
+    {
+      "name": "krill",
+      "url": "https://github.com/p-e-w/krill",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "priority_design_only",
+      "application": "RSS/Atom feed aggregation and filtering for literature; archived, use maintained readers or test original offline."
+    },
+    {
+      "name": "savage",
+      "url": "https://github.com/p-e-w/savage",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Exact arithmetic and CAS; upstream explicitly early development and excludes advanced research math/formal verification; independent cross-check only."
+    },
+    {
+      "name": "waidrin",
+      "url": "https://github.com/p-e-w/waidrin",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "priority",
+      "application": "Typed schema-validated state machine and structured events; persistent research state and event replay."
+    },
+    {
+      "name": "hegemon",
+      "url": "https://github.com/p-e-w/hegemon",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Modular system monitor; resource telemetry and bounded workflows."
+    },
+    {
+      "name": "shin",
+      "url": "https://github.com/p-e-w/shin",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "design_only",
+      "application": "Shell input anywhere; explicit user control; no direct arbitrary shell execution by model."
+    },
+    {
+      "name": "ranwhen",
+      "url": "https://github.com/p-e-w/ranwhen",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "design_only",
+      "application": "Historical system uptime visualization; actual execution history rather than status claims."
+    },
+    {
+      "name": "sorcery",
+      "url": "https://github.com/p-e-w/sorcery",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "priority_design_only",
+      "application": "Streaming event-triggered tool actions; use typed allowlisted events and explicit permissions, never arbitrary generated code."
+    },
+    {
+      "name": "arrows",
+      "url": "https://github.com/p-e-w/arrows",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Two paragraph alternatives and batched generation; branching hypothesis exploration, not proof."
+    },
+    {
+      "name": "lophius",
+      "url": "https://github.com/p-e-w/lophius",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "integrated_partial",
+      "application": "Basic inference signals and separate activation study; interactive workspace and general intervention suite not in core."
+    },
+    {
+      "name": "language-javascript-semantic",
+      "url": "https://github.com/p-e-w/language-javascript-semantic",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Consistent identifier highlighting; visual proof dependency display, archived Atom package."
+    },
+    {
+      "name": "chatbot_clinic",
+      "url": "https://github.com/p-e-w/chatbot_clinic",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "priority",
+      "application": "Randomized blinded comparison of model configs; independent task rubrics, preference not truth."
+    },
+    {
+      "name": "quicksafe",
+      "url": "https://github.com/p-e-w/quicksafe",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "design_only",
+      "application": "Portable encrypted notes; archived legacy cryptography, not modern secure storage without review."
+    },
+    {
+      "name": "GTKDarkThemeVariantSetter",
+      "url": "https://github.com/p-e-w/GTKDarkThemeVariantSetter",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "low",
+      "application": "Archived editor theme plugin."
+    },
+    {
+      "name": "llm-beliefs",
+      "url": "https://github.com/p-e-w/llm-beliefs",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "integrated_partial",
+      "application": "Binary replay only; fresh independent endpoint evaluation absent."
+    },
+    {
+      "name": "envy",
+      "url": "https://github.com/p-e-w/envy",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "low",
+      "application": "Modal text editing; interface inspiration only."
+    },
+    {
+      "name": "sequencer",
+      "url": "https://github.com/p-e-w/sequencer",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "priority",
+      "application": "Bounded symbolic formula search and numerical then symbolic checks; out-of-sample validation, conjecture not proof."
+    },
+    {
+      "name": "p-e-w",
+      "url": "https://github.com/p-e-w/p-e-w",
+      "archived": false,
+      "default_branch": "main",
+      "classification": "reference",
+      "application": "Profile and authorship statement; not a separate software module."
+    },
+    {
+      "name": "wd2sql",
+      "url": "https://github.com/p-e-w/wd2sql",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "priority",
+      "application": "Local Wikidata SQLite conversion; original omits qualifiers, references and other fields; not complete provenance."
+    },
+    {
+      "name": "heretic-website",
+      "url": "https://github.com/p-e-w/heretic-website",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "priority",
+      "application": "Release signing, Sigstore/GPG, dependency policy; reproduce and validate supply chain."
+    },
+    {
+      "name": "pingpong",
+      "url": "https://github.com/p-e-w/pingpong",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "End-to-end latency and timing decomposition, rate limits; instrument actual research tool costs."
+    },
+    {
+      "name": "pastevents",
+      "url": "https://github.com/p-e-w/pastevents",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Structured historical events archive; separate event time, report time and revision, trace Wikipedia sources."
+    },
+    {
+      "name": "tree-saw",
+      "url": "https://github.com/p-e-w/tree-saw",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "priority",
+      "application": "Grammar fuzzing and failure reduction; differential testing and minimal counterexample extraction."
+    },
+    {
+      "name": "cal-ender",
+      "url": "https://github.com/p-e-w/cal-ender",
+      "archived": true,
+      "default_branch": "master",
+      "classification": "low",
+      "application": "Calendar reform, not calendar software; no direct RIE requirement."
+    },
+    {
+      "name": "enough",
+      "url": "https://github.com/p-e-w/enough",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "candidate",
+      "application": "Simple blogging; accessible versioned public reports, no automatic manuscript publishing."
+    },
+    {
+      "name": "text-generation-webui",
+      "url": "https://github.com/p-e-w/text-generation-webui",
+      "archived": false,
+      "default_branch": "main",
+      "classification": "external_fork",
+      "application": "DRY/XTC original authored merged PRs and cancellation fix; use upstream with pinned backend."
+    },
+    {
+      "name": "mistral.rs",
+      "url": "https://github.com/p-e-w/mistral.rs",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "external_fork",
+      "application": "Merged DRY review; generic transformer refactor draft, not merged."
+    },
+    {
+      "name": "exllamav2",
+      "url": "https://github.com/p-e-w/exllamav2",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "external_fork",
+      "application": "Merged queue/deallocation bug fix; DRY/XTC adoption separate from authorship."
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://github.com/p-e-w/llama.cpp",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "external_fork",
+      "application": "P-Step and penalty threshold proposals unmerged in search; DRY/XTC upstream ports separate."
+    },
+    {
+      "name": "curv-solids",
+      "url": "https://github.com/p-e-w/curv-solids",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "low",
+      "application": "Unfinished polyhedra library; geometry-specific potential only."
+    },
+    {
+      "name": "text-generation-webui-extensions",
+      "url": "https://github.com/p-e-w/text-generation-webui-extensions",
+      "archived": false,
+      "default_branch": "main",
+      "classification": "external_fork",
+      "application": "Merged Chatbot Clinic listing #61."
+    },
+    {
+      "name": "humergesort",
+      "url": "https://github.com/p-e-w/humergesort",
+      "archived": true,
+      "default_branch": "gh-pages",
+      "classification": "candidate",
+      "application": "Human pairwise ranking; test nontransitive preferences and allow ties, no truth from votes."
+    },
+    {
+      "name": "go-runewidth",
+      "url": "https://github.com/p-e-w/go-runewidth",
+      "archived": false,
+      "default_branch": "master",
+      "classification": "external_fork",
+      "application": "Authored performance PR #42 unmerged; UI formatting only."
+    }
+  ],
+  "external_pull_requests": [
+    {
+      "repository": "EricLBuehler/mistral.rs",
+      "number": 1030,
+      "title": "Refactor transformer implementations, unifying common components",
+      "url": "https://github.com/EricLBuehler/mistral.rs/pull/1030",
+      "created": "2025-01-06T08:04:03Z",
+      "state": "open",
+      "merged_at": null,
+      "draft": true
+    },
+    {
+      "repository": "turboderp-org/exllamav2",
+      "number": 688,
+      "title": "Prevent NPE in `deallocate_pages`",
+      "url": "https://github.com/turboderp-org/exllamav2/pull/688",
+      "created": "2024-11-29T04:19:34Z",
+      "state": "closed",
+      "merged_at": "2024-12-01T21:02:32Z",
+      "draft": false
+    },
+    {
+      "repository": "oobabooga/textgen",
+      "number": 6335,
+      "title": "Exclude Top Choices (XTC): A sampler that boosts creativity, breaks writing clichés, and inhibits non-verbatim repetition",
+      "url": "https://github.com/oobabooga/textgen/pull/6335",
+      "created": "2024-08-18T12:41:02Z",
+      "state": "closed",
+      "merged_at": "2024-09-28T01:50:12Z",
+      "draft": false
+    },
+    {
+      "repository": "EricLBuehler/mistral.rs",
+      "number": 645,
+      "title": "Review: \"Implement DRY penalty\"",
+      "url": "https://github.com/EricLBuehler/mistral.rs/pull/645",
+      "created": "2024-07-29T04:56:51Z",
+      "state": "closed",
+      "merged_at": "2024-07-29T09:42:03Z",
+      "draft": false
+    },
+    {
+      "repository": "oobabooga/textgen",
+      "number": 5873,
+      "title": "[Hotfix] Revert sse-starlette version bump because it breaks API request cancellation",
+      "url": "https://github.com/oobabooga/textgen/pull/5873",
+      "created": "2024-04-18T09:28:34Z",
+      "state": "closed",
+      "merged_at": "2024-04-18T18:05:01Z",
+      "draft": false
+    },
+    {
+      "repository": "oobabooga/textgen",
+      "number": 5677,
+      "title": "DRY: A modern repetition penalty that reliably prevents looping",
+      "url": "https://github.com/oobabooga/textgen/pull/5677",
+      "created": "2024-03-10T12:27:20Z",
+      "state": "closed",
+      "merged_at": "2024-05-20T02:53:47Z",
+      "draft": false
+    },
+    {
+      "repository": "ggml-org/llama.cpp",
+      "number": 5675,
+      "title": "P-Step Truncation Sampling",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/5675",
+      "created": "2024-02-23T06:24:58Z",
+      "state": "open",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "ggml-org/llama.cpp",
+      "number": 5561,
+      "title": "Penalty threshold: A mechanism for improving repetition penalties",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/5561",
+      "created": "2024-02-18T07:41:53Z",
+      "state": "open",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "oobabooga/textgen-extensions",
+      "number": 61,
+      "title": "Add Chatbot Clinic extension",
+      "url": "https://github.com/oobabooga/textgen-extensions/pull/61",
+      "created": "2023-12-19T04:59:53Z",
+      "state": "closed",
+      "merged_at": "2023-12-19T05:13:33Z",
+      "draft": false
+    },
+    {
+      "repository": "helix-editor/helix",
+      "number": 3366,
+      "title": "Make initial editing mode configurable",
+      "url": "https://github.com/helix-editor/helix/pull/3366",
+      "created": "2022-08-09T10:05:06Z",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "foniod/redbpf",
+      "number": 197,
+      "title": "Support recovering original function parameters in retprobes",
+      "url": "https://github.com/foniod/redbpf/pull/197",
+      "created": "2021-10-02T07:15:13Z",
+      "state": "closed",
+      "merged_at": "2021-10-04T11:43:12Z",
+      "draft": false
+    },
+    {
+      "repository": "foniod/redbpf",
+      "number": 193,
+      "title": "Allow unsafe functions to be used as probes",
+      "url": "https://github.com/foniod/redbpf/pull/193",
+      "created": "2021-09-28T05:28:54Z",
+      "state": "closed",
+      "merged_at": "2021-09-28T13:58:48Z",
+      "draft": false
+    },
+    {
+      "repository": "foniod/redbpf",
+      "number": 187,
+      "title": "Fix standalone crate build for tools + examples",
+      "url": "https://github.com/foniod/redbpf/pull/187",
+      "created": "2021-09-24T06:32:24Z",
+      "state": "closed",
+      "merged_at": "2021-09-24T10:37:09Z",
+      "draft": false
+    },
+    {
+      "repository": "foniod/redbpf",
+      "number": 149,
+      "title": "Use `geteuid` instead of `getuid` for privilege checks",
+      "url": "https://github.com/foniod/redbpf/pull/149",
+      "created": "2021-05-23T05:51:44Z",
+      "state": "closed",
+      "merged_at": "2021-05-23T16:16:59Z",
+      "draft": false
+    },
+    {
+      "repository": "matrix-org/matrix-spec-proposals",
+      "number": 2888,
+      "title": "Fix spelling and grammar issues",
+      "url": "https://github.com/matrix-org/matrix-spec-proposals/pull/2888",
+      "created": "2020-12-04T06:58:44Z",
+      "state": "closed",
+      "merged_at": "2020-12-07T21:34:28Z",
+      "draft": false
+    },
+    {
+      "repository": "zyedidia/tcell",
+      "number": 15,
+      "title": "[Performance] Disable any-event mouse tracking",
+      "url": "https://github.com/zyedidia/tcell/pull/15",
+      "created": "2020-06-16T04:45:36Z",
+      "state": "closed",
+      "merged_at": "2020-06-18T03:21:28Z",
+      "draft": false
+    },
+    {
+      "repository": "mattn/go-runewidth",
+      "number": 42,
+      "title": "Make RuneWidth faster for code points below 0x0300",
+      "url": "https://github.com/mattn/go-runewidth/pull/42",
+      "created": "2020-06-12T07:43:37Z",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "micro-editor/micro",
+      "number": 1722,
+      "title": "[Performance] Make determining rune width faster",
+      "url": "https://github.com/micro-editor/micro/pull/1722",
+      "created": "2020-06-12T07:23:59Z",
+      "state": "closed",
+      "merged_at": "2020-06-13T21:00:14Z",
+      "draft": false
+    },
+    {
+      "repository": "micro-editor/micro",
+      "number": 1719,
+      "title": "[Performance] Make determining whether a code point represents a combining mark faster",
+      "url": "https://github.com/micro-editor/micro/pull/1719",
+      "created": "2020-06-11T05:53:00Z",
+      "state": "closed",
+      "merged_at": "2020-06-12T04:10:00Z",
+      "draft": false
+    },
+    {
+      "repository": "micro-editor/micro",
+      "number": 1549,
+      "title": "Advanced buffer benchmark system",
+      "url": "https://github.com/micro-editor/micro/pull/1549",
+      "created": "2020-03-01T08:42:39Z",
+      "state": "closed",
+      "merged_at": "2020-05-20T19:29:14Z",
+      "draft": false
+    },
+    {
+      "repository": "micro-editor/micro",
+      "number": 1526,
+      "title": "Buffer test and benchmark suite",
+      "url": "https://github.com/micro-editor/micro/pull/1526",
+      "created": "2020-02-22T04:01:25Z",
+      "state": "closed",
+      "merged_at": "2020-02-26T01:28:35Z",
+      "draft": false
+    },
+    {
+      "repository": "micro-editor/micro",
+      "number": 1487,
+      "title": "Diff gutter",
+      "url": "https://github.com/micro-editor/micro/pull/1487",
+      "created": "2020-02-08T09:15:50Z",
+      "state": "closed",
+      "merged_at": "2020-02-10T05:30:31Z",
+      "draft": false
+    },
+    {
+      "repository": "smacker/go-tree-sitter",
+      "number": 28,
+      "title": "Add binding for ts_parser_parse",
+      "url": "https://github.com/smacker/go-tree-sitter/pull/28",
+      "created": "2020-02-01T05:30:44Z",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "smacker/go-tree-sitter",
+      "number": 27,
+      "title": "Add more query API bindings",
+      "url": "https://github.com/smacker/go-tree-sitter/pull/27",
+      "created": "2020-01-25T06:07:02Z",
+      "state": "closed",
+      "merged_at": "2020-01-26T15:29:09Z",
+      "draft": false
+    },
+    {
+      "repository": "micro-editor/micro",
+      "number": 1466,
+      "title": "Syntax highlighting with tree-sitter",
+      "url": "https://github.com/micro-editor/micro/pull/1466",
+      "created": "2020-01-25T05:50:22Z",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "curv3d/curv",
+      "number": 75,
+      "title": "New render function with support for material properties and multiple light sources",
+      "url": "https://github.com/curv3d/curv/pull/75",
+      "created": "2019-04-13T02:58:24Z",
+      "state": "closed",
+      "merged_at": "2019-06-29T11:05:54Z",
+      "draft": false
+    },
+    {
+      "repository": "tree-sitter/tree-sitter-python",
+      "number": 19,
+      "title": "Allow string prefixes to be either case",
+      "url": "https://github.com/tree-sitter/tree-sitter-python/pull/19",
+      "created": "2018-02-17T08:36:31Z",
+      "state": "closed",
+      "merged_at": "2018-03-03T00:56:40Z",
+      "draft": false
+    },
+    {
+      "repository": "atom/atom",
+      "number": 15080,
+      "title": "Replace font stack with Chromium 56's \"system-ui\" generic font family",
+      "url": "https://github.com/atom/atom/pull/15080",
+      "created": "2017-07-23T13:29:15Z",
+      "state": "closed",
+      "merged_at": "2018-02-14T01:35:05Z",
+      "draft": false
+    },
+    {
+      "repository": "martanne/vis",
+      "number": 585,
+      "title": "Gutter API",
+      "url": "https://github.com/martanne/vis/pull/585",
+      "created": "2017-06-17T08:40:46Z",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "martanne/vis",
+      "number": 579,
+      "title": "More theme improvements",
+      "url": "https://github.com/martanne/vis/pull/579",
+      "created": "2017-06-10T15:06:43Z",
+      "state": "closed",
+      "merged_at": "2017-06-27T19:25:43Z",
+      "draft": false
+    },
+    {
+      "repository": "martanne/vis",
+      "number": 576,
+      "title": "Improve appearance of line numbers and EOF markers",
+      "url": "https://github.com/martanne/vis/pull/576",
+      "created": "2017-06-04T13:17:15Z",
+      "state": "closed",
+      "merged_at": "2017-06-05T07:57:28Z",
+      "draft": false
+    },
+    {
+      "repository": "martanne/vis",
+      "number": 575,
+      "title": "Add option to hide EOF marker",
+      "url": "https://github.com/martanne/vis/pull/575",
+      "created": "2017-06-04T13:09:42Z",
+      "state": "closed",
+      "merged_at": "2017-06-27T19:25:43Z",
+      "draft": false
+    },
+    {
+      "repository": "atom-archive/tree-sitter-syntax",
+      "number": 1,
+      "title": "Semantic highlighting",
+      "url": "https://github.com/atom-archive/tree-sitter-syntax/pull/1",
+      "created": "2017-03-26T15:36:42Z",
+      "state": "closed",
+      "merged_at": null,
+      "draft": false
+    },
+    {
+      "repository": "atom/first-mate",
+      "number": 20,
+      "title": "Export \"Grammar\" class",
+      "url": "https://github.com/atom/first-mate/pull/20",
+      "created": "2014-06-08T08:19:29Z",
+      "state": "closed",
+      "merged_at": "2014-06-09T16:11:38Z",
+      "draft": false
+    },
+    {
+      "repository": "atom/atom",
+      "number": 2492,
+      "title": ":penguin: Make \"Developer Tools\" key binding match Chrome",
+      "url": "https://github.com/atom/atom/pull/2492",
+      "created": "2014-06-03T17:35:58Z",
+      "state": "closed",
+      "merged_at": "2014-06-03T17:37:43Z",
+      "draft": false
+    },
+    {
+      "repository": "sublimehq/package_control_channel",
+      "number": 3243,
+      "title": "Add GTKDarkThemeVariantSetter package",
+      "url": "https://github.com/sublimehq/package_control_channel/pull/3243",
+      "created": "2014-05-17T14:44:59Z",
+      "state": "closed",
+      "merged_at": "2014-05-23T18:11:17Z",
+      "draft": false
+    },
+    {
+      "repository": "CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers",
+      "number": 93,
+      "title": "Some small fixes",
+      "url": "https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/pull/93",
+      "created": "2013-07-03T15:41:11Z",
+      "state": "open",
+      "merged_at": null,
+      "draft": false
+    }
+  ],
+  "additional_records": [
+    {
+      "type": "preprint",
+      "title": "Don't Repeat Yourself: Stopping Verbatim Loops at Sampling Time",
+      "url": "https://arxiv.org/abs/2608.22761",
+      "authors": [
+        "Philipp Emanuel Weidmann",
+        "Allen Roush",
+        "Judah Goldfeder",
+        "Sanjay Basu",
+        "Ravid Shwartz-Ziv"
+      ],
+      "date": "2026-08-24",
+      "application": "Use original DRY for bounded open-model loop experiments; structural research repetition separately detect state-equivalent actions."
+    },
+    {
+      "type": "preprint",
+      "title": "XTC: Head-Aware Sampling by Excluding Top Choices",
+      "url": "https://arxiv.org/abs/2608.22758",
+      "authors": [
+        "Philipp Emanuel Weidmann",
+        "Allen Roush",
+        "Judah Goldfeder",
+        "Sanjay Basu",
+        "Ravid Shwartz-Ziv"
+      ],
+      "date": "2026-08-24",
+      "application": "Explore alternative hypotheses, independently validate. Creativity not truth."
+    },
+    {
+      "type": "dataset",
+      "url": "https://huggingface.co/datasets/p-e-w/enwiki-pruned-embeddings-pca-100d",
+      "application": "2.84M rows, candidate retrieval; similarity not truth; audit lost dimensions and source revision."
+    },
+    {
+      "type": "model_collection",
+      "url": "https://huggingface.co/p-e-w",
+      "application": "30 listed models at retrieval; individual cards not fully audited. Oc-e-Non-v1 targets brevity; preserve complete reasoning."
+    },
+    {
+      "type": "package_account",
+      "url": "https://pypi.org/user/pew/",
+      "application": "5 project listings incl. python-ptrace; package-account association not proof of original authorship or exact code contribution."
+    },
+    {
+      "type": "blog",
+      "url": "https://worldwidemann.com/author/pew/",
+      "application": "14 posts shown; inspect archived older pages separately for complete bibliography."
+    },
+    {
+      "type": "security",
+      "url": "https://github.com/p-e-w/heretic-website",
+      "application": "Sigstore release signatures, GPG commit signatures, dependency lock and delayed updates."
+    }
+  ],
+  "limitations": [
+    "Source descriptions read from project README or profile; not full code audit of all 38. heretic-website README.md unavailable via connector, security page indexed by web.",
+    "External PR list does not include every review, issue, direct commit or other identity; fork ownership not original authorship.",
+    "No new integrations or tests claimed by this inventory; implementation requires compatibility/security review.",
+    "Hugging Face model list and dataset card only screened, not all model files or licenses. Preprints identified and abstracts reviewed, not exhaustive publication list."
+  ]
+}
