@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-08",
+  "studies": [
+    {
+      "id": "paired-polarity",
+      "run": 48024469676,
+      "status": "completed",
+      "tool": "lophius",
+      "scope": "three open models, synthetic paired questions",
+      "finding": "Prompt variants changed response preference in different directions; no universal polarity correction.",
+      "limit": "Small dependent samples, first-label accuracy.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48024469676"
+    },
+    {
+      "id": "self-audit",
+      "run": 48037583234,
+      "status": "completed",
+      "tool": "heretic, llm-beliefs, lophius",
+      "scope": "recorded assistant responses and open-model proxy",
+      "finding": "Heretic replay 12/12 is a same-context integration test; proxy first labels 11/12, 9/12, 8/12.",
+      "limit": "No independent GPT evaluation; no weight change.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48037583234"
+    },
+    {
+      "id": "evidence-calibration",
+      "run": 48041810475,
+      "status": "completed",
+      "tool": "lophius",
+      "scope": "72 Qwen 1.5B synthetic cases",
+      "finding": "28/72 correct labels, 11 invariant but wrong pairs.",
+      "limit": "First labels and format; no independent GPT measurements.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48041810475"
+    },
+    {
+      "id": "counterfactual-network",
+      "run": 48046878713,
+      "status": "completed",
+      "tool": "lophius",
+      "scope": "signed Horn topology with alternative derivations",
+      "finding": "Qwen 1.5B 4/24 exact raw, 1/24 valid trace, 1/24 corrupt trace; seven collateral changes.",
+      "limit": "Qwen 0.5B invalid format; no unique mechanism.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48046878713"
+    },
+    {
+      "id": "causal-evidence",
+      "run": 48049000226,
+      "status": "completed",
+      "tool": "lophius plus controlled decoder hooks",
+      "scope": "one pinned Qwen 1.5B Boolean topology",
+      "finding": "32 baselines, 21 correct; 384 interventions; sanity controls zero. At evidence positions in layers 0, 9, 18 mean signed blocked-A effects exceed decisive-A effects. Zero decisive prediction flips; six blocked flips in layer 0.",
+      "limit": "Four decisive cases per site; causal effect of specified patch only; no GPT internals.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48049000226"
+    },
+    {
+      "id": "source-provenance",
+      "run": 48049304543,
+      "status": "completed",
+      "tool": "lophius",
+      "scope": "100 synthetic report-source queries",
+      "finding": "Verdict 8/20 across all three arms; both counts correct 3/20, with two wrong corresponding raw verdicts.",
+      "limit": "No observed wrong-majority following by predefined measure; cannot identify cause.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48049304543"
+    },
+    {
+      "id": "optimal-evidence-acquisition",
+      "run": 48050599853,
+      "status": "in_progress_at_recording",
+      "tool": "lophius",
+      "scope": "72 partial provenance constraints, 216 queries",
+      "finding": "Exact reference previously checked: 35 determinate, 37 not; optimal query depth histogram 35/22/10/4/1.",
+      "limit": "Model result not yet verified.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48050599853"
+    }
+  ],
+  "literature": [
+    {
+      "id": "swartz-2008",
+      "title": "Guerilla Open Access Manifesto",
+      "year": 2008,
+      "url": "https://openlibrary.org/books/OL25421510M/Guerilla_Open_Access_Manifesto",
+      "role": "Open knowledge and public accessibility; inspiration, not software specification",
+      "review": "bibliographic"
+    },
+    {
+      "id": "dekleer-1986",
+      "title": "An assumption-based TMS",
+      "year": 1986,
+      "url": "https://doi.org/10.1016/0004-3702%2886%2990080-9",
+      "role": "Minimal support and alternative justifications; prior art",
+      "review": "abstract"
+    },
+    {
+      "id": "prov-dm",
+      "title": "W3C PROV Data Model",
+      "year": 2013,
+      "url": "https://www.w3.org/TR/prov-dm/",
+      "role": "Provenance vocabulary; RIE origin graph is a limited model, not PROV compliance",
+      "review": "recommendation excerpt"
+    },
+    {
+      "id": "zhang-nanda",
+      "title": "Towards Best Practices of Activation Patching in Language Models",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2309.16042",
+      "role": "Controlled intervention metrics; comparison experiment",
+      "review": "previous literature screening"
+    },
+    {
+      "id": "heimersheim-nanda",
+      "title": "How to use and interpret activation patching",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2404.15255",
+      "role": "Limits of causal interpretation",
+      "review": "previous literature screening"
+    },
+    {
+      "id": "farquhar",
+      "title": "Detecting hallucinations in large language models using semantic entropy",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41586-024-07421-0",
+      "role": "Entropy-based detection is limited; not equal to first-token entropy",
+      "review": "previous literature screening"
+    },
+    {
+      "id": "mcp-sdk",
+      "title": "Model Context Protocol Python SDK",
+      "year": 2026,
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "role": "Model-facing interoperability; v1 SDK pinned below v2",
+      "review": "current repository docs"
+    }
+  ],
+  "limits": "Curated descriptive records. Findings are source-linked observations, not proof of truth, independent replication, novelty or GPT improvement. Review depth is explicit."
+}
