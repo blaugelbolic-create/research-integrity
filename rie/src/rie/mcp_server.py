@@ -3,6 +3,7 @@
 from mcp.server.fastmcp import FastMCP
 from .core import analyze,regression,plan,compare_observations,review
 import json
+from .registry import registry
 mcp=FastMCP("Research Integrity Engine")
 def bounded(x):
     if len(json.dumps(x,ensure_ascii=False,allow_nan=False))>4000000:raise ValueError("input too large")
@@ -28,6 +29,10 @@ def compare_model_observations(rows: list[dict]) -> dict:
 def research_review(request: dict) -> dict:
     """Unified conditional evidence, regression, countermodel and observation review."""
     return review(bounded(request))
+@mcp.tool()
+def research_registry() -> dict:
+    """Read curated experiment and literature records with review limits."""
+    return registry()
 def main():
     mcp.run(transport="stdio")
 if __name__=="__main__":main()
