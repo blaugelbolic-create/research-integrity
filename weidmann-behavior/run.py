@@ -50,7 +50,7 @@ for group in ("shallow","deep"):
                 "Do not treat absence of a fact as proof of its negation.\nFacts and rules:\n"+row["theory"]+
                 "\nStatement: "+row["question"]+"\n"+choices+"\n")
             cases.append({"id":f"case-{len(cases):02d}","dataset_id":row["id"],"theory_sha256":th,
-                "depth":depth,"group":group,"config":row["config"],"theory":row["theory"],"question":row["question"],
+                "depth":int(row["maxD"]),"group":group,"config":row["config"],"theory":row["theory"],"question":row["question"],
                 "gold":label,"expected":mapping[label],"mapping":mapping,"prompt":prompt})
             count+=1
             if count==6:break
