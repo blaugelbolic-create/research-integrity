@@ -1,0 +1,49 @@
+name: Weidmann external behavior evaluation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weidmann-behavior.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: weidmann-external-behavior
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original diagnostic and scorer
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install './rie[lophius,heretic]' pyarrow
+          python -m pip freeze > environment.txt
+      - name: Evaluate actual model with paired interventions
+        run: python weidmann-behavior/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-behavior-records
+          path: |
+            benchmark-output/report.json
+            environment.txt
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blinded-review-packet
+          path: benchmark-output/blind-public.json
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blinded-review-key-do-not-open-before-rating
+          path: benchmark-key/private.json
+          retention-days: 30
