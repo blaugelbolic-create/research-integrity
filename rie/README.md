@@ -1,4 +1,4 @@
-# Research Integrity Engine (RIE) v0.1.0
+# Research Integrity Engine (RIE) v0.2.0
 
 A model-independent, open research verification toolkit. Inspired by Philipp Emanuel Weidmann's open diagnostic tools, Aaron Swartz's open-access work, and Oliver Tuma's research methodology based on the interdependence of evidence and conclusions. These are inspirations, not claims of endorsement, collaboration or scientific novelty.
 
@@ -68,3 +68,20 @@ Read the parent AGENTS.md and feedback/RESEARCH_OPERATING_STANDARD.md. New liter
 RIE evaluates declared structured inputs, not arbitrary mathematical prose or the validity of cited sources. An admitted item is a user/agent assumption, not automatically a verified fact. Source identity, origin graph, hypothesis coverage and independence must be established separately. RIE does not claim exhaustive mathematical proofs or robust decisions outside the supplied model. No demonstrated improvement of ChatGPT's actual research performance yet.
 
 License: AGPL-3.0-or-later for this subproject. Original upstream tools retain their own licenses. Parent repository files outside this directory retain their existing license.
+
+## v0.2 integrated research cycle
+
+The original kernel and the three original program adapters are retained. The CLI and MCP `research_review` now include source text checks and a non-certified closure status. New modules implement design principles of Waidrin (validated state), Maybe (preview), Tree-saw (failure reduction), Chatbot Clinic (blinded comparisons), and DRY (state-equivalent repetition detection). These new modules are RIE implementations, not claims that the original programs have been embedded. The sampler module separately uses the exact original DRY and XTC classes from the pinned textgen source.
+
+- `rie guarded-review request.json`: optional receipts containing item, retrieval_id, uri, version, locator, text, start, end. Codepoint offsets refer to supplied text. TEXT_MATCH is not authenticated source retrieval or truth; alias warnings detect matching locators/digests with inconsistent declared origin roots. No automatic merging.
+- `rie state-init packet.json`, `rie state-preview transition.json`, `rie state-commit commit.json`, `rie state-replay snapshot.json`: typed snapshots and hash-linked event replay. Preview takes {"state":snapshot,"operation":{"id":"e1","kind":"replace_packet","packet":new_packet,"reason":"why","receipts":optional_receipts}}. Commit additionally takes approval {"decision":"approve","preview_digest":...} and expected_head. These approval values must come from the actual user/application; they are not proof of identity. No external actions.
+- `rie ledger-create state.db input.json` (input {"packet":...,"receipts":[]}), `rie ledger-read state.db`, `rie ledger-apply state.db transition.json` (operation, approval, expected_head). SQLite transactions prevent stale writes. Local explicit paths only, no MCP filesystem access. Store backups and independently trusted head hashes. Current bound 64 events per snapshot; no silent truncation.
+- `rie blind cases.json` (each case id/task/rubric/responses [{model,text},{model,text}]); separate public packet and private mapping before giving the public packet to a rater. `rie blind-score votes.json` takes public, commitment, private, votes [{rater,case,preference,correctness:{A:PASS|FAIL|UNASSESSED,B:...}}]. Randomized order, separate preference and rubric judgments, tie and abstention. No automatic independent evaluation claim.
+- `rie falsify input.json` (packet,target,removed) recomputes each trial to reduce a status-changing set; single-deletion minimality, not a proof of globally minimal size. Differential oracle is separately tested on signed cyclic networks.
+- `rie samplers /path/to/textgen/modules/sampler_hijack.py MODEL REVISION prompts.json`. Install Lophius extras, obtain textgen source at commit c93f8871239550de2ccfe1e95d469aa82616f07e. Only original pinned Git blob c419384be420919b4f24fafb3a4cd03928de9cb6 accepted. Four arms: baseline, DRY, XTC, both. Explicit local execution only. No weights modified; no proprietary model access.
+
+New MCP tools are pure state-value operations, status regression minimization and scoring already collected blinded ratings. Do not send private blind keys to raters. Source retrieval, human approval and independent reference checks remain outside the trust boundary.
+
+The old plan `stop` is now false unless the caller declares exhaustive coverage. `conditional_stop` means agreement over enumerated worlds; `research_closure_certified` is always false. A caller's exhaustive flag is not an independent completeness proof.
+
+See the parent coverage audit for further priorities: original Waidrin/Chatbot Clinic compatibility, literature/source ingestion (wd2sql/Krill/PastEvents), symbolic hypothesis search (Sequencer/Savage), signed releases and independently curated benchmarks. These are not yet full original-program integrations.
