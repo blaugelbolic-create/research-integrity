@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 import argparse,json,sys,pathlib
-from .core import analyze,regression,plan,compare_observations
+from .core import analyze,regression,plan,compare_observations,review
 from . import adapters
 
 def load(p):
@@ -16,7 +16,7 @@ def main():
     p=argparse.ArgumentParser(description="Research Integrity Engine: external research checks")
     p.add_argument("--version",action="version",version="0.1.0")
     sub=p.add_subparsers(dest="command",required=True)
-    for name in ("analyze","plan","compare","beliefs-replay"):
+    for name in ("analyze","plan","compare","review","beliefs-replay"):
         q=sub.add_parser(name);q.add_argument("input")
         if name=="analyze":q.add_argument("--remove",action="append",default=[])
     q=sub.add_parser("regression");q.add_argument("before");q.add_argument("after")
@@ -28,6 +28,7 @@ def main():
         if a.command=="analyze":out=analyze(load(a.input),a.remove)
         elif a.command=="plan":out=plan(load(a.input))
         elif a.command=="compare":out=compare_observations(load(a.input))
+        elif a.command=="review":out=review(load(a.input))
         elif a.command=="regression":out=regression(load(a.before),load(a.after))
         elif a.command=="receipt":out=adapters.receipt(a.input,a.sha256)
         elif a.command=="lophius":out=adapters.lophius_run(a.model,a.revision,load(a.input),a.max_tokens)
