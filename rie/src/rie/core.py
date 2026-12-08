@@ -228,7 +228,7 @@ def plan(spec):
     decisions=sorted({worlds[i]["decision"] for i in feasible})
     return {"status":"DETERMINATE" if len(decisions)==1 else "INDISTINGUISHABLE" if cost is None else "NEEDS_EVIDENCE",
             "feasible":list(feasible),"decisions":decisions,"worst_case_cost":cost,"optimal_queries":list(actions),
-            "stop":len(decisions)==1,"coverage":"user-declared exhaustive set" if spec.get("exhaustive") is True else "enumerated examples only",
+            "stop":len(decisions)==1 and spec.get("exhaustive") is True,"conditional_stop":len(decisions)==1,"research_closure_certified":False,"coverage":"user-declared exhaustive set" if spec.get("exhaustive") is True else "enumerated examples only",
             "limits":"Conditional on declared worlds, decisions, exact answers and positive costs; completeness is not independently established."}
 
 def compare_observations(rows):
