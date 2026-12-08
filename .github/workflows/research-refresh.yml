@@ -1,0 +1,40 @@
+name: Verified research context refresh
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/research-refresh.yml', 'research-refresh/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: verified-research-context-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48034911520
+          github-token: ${{ github.token }}
+          name: reusable-research-context
+          path: inputs/prior
+      - name: Fetch both immutable public source revisions
+        run: |
+          git init public-lean
+          git -C public-lean remote add origin https://github.com/blaugelbolic-create/crystalline-lean-public-ci.git
+          git -C public-lean fetch --depth 1 origin 58ae95b6f96af6f7955a19b6ef8699cb4f520ec0
+          git -C public-lean fetch --depth 1 origin 5d67922b20d4c4b4664fbc3f62cf21678a3e0340
+          git -C public-lean checkout --detach FETCH_HEAD
+      - name: Check earlier source hashes, reconstruct current dependencies and exact cost difference
+        run: python research-refresh/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: refreshed-research-context
+          path: refresh-output/
+          retention-days: 30
