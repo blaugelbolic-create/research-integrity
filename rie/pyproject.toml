@@ -21,3 +21,6 @@ rie-mcp = "rie.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+rie = ["research_registry.json"]
