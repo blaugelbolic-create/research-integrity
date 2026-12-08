@@ -2,6 +2,7 @@
 import argparse,json,sys,pathlib
 from .core import analyze,regression,plan,compare_observations,review
 from . import adapters
+from .registry import registry
 
 def load(p):
     if p=="-":s=sys.stdin.read(4000001)
@@ -19,6 +20,7 @@ def main():
     for name in ("analyze","plan","compare","review","beliefs-replay"):
         q=sub.add_parser(name);q.add_argument("input")
         if name=="analyze":q.add_argument("--remove",action="append",default=[])
+    sub.add_parser("registry")
     q=sub.add_parser("regression");q.add_argument("before");q.add_argument("after")
     q=sub.add_parser("receipt");q.add_argument("input");q.add_argument("sha256")
     q=sub.add_parser("lophius");q.add_argument("input");q.add_argument("model");q.add_argument("revision");q.add_argument("--max-tokens",type=int,default=32)
@@ -29,6 +31,7 @@ def main():
         elif a.command=="plan":out=plan(load(a.input))
         elif a.command=="compare":out=compare_observations(load(a.input))
         elif a.command=="review":out=review(load(a.input))
+        elif a.command=="registry":out=registry()
         elif a.command=="regression":out=regression(load(a.before),load(a.after))
         elif a.command=="receipt":out=adapters.receipt(a.input,a.sha256)
         elif a.command=="lophius":out=adapters.lophius_run(a.model,a.revision,load(a.input),a.max_tokens)
