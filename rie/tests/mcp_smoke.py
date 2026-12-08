@@ -10,7 +10,7 @@ async def main():
         async with ClientSession(read,write) as session:
             await session.initialize()
             tools=await session.list_tools()
-            assert {"analyze_evidence","compare_versions","choose_evidence_query","compare_model_observations","research_review"}<={t.name for t in tools.tools}
+            assert {"analyze_evidence","compare_versions","choose_evidence_query","compare_model_observations","research_review","research_registry"}<={t.name for t in tools.tools}
             result=await session.call_tool("research_review",arguments={"request":request})
             assert not result.isError,result
             data=getattr(result,"structuredContent",None)
@@ -19,5 +19,5 @@ async def main():
             if "result" in data:data=data["result"]
             assert data["evidence"]["conclusions"]["P"]["status"]=="BOTH",data
             assert data["query_plan"]["optimal_queries"]==["inspect_N"]
-            print("Actual MCP session initialized; 5 tools discovered; unified review returned expected structured results.")
+            print("Actual MCP session initialized; 6 tools discovered; unified review returned expected structured results.")
 asyncio.run(main())
