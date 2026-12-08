@@ -65,11 +65,11 @@
     {
       "id": "optimal-evidence-acquisition",
       "run": 48050599853,
-      "status": "in_progress_at_recording",
+      "status": "completed",
       "tool": "lophius",
       "scope": "72 partial provenance constraints, 216 queries",
-      "finding": "Exact reference previously checked: 35 determinate, 37 not; optimal query depth histogram 35/22/10/4/1.",
-      "limit": "Model result not yet verified.",
+      "finding": "72 status queries: 37 correct. Optimal forced actions: 14/72 forward and 23/72 reverse. Both forced policies queried unnecessarily in all 35 determinate states; no successful full induced policy. Forward unrestricted action correctness 0/72; reverse 23/72.",
+      "limit": "Pinned Qwen 1.5B synthetic exact-copy problem; format and presentation confounds; not GPT behavior.",
       "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48050599853"
     }
   ],
@@ -129,7 +129,28 @@
       "url": "https://github.com/modelcontextprotocol/python-sdk",
       "role": "Model-facing interoperability; v1 SDK pinned below v2",
       "review": "current repository docs"
+    },
+    {
+      "id": "weidmann-dry",
+      "title": "Don't Repeat Yourself: Stopping Verbatim Loops at Sampling Time",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.22761",
+      "role": "Original DRY sampler; separate token repetition and semantic research-state repetition",
+      "review": "previous abstract screening"
+    },
+    {
+      "id": "weidmann-xtc",
+      "title": "XTC: Head-Aware Sampling by Excluding Top Choices",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.22758",
+      "role": "Alternative decoding; not a correctness measure",
+      "review": "previous abstract screening"
     }
   ],
-  "limits": "Curated descriptive records. Findings are source-linked observations, not proof of truth, independent replication, novelty or GPT improvement. Review depth is explicit."
+  "limits": "Curated descriptive records. Findings are source-linked observations, not proof of truth, independent replication, novelty or GPT improvement. Review depth is explicit.",
+  "coverage": {
+    "url": "https://github.com/blaugelbolic-create/research-integrity/blob/main/feedback/2026-12-08-weidmann-coverage.json",
+    "audit": "https://github.com/blaugelbolic-create/research-integrity/blob/main/feedback/2026-12-08-weidmann-gap-audit.md",
+    "scope": "38 public owner repositories and 37 external PRs found; incomplete career inventory"
+  }
 }
