@@ -1,0 +1,19 @@
+# Grimoire reproduction audit — 2026-12-08
+
+Original Heretic reproduction system: https://github.com/p-e-w/heretic#reproducibility-and-the-heretic-grimoire . Archive project: https://github.com/Vinay-Umrethe/Heretic-Grimoire . Contributors' documentation attributes reproduction implementation to Umrethe (#191), improvements to Weidmann (#303), automated reproduction jointly (#326), further fixes to Umrethe (#352). A native Heretic reproduce.json is not equivalent to a generic RIE research receipt. Exact reproduction depends on base weights and matching hardware/software environment. Grimoire is append-only collection of public reproducibility records, not an assurance of scientific validity or unconditional model availability.
+
+## Actual proof-checking experiment
+Run https://github.com/blaugelbolic-create/research-integrity/actions/runs/48079327725 ; frozen source commit 498b5d68e94a41614fd1ea41197b9bd502e987c8. Reference and Qwen2.5-0.5B jobs succeeded; Qwen2.5-1.5B job cancelled (log reports operation canceled); cross-model comparison skipped. The planned activation workflow's automatic success prerequisite therefore was not met by this run. No completed internal activation intervention or model modification claimed here.
+
+Three downloaded ZIPs matched published SHA-256:
+- certificate-small, 16179987572: cf637bf82005eeb3263482abecf3f3ad4afd8b05726e483cba224b2ae68b9280
+- certificate-reference, 16175307563: 7928fa09d4b4a64a61e2b66c78f27ec8486278a95b30deae3baba960a2bbdc83
+- verifier-holdout, 16174927589: 9084d082896fea7b02a96a85e87916228a56a90f82ab3e216139d7e1d617f0a6
+
+Actual local offline replay of all 192 recorded outputs and all six score summaries succeeded. Cross-check all 24 test and 6 example packets against holdout; recompute valid/invalid proof traces and exact error positions; match recorded prompts and candidate logits. Tamper test on copied archive correctly rejected the altered model-record ZIP. No fresh model inference or weight reproduction performed.
+Raw decision 8/24; label-only 9/24; verified trace 9/24 (3 gains, 2 losses); false label 7/24. Raw and demonstrated audit each 9/48, 0/24 valid traces accepted, 9/24 invalid traces localized, 0 complete correct pairs. Thus no demonstrated improvement in proof checking from demonstrations; small model rejected every valid proof. The one net gain on decisions does not establish reliable reasoning.
+
+Created local portable RIE-Grimoire-certificate-small.zip (190327 bytes; SHA256 fd64937878dda333e91d96690acfdcf95b7efe74b60db627315472a29437fe30), delivered in the conversation. Contains original artifacts, environment freeze, RIE-specific reproduce.json, standard-library replay.py, replay-result.json, README. Manifest SHA256 66d383927e40993f0db11a981a593a34862519aaebe9990eed20cd3e73feb041; replay.py SHA256 5343a8a6a8b43447744a385904f3d3edaaf8a043e6f2a1859d7dc9aab129f59f. Archive is not a permanent public GitHub release or a native Heretic manifest. No full hardware fingerprint, full source tree, model weights, digital signature, or external mirror. Current package supports offline evaluation replay only.
+
+## Integration requirement
+For benign scientific behavior interventions: freeze source, base model/revision, data and calibration split, random seeds, exact intervention direction/parameters, layer and position, environment fingerprint, raw outcomes and paired regressions. Preserve failures and partial runs append-only. Distinguish recorded-score replay, fresh inference reproduction, and actual weight reproduction. If an actual Heretic modification is later performed for scientific behavior, use the original native reproducibility export and validate restoration independently; do not label RIE JSON as Heretic-compatible. Archive only lawful, authorized material. No GPT internals accessible. No claim of model improvement. Existing scheduled RIE integration can track this unresolved work; no extra recurring task created.
