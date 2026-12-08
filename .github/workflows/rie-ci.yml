@@ -1,0 +1,105 @@
+name: RIE validation and package
+on:
+  push:
+    branches: [main]
+    paths: ['rie/**', '.github/workflows/rie-ci.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rie-validation
+  cancel-in-progress: false
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exhaustive and adversarial core tests (no external dependencies)
+        run: |
+          export PYTHONPATH="$PWD/rie/src"
+          python -m unittest discover -s rie/tests -p 'test_*.py' -v
+          python -m rie.cli review rie/examples/review.json > example-review.json
+          python -m rie.cli registry > registry.json
+          python - <<'PY'
+          import json
+          r=json.load(open("example-review.json"))
+          print(json.dumps({"targets":{k:x["status"] for k,x in r["evidence"]["conclusions"].items()},"optimal_queries":r["query_plan"]["optimal_queries"],"regression":{k:x["change"] for k,x in r["regression"]["targets"].items()},"obligations":r["obligations"]}))
+          PY
+      - name: Package verified core source and examples
+        run: |
+          git archive --format=zip --prefix=research-integrity-engine/ HEAD:rie > RIE-v0.1.0.zip
+          sha256sum RIE-v0.1.0.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RIE-v0.1.0
+          path: |
+            RIE-v0.1.0.zip
+            example-review.json
+            registry.json
+          retention-days: 30
+  mcp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install './rie[mcp]'
+      - name: Actual MCP client/server handshake and structured call
+        run: python rie/tests/mcp_smoke.py
+  weidmann:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: "4"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original packages and pinned LLM-Beliefs
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install './rie[lophius,heretic]'
+          git init upstream-beliefs
+          git -C upstream-beliefs remote add origin https://github.com/p-e-w/llm-beliefs.git
+          git -C upstream-beliefs fetch --depth 1 origin 720152ef878c789d054521cb50a215871e316724
+          git -C upstream-beliefs checkout --detach FETCH_HEAD
+          python -m pip install -e ./upstream-beliefs
+          python -m pip freeze > adapter-environment.txt
+      - name: Actual original adapters on bounded synthetic inputs
+        run: |
+          python - <<'PY'
+          import json
+          from rie.adapters import lophius_run,heretic_replay,beliefs_replay
+          model="Qwen/Qwen2.5-0.5B-Instruct"
+          rows=json.load(open("rie/examples/observations.json"))
+          heretic=heretic_replay(model,rows)
+          assert heretic["score"]==.5,heretic
+          beliefs=beliefs_replay(rows)
+          assert len(beliefs["classified"])==4
+          assert beliefs["comparison"]["pairs"]["invariance_invariant_wrong"]==1
+          l=lophius_run(model,"7ae557604adf67be50417f59c2c2f167def9a775",["A and B are true. Is A AND B true?","A is false. Is A true?","Given no information about P, is P necessarily true?"],8)
+          assert len(l["rows"])==3 and all(x["top_logits"] for x in l["rows"])
+          json.dump({"heretic":heretic,"beliefs":beliefs,"lophius":l},open("adapter-smoke.json","w"),indent=2)
+          print("Actual original adapters invoked: Heretic replay, LLM-Beliefs classification and Lophius generation. No weights modified.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-original-adapter-smoke
+          path: |
+            adapter-smoke.json
+            adapter-environment.txt
+          retention-days: 30
