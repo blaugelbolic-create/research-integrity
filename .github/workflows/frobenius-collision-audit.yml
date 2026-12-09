@@ -1,0 +1,39 @@
+name: Frobenius residue collision countermodels
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/frobenius_collision/**
+      - .github/workflows/frobenius-collision-audit.yml
+permissions:
+  contents: read
+concurrency:
+  group: frobenius-collision-audit-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install networkx==3.6.1
+      - run: python experiments/frobenius_collision/audit.py > frobenius-results.json
+      - run: |
+          python - <<'PY'
+          import json
+          rows=json.load(open('frobenius-results.json'))['results']
+          for r in rows:
+              print({k:v for k,v in r.items() if k != 'witness'})
+          r=next(r for r in rows if r['x']==100000 and r['moduli']==[786,822] and r['blocks']==1)
+          assert r['actual_overlap']==936
+          assert r['lcm']>r['x']
+          assert r['minimum_overlap']==0
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frobenius-countermodels
+          path: frobenius-results.json
