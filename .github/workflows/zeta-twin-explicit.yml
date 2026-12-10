@@ -1,0 +1,36 @@
+name: Zeta zeros and twin-prime explicit formula
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/zeta_twin_explicit/**
+      - .github/workflows/zeta-twin-explicit.yml
+permissions:
+  contents: read
+concurrency:
+  group: zeta-twin-explicit-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  zero-reconstruction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - run: |
+          set -o pipefail
+          python experiments/zeta_twin_explicit/audit.py --download | tee zeta-twin-results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zeta-twin-explicit-results
+          path: |
+            zeta-twin-results.json
+            zeros1
+          if-no-files-found: error
