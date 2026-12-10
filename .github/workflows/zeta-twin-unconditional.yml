@@ -1,0 +1,45 @@
+name: Unconditional zeta cutoff and reflected diagonal
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/zeta_twin_unconditional/**
+      - .github/workflows/zeta-twin-unconditional.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: zeta-twin-unconditional-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [arithmetic, reflection]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: matrix.mode == 'reflection'
+        uses: actions/download-artifact@v4
+        with:
+          name: zeta-twin-explicit-results
+          run-id: 48569544048
+          github-token: ${{ github.token }}
+      - run: python -m pip install numpy==2.3.5
+      - run: |
+          set -o pipefail
+          python experiments/zeta_twin_unconditional/audit.py --mode ${{ matrix.mode }} | tee audit-${{ matrix.mode }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unconditional-${{ matrix.mode }}
+          path: audit-${{ matrix.mode }}.json
+          if-no-files-found: error
