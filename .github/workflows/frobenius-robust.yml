@@ -1,0 +1,28 @@
+name: Frobenius robust collision audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/frobenius_robust/**
+      - .github/workflows/frobenius-robust.yml
+permissions:
+  contents: read
+concurrency:
+  group: frobenius-robust-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install networkx==3.6.1
+      - run: python experiments/frobenius_robust/audit.py | tee frobenius-robust.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frobenius-robust
+          path: frobenius-robust.json
