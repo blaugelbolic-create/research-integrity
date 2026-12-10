@@ -1,0 +1,41 @@
+name: Simultaneous residue and Chen roughness audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/frobenius_simultaneous/**
+      - .github/workflows/frobenius-simultaneous.yml
+permissions:
+  contents: read
+concurrency:
+  group: frobenius-simultaneous-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - run: |
+          set -o pipefail
+          python experiments/frobenius_simultaneous/audit.py | tee simultaneous-results.json
+          python - <<'PY'
+          import json
+          r=json.load(open('simultaneous-results.json'))
+          assert len(r['results'])==9 and len(r['rough_defect'])==12
+          t=next(x for x in r['results'] if x['X']==4000000 and x['alpha']==.26)
+          assert t['negative']['label_gap2']==0 and t['positive']['label_gap2']==44595
+          assert t['other_even_gaps_max_difference']==275
+          assert t['sum_max_reduced_discrepancy']==[154155,152293,119289]
+          q=next(x for x in r['rough_defect'] if x['X']==10000000 and x['exponent']=='3/11')
+          assert (q['S'],q['M'],q['T'],q['lower'])==(99556,60954,48427,38602)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: simultaneous-residue-roughness-audit
+          path: simultaneous-results.json
