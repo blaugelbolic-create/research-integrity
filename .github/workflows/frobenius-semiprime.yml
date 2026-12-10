@@ -1,0 +1,38 @@
+name: Frobenius semiprime replacement audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/frobenius_semiprime/**
+      - .github/workflows/frobenius-semiprime.yml
+permissions:
+  contents: read
+concurrency:
+  group: frobenius-semiprime-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6
+      - run: |
+          set -o pipefail
+          python experiments/frobenius_semiprime/audit.py | tee frobenius-semiprime.json
+          python - <<'PY'
+          import json
+          r=json.load(open('frobenius-semiprime.json'))['rows']
+          assert len(r)==42
+          assert sum(x['unreplaced_twins']==0 for x in r)==17
+          t=next(x for x in r if x['X']==10**7 and x['R']==2310 and x['blocks']==16)
+          assert (t['twins'],t['free'],t['unreplaced_twins'],t['all_prime_labels_deficit'])==(48427,250227,0,59686)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frobenius-semiprime
+          path: frobenius-semiprime.json
