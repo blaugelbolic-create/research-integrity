@@ -69,11 +69,19 @@ def main():
     ap.add_argument("--download",action="store_true")
     args=ap.parse_args()
     path=pathlib.Path(args.zeros)
+    source=URL
     if args.download:
-        with urllib.request.urlopen(URL,timeout=60) as f:path.write_bytes(f.read())
+        try:
+            with urllib.request.urlopen(URL,timeout=60) as f:path.write_bytes(f.read())
+        except Exception as exc:
+            import gzip, sys
+            print("Primary download failed: "+repr(exc),file=sys.stderr)
+            source="https://raw.githubusercontent.com/genezo13/suzuki-screw-function-boundaries/main/data/fixtures/odlyzko_zeros_100k.txt.gz"
+            with urllib.request.urlopen(source,timeout=60) as f:path.write_bytes(gzip.decompress(f.read()))
     raw=path.read_bytes();g=np.loadtxt(path)
     assert g.ndim==1 and len(g)==100000 and np.all(np.diff(g)>0)
-    assert abs(g[0]-14.134725142)<1e-8 and 74000<g[-1]<76000
+    anchors={0:14.134725142,1:21.022039639,29:101.317851006,99:236.524229666,99995:74918.370580227,99999:74920.827498994}
+    assert all(abs(g[k]-v)<1e-8 for k,v in anchors.items())
     rows=[audit(x,g) for x in args.scales]
-    print(json.dumps(dict(source=URL,sha256=hashlib.sha256(raw).hexdigest(),zeros=len(g),last_zero=float(g[-1]),scope="finite truncated explicit formula, sign-randomization controls only; no rigorous numeric error certification",results=rows),indent=2))
+    print(json.dumps(dict(source=source,canonical_source=URL,sha256=hashlib.sha256(raw).hexdigest(),zeros=len(g),last_zero=float(g[-1]),scope="finite truncated explicit formula, sign-randomization controls only; no rigorous numeric error certification",results=rows),indent=2))
 if __name__=="__main__":main()
