@@ -1,0 +1,40 @@
+name: Zeta diagonal and square-root prime distribution
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/zeta_twin_diagonal/**
+      - .github/workflows/zeta-twin-diagonal.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: zeta-twin-diagonal-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  diagonal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: zeta-twin-explicit-results
+          run-id: 48569544048
+          github-token: ${{ github.token }}
+      - run: python -m pip install numpy==2.3.5
+      - run: |
+          set -o pipefail
+          python experiments/zeta_twin_diagonal/audit.py zeros1 | tee zeta-diagonal.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zeta-twin-diagonal-results
+          path: zeta-diagonal.json
+          if-no-files-found: error
