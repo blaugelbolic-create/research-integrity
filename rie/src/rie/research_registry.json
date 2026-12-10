@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "studies": [
     {
       "id": "paired-polarity",
@@ -71,6 +71,20 @@
       "finding": "72 status queries: 37 correct. Optimal forced actions: 14/72 forward and 23/72 reverse. Both forced policies queried unnecessarily in all 35 determinate states; no successful full induced policy. Forward unrestricted action correctness 0/72; reverse 23/72.",
       "limit": "Pinned Qwen 1.5B synthetic exact-copy problem; format and presentation confounds; not GPT behavior.",
       "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48050599853"
+    },
+    {
+      "id": "external-proofwriter-behavior",
+      "run": 48068808074,
+      "status": "completed",
+      "tool": "lophius, heretic scorer",
+      "scope": "36 distinct ProofWriter OWA theories, balanced gold labels, Qwen2.5-1.5B-Instruct revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306; dataset revision ee4d22d49b8486786cbc01c0b6f6f6266e56f3bd",
+      "finding": "Offline recomputation of 144 archived records: baseline 12/36; intrinsic 13/36 (6 gains, 5 losses); oracle feedback 15/36 (7 gains, 4 losses); inverted feedback 12/36 (7 gains, 7 losses). All forced labels match candidate-logit argmax. Baseline True/False/Unknown correct 4/1/7 of 12 each; oracle 8/3/4.",
+      "limit": "One model, public test split with possible contamination; oracle uses gold labels, not deployable verifier. No fresh inference or independent explanation review; blinded key not opened. No GPT efficacy claim.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48068808074",
+      "job": 147485838119,
+      "artifact": 16174891542,
+      "artifact_sha256": "568a6c0ff95a5caa3a53fe9407099af6410e2b6f46ff103cdb4c1f976ae85f59",
+      "review": "job logs and downloaded artifact SHA-256 verified; archived label and paired-transition recomputation"
     }
   ],
   "literature": [
@@ -145,6 +159,38 @@
       "url": "https://arxiv.org/abs/2608.22758",
       "role": "Alternative decoding; not a correctness measure",
       "review": "previous abstract screening"
+    },
+    {
+      "id": "proofwriter-2021",
+      "title": "ProofWriter: Generating Implications, Proofs, and Abductive Statements over Natural Language",
+      "year": 2021,
+      "url": "https://aclanthology.org/2021.findings-acl.317/",
+      "role": "External benchmark for open-world entailment and proof generation; not arbitrary natural language.",
+      "review": "peer-reviewed Findings ACL, publication record and abstract"
+    },
+    {
+      "id": "huang-self-correction-2024",
+      "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "year": 2024,
+      "url": "https://openreview.net/forum?id=IkmD3fKBPQ",
+      "role": "Intrinsic correction may degrade reasoning; motivates paired gain/loss controls.",
+      "review": "peer-reviewed ICLR 2024, abstract"
+    },
+    {
+      "id": "kamoi-self-correction-2024",
+      "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+      "year": 2024,
+      "url": "https://aclanthology.org/2024.tacl-1.78/",
+      "role": "Evaluation design and reliable external feedback; oracle feedback is not a deployable verifier.",
+      "review": "peer-reviewed TACL, abstract"
+    },
+    {
+      "id": "wang-solver-2026",
+      "title": "Empirical Analysis of Chain-of-Thought and Solver-Augmented Large Language Models for Deductive Reasoning",
+      "year": 2026,
+      "url": "https://doi.org/10.1177/29498732261469484",
+      "role": "Single-pass comparison of solver augmentation and CoT on ProofWriter, PrOntoQA and LogicalDeduction; relevant to translation boundary.",
+      "review": "journal research article published 2026-07-28; abstract screening only"
     }
   ],
   "limits": "Curated descriptive records. Findings are source-linked observations, not proof of truth, independent replication, novelty or GPT improvement. Review depth is explicit.",
