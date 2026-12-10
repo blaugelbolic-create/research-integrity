@@ -1,0 +1,46 @@
+name: Rough prime-factor moment research
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/rough_factor_moments/**
+      - .github/workflows/rough-factor-moments.yml
+permissions:
+  contents: read
+concurrency:
+  group: rough-factor-moments-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  arithmetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - run: |
+          set -o pipefail
+          python experiments/rough_factor_moments/audit.py --large | tee arithmetic.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rough-factor-arithmetic
+          path: arithmetic.json
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.16.3
+      - run: |
+          set -o pipefail
+          python experiments/rough_factor_moments/geometry.py | tee geometry.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rough-factor-geometry
+          path: geometry.json
