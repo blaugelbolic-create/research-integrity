@@ -39,3 +39,16 @@ Nonprime prime powers cost O(sqrt(X) log^2 X)=o(X), so the left is the normalize
 
 ## Reproducibility
 First explicit formula run 48569181584 failed at source TLS before calculations. Repaired run 48569544048 succeeded; actual log source was the canonical Odlyzko URL (fallback not used); SHA256 3436c916a7878261ac183fd7b9448c9a4736b8bbccf1356874a6ce1788541632, 100000 ordinates, last 74920.827498994. At X=4000 direct Mangoldt correlation/X=.728859590237151, reconstructed=.7245575083323262; main=.02667025657266529, linear=.22628694439528926, same-zero=-.006911746327184335, cross=.478512053691556. 32 sign-randomization replicates for each scale preserve individual conjugate-pair quadratic terms but change cross and linear terms; mean .017714167978125472 at X=4000. This is a finite intervention, not an alternative zeta function or proof of independence. A second workflow uses the archived table by exact SHA, rather than downloading or rerunning the first analysis, to check Dplus against the independent arithmetic calculation and record the cross-height band matrix. See experiments/zeta_twin_diagonal. Verify its actual run logs before claiming completion.
+
+
+## Completed second CI receipt
+Run https://github.com/blaugelbolic-create/research-integrity/actions/runs/48570474611, job 149236810402, completed successfully. It reused the first run's archived zero table, SHA verified. Actual log outputs:
+X | Dminus/X | Dplus/X (finite zero sum) | Dplus/X (independent arithmetic sum)
+--- | --- | --- | ---
+100 | -0.006016408605164667 | -0.0002599217623425417 | -0.00025992176039138395
+500 | -0.006653395859565047 | 0.000027879337873581613 | 0.000027879337288416196
+1000 | -0.006773738872928802 | 0.0002409526947593815 | 0.00024095269508957363
+2000 | -0.0068086925179462274 | 0.0001104014432235335 | 0.00011040145513463644
+4000 | -0.006839035524895417 | -0.00007271080229124275 | -0.00007271078435941651
+
+Largest absolute difference in Dplus is <1.8e-11 in these 5 double-precision tests, not certified interval arithmetic. Dminus trend agrees with predicted RH-conditional limit -0.006860877553164641, not a proof of RH. For X=4000 the five bands [0,2X],(2X,4X],(4X,8X],(8X,16X],(16X,T] contribute total between-band .3131892714257443, within-band .15841103593862743 (includes same-zero diagonal), cross-index .4785120536915584. Removing same-zero diagonal from within-band gives .1653227822658141. Between-band terms account for ~65.45% of cross-index term in this finite experiment. No asymptotic positivity inferred. All valid prior results retained; no further CI rerun triggered by this receipt.
