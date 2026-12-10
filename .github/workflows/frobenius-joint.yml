@@ -1,0 +1,29 @@
+name: Frobenius joint projection audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/frobenius_joint/**
+      - .github/workflows/frobenius-joint.yml
+permissions:
+  contents: read
+concurrency:
+  group: frobenius-joint-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -o pipefail
+          python experiments/frobenius_joint/audit.py | tee frobenius-joint.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frobenius-joint
+          path: frobenius-joint.json
