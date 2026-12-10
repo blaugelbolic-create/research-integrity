@@ -52,3 +52,21 @@ For numeric w(u)=exp(1-1/[1-(4u-5)^2]) inside (1,1.5), zero outside, independent
 
 ## CI
 experiments/zeta_twin_local_pairs/audit.py, workflow zeta-twin-local-pairs.yml, uses exact archived SHA256 3436c916a7878261ac183fd7b9448c9a4736b8bbccf1356874a6ce1788541632 from run 48569544048. Independent matrix jobs X=100,300,600 test both T=64X and T=X log X, and X=100 repeats a finer quadrature mesh. Prefix sums evaluate every ordered near pair at selected difference thresholds, and include signed remainders. The finite height ratios and mesh precision are diagnostic choices, not asymptotic or proof requirements. Check actual run outputs before claiming verification.
+
+
+## Leading two-variable kernel and actual CI receipt
+Under RH the localized distinct-index sum can also be expressed, with error o(1), as
+K_local = (18c/(I X)) Re sum_(near pairs, distinct indices) sinc(c gamma/X)^8 exp(i Delta log X)
+  * integral w(u) exp(i Delta log u - 2i gamma/(X u)) du + o(1),
+where Delta=gamma-gamma', near pairs have both heights <=X log X and |Delta|<=4 log X. Indeed sinh(h rho)/(h rho) differs from sinc(c gamma/X) by O(1/X) uniformly by the uniform-interval integral representation; replacing the second sinc by the first costs O(log X/X) by its bounded derivative. Expanding log(u+2/X) and replacing gamma' by gamma costs O(log X/X) in phase uniformly, and the sqrt(u(u+2/X)) amplitude differs from u by O(1/X). Each normalized pair has coefficient O(1/X), and there are O(X log^4 X) ordered near pairs by the unit-bin zero counting bound; accumulated error is O(log^5 X/X)=o(1). This expression makes the dependence on absolute scaled height and the signed phase explicit, not just the gap histogram. Sinc is sin(t)/t, continuously extended at zero.
+
+Run https://github.com/blaugelbolic-create/research-integrity/actions/runs/48579227071 completed with all 3 matrix jobs successful, IDs 149268027966,149268028407,149268028649. Logs were retrieved and checked. At T=64X:
+X | zeros | direct J_w/X | pulse integral/X (mesh 64) | reconstructed/X | same-sign/X | opposite-sign/X | equal-index opposite-sign/X
+--- | --- | --- | --- | --- | --- | --- | ---
+100 | 6037 | .33264558490917856 | .3352436963217036 | .335243140918676 | -.000056320329511692566 | .26718922482306573 | -.018928205737577978
+300 | 21467 | .2664707157593734 | .26717603676598867 | .2671760757793239 | -.00005496038039170571 | .18800965134739803 | -.019459493477582995
+600 | 47169 | .2986279413171959 | .29901022550005385 | .2990097762614833 | -.00000925281957745664 | .22413922617307747 | -.019591083852087084
+
+For X=600, T=64X, the ordered pair cutoff Delta<=256 retained 30092937 of 2224914561 pairs and gave signed opposite-sign contribution .22413838954391113, remainder .0000008366291663342018. Cutoff 32 retained 3770147 pairs and left .02722814783327479; cutoff 128 gave a negative remainder -.00045031326023775575; cutoff 512 gave -.000000535511209515116. Thus the remainder is not monotone. These finite cutoffs are not the theorem's logarithmic cutoff at its asymptotic scale. At X=100 the mesh-96 reconstruction differs from mesh-64 by about 5.4e-15, but pulse quadrature differs by about 1.0e-6; this is a numerical consistency check, not a rigorous interval error bound.
+
+Important negative result: T=X log X is still far too low for these small X and this narrow c=.05 kernel. At X=100,300,600 the reconstructed correlation is .15326157025326292,.12221701444009564,.08257547173512142 respectively, much below the full pulse integral. This does not refute the asymptotic L2 tail bound (the constants depend on c); it precludes describing these runs as a numerical confirmation of accurate reconstruction at the asymptotic cutoff. No further run triggered for this receipt; no proof of the required lower bound.
