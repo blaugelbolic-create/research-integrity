@@ -1,0 +1,44 @@
+name: Continuous zeta twin-prime local pairs
+on:
+  workflow_dispatch:
+  push:
+    branches: [frobenius-collision-audit]
+    paths:
+      - experiments/zeta_twin_local_pairs/**
+      - .github/workflows/zeta-twin-local-pairs.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: zeta-twin-local-pairs-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  local-pairs:
+    strategy:
+      fail-fast: false
+      matrix:
+        scale: [100, 300, 600]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: zeta-twin-explicit-results
+          run-id: 48569544048
+          github-token: ${{ github.token }}
+      - run: python -m pip install numpy==2.3.5
+      - run: |
+          set -o pipefail
+          python experiments/zeta_twin_local_pairs/audit.py --X ${{ matrix.scale }} | tee local-pairs.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: local-pairs-${{ matrix.scale }}
+          path: local-pairs.json
+          if-no-files-found: error
