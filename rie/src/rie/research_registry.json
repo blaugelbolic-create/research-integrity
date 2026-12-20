@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-20",
   "studies": [
     {
       "id": "paired-polarity",
@@ -191,6 +191,22 @@
       "url": "https://doi.org/10.1177/29498732261469484",
       "role": "Single-pass comparison of solver augmentation and CoT on ProofWriter, PrOntoQA and LogicalDeduction; relevant to translation boundary.",
       "review": "journal research article published 2026-07-28; abstract screening only"
+    },
+    {
+      "id": "sadhu-derelab-2026",
+      "title": "DERELAB: Probing Defeasible Reasoning and Confirmation Bias in LLMs with a Generative Benchmark",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.emnlp-main.1625/",
+      "role": "External multi-turn benchmark with formally checked default and inheritance reasoning; compare evidence sensitivity and retention across updates. Default reasoning is not identical to RIE signed Horn semantics; independent reproduction and mapping required.",
+      "review": "Peer-reviewed EMNLP main proceedings, October 2026, DOI 10.18653/2026.emnlp-main.1625; original publication record and abstract reviewed 2026-12-20; no reproduction."
+    },
+    {
+      "id": "mancoridis-hitzig-2026",
+      "title": "The Consistency Dilemma in LLMs: Generator-Evaluator Agreement and Vulnerability to Mistakes",
+      "year": 2026,
+      "url": "https://proceedings.mlr.press/v306/mancoridis26a.html",
+      "role": "Generator-evaluator agreement is not correctness; authors report association between higher consistency and vulnerability to physician-validated mistakes across models. Motivates separate correctness and invariance metrics, not a causal claim.",
+      "review": "ICML 2026 proceedings, PMLR 306:86097-86142; publisher abstract screened 2026-12-20; no reproduction."
     }
   ],
   "limits": "Curated descriptive records. Findings are source-linked observations, not proof of truth, independent replication, novelty or GPT improvement. Review depth is explicit.",
@@ -198,5 +214,18 @@
     "url": "https://github.com/blaugelbolic-create/research-integrity/blob/main/feedback/2026-12-08-weidmann-coverage.json",
     "audit": "https://github.com/blaugelbolic-create/research-integrity/blob/main/feedback/2026-12-08-weidmann-gap-audit.md",
     "scope": "38 public owner repositories and 37 external PRs found; incomplete career inventory"
+  },
+  "validation": {
+    "run": 48503785776,
+    "head_sha": "bf5750798fabc116d12e8b63610568f6edd208f2",
+    "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48503785776",
+    "jobs": {
+      "kernel": 149004383751,
+      "mcp": 149004383335,
+      "weidmann": 149004385520
+    },
+    "finding": "Kernel and MCP jobs successful; 26 tests reported in kernel log; Weidmann job skipped. Package artifact 16382975823 available.",
+    "artifact_sha256": "282eefee51bb53e02308edc88a34dcf797d7e0c7d6ff4d8818f23f6b38839ade",
+    "review": "Job metadata and logs retrieved 2026-12-20; artifact digest metadata only, no fresh byte verification; technical validation, not model efficacy."
   }
 }
