@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-24",
   "studies": [
     {
       "id": "paired-polarity",
@@ -85,6 +85,20 @@
       "artifact": 16174891542,
       "artifact_sha256": "568a6c0ff95a5caa3a53fe9407099af6410e2b6f46ff103cdb4c1f976ae85f59",
       "review": "job logs and downloaded artifact SHA-256 verified; archived label and paired-transition recomputation"
+    },
+    {
+      "id": "verifier-holdout",
+      "run": 48077475815,
+      "status": "completed",
+      "tool": "RIE controlled-language compiler",
+      "scope": "150 disjoint theory hashes from pinned ProofWriter OWA test dataset ee4d22d49b8486786cbc01c0b6f6f6266e56f3bd; frozen compiler; no model inference",
+      "finding": "Controlled: 115/120 covered and correct, 0 wrong, 5 excluded/error. Paraphrase: 0/30 covered; intentionally unsupported by design, not evidence of failed model inference.",
+      "limit": "Same dataset generator; disjoint text hashes do not establish semantic independence. No external-domain or GPT efficacy claim; individual exclusion reasons not recomputed.",
+      "url": "https://github.com/blaugelbolic-create/research-integrity/actions/runs/48077475815",
+      "job": 147516173857,
+      "artifact": 16174927589,
+      "artifact_sha256": "9084d082896fea7b02a96a85e87916228a56a90f82ab3e216139d7e1d617f0a6",
+      "review": "Original job log, artifact metadata and holdout.py source reviewed 2026-12-24; ZIP bytes not independently checked."
     }
   ],
   "literature": [
@@ -207,6 +221,22 @@
       "url": "https://proceedings.mlr.press/v306/mancoridis26a.html",
       "role": "Generator-evaluator agreement is not correctness; authors report association between higher consistency and vulnerability to physician-validated mistakes across models. Motivates separate correctness and invariance metrics, not a causal claim.",
       "review": "ICML 2026 proceedings, PMLR 306:86097-86142; publisher abstract screened 2026-12-20; no reproduction."
+    },
+    {
+      "id": "queen-zou-shelf-life-2026",
+      "title": "The Shelf Life of LLM Findings",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.14811v1",
+      "role": "Longitudinal reevaluation of 50 findings across 20 models; authors report all nine reasoning findings weakened or expired. Motivates version-specific retesting, not universal transfer or a claim that RIE improves newer models.",
+      "review": "Preprint v1, 2026-12-09; original arXiv abstract and version history reviewed 2026-12-24; no independent reproduction."
+    },
+    {
+      "id": "zhang-multi-agent-memory-2026",
+      "title": "Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.22245v3",
+      "role": "Controlled document-review conflicts across three models; delegation improved paired retrieval but reduced conflict detection. Motivates preserving signed evidence through handoffs; RIE cannot recover omitted evidence.",
+      "review": "Preprint v3, 2026-12-15 (v1 2026-11-17); original arXiv abstract and version history reviewed 2026-12-24; no independent reproduction."
     }
   ],
   "limits": "Curated descriptive records. Findings are source-linked observations, not proof of truth, independent replication, novelty or GPT improvement. Review depth is explicit.",
