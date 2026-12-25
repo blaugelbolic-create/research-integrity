@@ -1,0 +1,279 @@
+[
+  {
+    "claim_id": 51,
+    "doc_id": 45638119,
+    "claim": "ALDH1 expression is associated with better breast cancer outcomes.",
+    "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+    "abstract": [
+      "Application of stem cell biology to breast cancer research has been limited by the lack of simple methods for identification and isolation of normal and malignant stem cells.",
+      "Utilizing in vitro and in vivo experimental systems, we show that normal and cancer human mammary epithelial cells with increased aldehyde dehydrogenase activity (ALDH) have stem/progenitor properties.",
+      "These cells contain the subpopulation of normal breast epithelium with the broadest lineage differentiation potential and greatest growth capacity in a xenotransplant model.",
+      "In breast carcinomas, high ALDH activity identifies the tumorigenic cell fraction, capable of self-renewal and of generating tumors that recapitulate the heterogeneity of the parental tumor.",
+      "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis.",
+      "These findings offer an important new tool for the study of normal and malignant breast stem cells and facilitate the clinical application of stem cell concepts."
+    ],
+    "label": "CONTRADICT",
+    "gold_sets": [
+      [
+        4
+      ]
+    ],
+    "oracle": [
+      4
+    ],
+    "note": "Sentence 4 links ALDH1 to poor, not better, prognosis."
+  },
+  {
+    "claim_id": 99,
+    "doc_id": 18810195,
+    "claim": "Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.",
+    "title": "Tyr26 phosphorylation of PGAM1 provides a metabolic advantage to tumours by stabilizing the active conformation",
+    "abstract": [
+      "How oncogenic signalling coordinates glycolysis and anabolic biosynthesis in cancer cells remains unclear.",
+      "We recently reported that the glycolytic enzyme phosphoglycerate mutase 1 (PGAM1) regulates anabolic biosynthesis by controlling intracellular levels of its substrate 3-phosphoglycerate and product 2-phosphoglycerate.",
+      "Here we report a novel mechanism in which Y26 phosphorylation enhances PGAM1 activation through release of inhibitory E19 that blocks the active site, stabilising cofactor 2,3-bisphosphoglycerate binding and H11 phosphorylation.",
+      "We also report the crystal structure of H11-phosphorylated PGAM1 and find that phospho-H11 activates PGAM1 at least in part by promoting substrate 3-phosphoglycerate binding.",
+      "Moreover, Y26 phosphorylation of PGAM1 is common in human cancer cells and contributes to regulation of 3-phosphoglycerate and 2-phosphoglycerate levels, promoting cancer cell proliferation and tumour growth.",
+      "As PGAM1 is a negative transcriptional target of TP53, and is therefore commonly upregulated in human cancers, these findings suggest that Y26 phosphorylation represents an additional acute mechanism underlying phosphoglycerate mutase 1 upregulation."
+    ],
+    "label": "UNKNOWN",
+    "gold_sets": [],
+    "oracle": [],
+    "note": "PGAM1 substrate binding addressed, but alizarin not mentioned."
+  },
+  {
+    "claim_id": 127,
+    "doc_id": 21598000,
+    "claim": "Arginine 90 in p150n is important for interaction with EB1.",
+    "title": "Structural basis for the activation of microtubule assembly by the EB1 and p150Glued complex.",
+    "abstract": [
+      "Plus-end tracking proteins, such as EB1 and the dynein/dynactin complex, regulate microtubule dynamics.",
+      "These proteins are thought to stabilize microtubules by forming a plus-end complex at microtubule growing ends with ill-defined mechanisms.",
+      "Here we report the crystal structure of two plus-end complex components, the carboxy-terminal dimerization domain of EB1 and the microtubule binding (CAP-Gly) domain of the dynactin subunit p150Glued.",
+      "Each molecule of the EB1 dimer contains two helices forming a conserved four-helix bundle, while also providing p150Glued binding sites in its flexible tail region.",
+      "Combining crystallography, NMR, and mutational analyses, our studies reveal the critical interacting elements of both EB1 and p150Glued, whose mutation alters microtubule polymerization activity.",
+      "Moreover, removal of the key flexible tail from EB1 activates microtubule assembly by EB1 alone, suggesting that the flexible tail negatively regulates EB1 activity.",
+      "We, therefore, propose that EB1 possesses an auto-inhibited conformation, which is relieved by p150Glued as an allosteric activator."
+    ],
+    "label": "UNKNOWN",
+    "gold_sets": [],
+    "oracle": [],
+    "note": "EB1/p150 interaction discussed; specific arginine 90 is not mentioned."
+  },
+  {
+    "claim_id": 132,
+    "doc_id": 7975937,
+    "claim": "Aspirin inhibits the production of PGE2.",
+    "title": "Cyclooxygenase-Dependent Tumor Growth through Evasion of Immunity",
+    "abstract": [
+      "The mechanisms by which melanoma and other cancer cells evade anti-tumor immunity remain incompletely understood.",
+      "Here, we show that the growth of tumors formed by mutant Braf(V600E) mouse melanoma cells in an immunocompetent host requires their production of prostaglandin E2, which suppresses immunity and fuels tumor-promoting inflammation.",
+      "Genetic ablation of cyclooxygenases (COX) or prostaglandin E synthases in Braf(V600E) mouse melanoma cells, as well as in Nras(G12D) melanoma or in breast or colorectal cancer cells, renders them susceptible to immune control and provokes a shift in the tumor inflammatory profile toward classic anti-cancer immune pathways.",
+      "This mouse COX-dependent inflammatory signature is remarkably conserved in human cutaneous melanoma biopsies, arguing for COX activity as a driver of immune suppression across species.",
+      "Pre-clinical data demonstrate that inhibition of COX synergizes with anti-PD-1 blockade in inducing eradication of tumors, implying that COX inhibitors could be useful adjuvants for immune-based therapies in cancer patients."
+    ],
+    "label": "UNKNOWN",
+    "gold_sets": [],
+    "oracle": [],
+    "note": "COX inhibition described, but aspirin itself is not named or tested."
+  },
+  {
+    "claim_id": 268,
+    "doc_id": 970012,
+    "claim": "Cold exposure increases BAT recruitment.",
+    "title": "Cold Exposure Promotes Atherosclerotic Plaque Growth and Instability via UCP1-Dependent Lipolysis",
+    "abstract": [
+      "Molecular mechanisms underlying the cold-associated high cardiovascular risk remain unknown.",
+      "Here, we show that the cold-triggered food-intake-independent lipolysis significantly increased plasma levels of small low-density lipoprotein (LDL) remnants, leading to accelerated development of atherosclerotic lesions in mice.",
+      "In two genetic mouse knockout models (apolipoprotein E(-/-) [ApoE(-/-)] and LDL receptor(-/-) [Ldlr(-/-)] mice), persistent cold exposure stimulated atherosclerotic plaque growth by increasing lipid deposition.",
+      "Furthermore, marked increase of inflammatory cells and plaque-associated microvessels were detected in the cold-acclimated ApoE(-/-) and Ldlr(-/-) mice, leading to plaque instability.",
+      "Deletion of uncoupling protein 1 (UCP1), a key mitochondrial protein involved in thermogenesis in brown adipose tissue (BAT), in the ApoE(-/-) strain completely protected mice from the cold-induced atherosclerotic lesions.",
+      "Cold acclimation markedly reduced plasma levels of adiponectin, and systemic delivery of adiponectin protected ApoE(-/-) mice from plaque development.",
+      "These findings provide mechanistic insights on low-temperature-associated cardiovascular risks."
+    ],
+    "label": "UNKNOWN",
+    "gold_sets": [],
+    "oracle": [],
+    "note": "Brown adipose tissue UCP1 is named, not recruitment of BAT."
+  },
+  {
+    "claim_id": 744,
+    "doc_id": 8460275,
+    "claim": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.",
+    "title": "The Utilization of Extracellular Proteins as Nutrients Is Suppressed by mTORC1",
+    "abstract": [
+      "Despite being surrounded by diverse nutrients, mammalian cells preferentially metabolize glucose and free amino acids.",
+      "Recently, Ras-induced macropinocytosis of extracellular proteins was shown to reduce a transformed cell's dependence on extracellular glutamine.",
+      "Here, we demonstrate that protein macropinocytosis can also serve as an essential amino acid source.",
+      "Lysosomal degradation of extracellular proteins can sustain cell survival and induce activation of mTORC1 but fails to elicit significant cell accumulation.",
+      "Unlike its growth-promoting activity under amino-acid-replete conditions, we discovered that mTORC1 activation suppresses proliferation when cells rely on extracellular proteins as an amino acid source.",
+      "Inhibiting mTORC1 results in increased catabolism of endocytosed proteins and enhances cell proliferation during nutrient-depleted conditions in vitro and within vascularly compromised tumors in vivo.",
+      "Thus, by preventing nutritional consumption of extracellular proteins, mTORC1 couples growth to availability of free amino acids.",
+      "These results may have important implications for the use of mTOR inhibitors as therapeutics."
+    ],
+    "label": "SUPPORT",
+    "gold_sets": [
+      [
+        2
+      ]
+    ],
+    "oracle": [
+      2
+    ],
+    "note": "Sentence 2 identifies protein macropinocytosis as amino acid source."
+  },
+  {
+    "claim_id": 793,
+    "doc_id": 8551160,
+    "claim": "Mitochondria are uninvolved in apoptosis.",
+    "title": "Mitochondria: Dynamic Organelles in Disease, Aging, and Development",
+    "abstract": [
+      "Mitochondria are the primary energy-generating system in most eukaryotic cells.",
+      "Additionally, they participate in intermediary metabolism, calcium signaling, and apoptosis.",
+      "Given these well-established functions, it might be expected that mitochondrial dysfunction would give rise to a simple and predictable set of defects in all tissues.",
+      "However, mitochondrial dysfunction has pleiotropic effects in multicellular organisms.",
+      "Clearly, much about the basic biology of mitochondria remains to be understood.",
+      "Here we discuss recent work that suggests that the dynamics (fusion and fission) of these organelles is important in development and disease."
+    ],
+    "label": "CONTRADICT",
+    "gold_sets": [
+      [
+        1
+      ]
+    ],
+    "oracle": [
+      0,
+      1
+    ],
+    "note": "Sentence 1 reports mitochondria participate in apoptosis; preceding sentence identifies subject."
+  },
+  {
+    "claim_id": 845,
+    "doc_id": 17741440,
+    "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+    "title": "Netting neutrophils in autoimmune small-vessel vasculitis",
+    "abstract": [
+      "Small-vessel vasculitis (SVV) is a chronic autoinflammatory condition linked to antineutrophil cytoplasm autoantibodies (ANCAs).",
+      "Here we show that chromatin fibers, so-called neutrophil extracellular traps (NETs), are released by ANCA-stimulated neutrophils and contain the targeted autoantigens proteinase-3 (PR3) and myeloperoxidase (MPO).",
+      "Deposition of NETs in inflamed kidneys and circulating MPO-DNA complexes suggest that NET formation triggers vasculitis and promotes the autoimmune response against neutrophil components in individuals with SVV."
+    ],
+    "label": "SUPPORT",
+    "gold_sets": [
+      [
+        1
+      ]
+    ],
+    "oracle": [
+      1
+    ],
+    "note": "Sentence 1 directly states NET release by ANCA-stimulated neutrophils."
+  },
+  {
+    "claim_id": 880,
+    "doc_id": 8426046,
+    "claim": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs",
+    "title": "Ribosome Profiling Provides Evidence that Large Noncoding RNAs Do Not Encode Proteins",
+    "abstract": [
+      "Large noncoding RNAs are emerging as an important component in cellular regulation.",
+      "Considerable evidence indicates that these transcripts act directly as functional RNAs rather than through an encoded protein product.",
+      "However, a recent study of ribosome occupancy reported that many large intergenic ncRNAs (lincRNAs) are bound by ribosomes, raising the possibility that they are translated into proteins.",
+      "Here, we show that classical noncoding RNAs and 5' UTRs show the same ribosome occupancy as lincRNAs, demonstrating that ribosome occupancy alone is not sufficient to classify transcripts as coding or noncoding.",
+      "Instead, we define a metric based on the known property of translation whereby translating ribosomes are released upon encountering a bona fide stop codon.",
+      "We show that this metric accurately discriminates between protein-coding transcripts and all classes of known noncoding transcripts, including lincRNAs.",
+      "Taken together, these results argue that the large majority of lincRNAs do not function through encoded proteins."
+    ],
+    "label": "SUPPORT",
+    "gold_sets": [
+      [
+        3
+      ]
+    ],
+    "oracle": [
+      3
+    ],
+    "note": "Sentence 3 equates ribosome occupation of lincRNAs and 5 prime UTRs; original claim OCR preserved."
+  },
+  {
+    "claim_id": 882,
+    "doc_id": 14803797,
+    "claim": "Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.",
+    "title": "Intestinal microbiota metabolism of L-carnitine, a nutrient in red meat, promotes atherosclerosis",
+    "abstract": [
+      "Intestinal microbiota metabolism of choline and phosphatidylcholine produces trimethylamine (TMA), which is further metabolized to a proatherogenic species, trimethylamine-N-oxide (TMAO).",
+      "We demonstrate here that metabolism by intestinal microbiota of dietary L-carnitine, a trimethylamine abundant in red meat, also produces TMAO and accelerates atherosclerosis in mice.",
+      "Omnivorous human subjects produced more TMAO than did vegans or vegetarians following ingestion of L-carnitine through a microbiota-dependent mechanism.",
+      "The presence of specific bacterial taxa in human feces was associated with both plasma TMAO concentration and dietary status.",
+      "Plasma L-carnitine levels in subjects undergoing cardiac evaluation (n = 2,595) predicted increased risks for both prevalent cardiovascular disease (CVD) and incident major adverse cardiac events (myocardial infarction, stroke or death), but only among subjects with concurrently high TMAO levels.",
+      "Chronic dietary L-carnitine supplementation in mice altered cecal microbial composition, markedly enhanced synthesis of TMA and TMAO, and increased atherosclerosis, but this did not occur if intestinal microbiota was concurrently suppressed.",
+      "In mice with an intact intestinal microbiota, dietary supplementation with TMAO or either carnitine or choline reduced in vivo reverse cholesterol transport.",
+      "Intestinal microbiota may thus contribute to the well-established link between high levels of red meat consumption and CVD risk."
+    ],
+    "label": "CONTRADICT",
+    "gold_sets": [
+      [
+        2
+      ]
+    ],
+    "oracle": [
+      2
+    ],
+    "note": "Sentence 2 reports more, not less, TMAO in omnivores than vegans or vegetarians; claim OCR preserved."
+  },
+  {
+    "claim_id": 993,
+    "doc_id": 16472469,
+    "claim": "Pyridostatin destabilizes the G - quadruplex in the telomeric region.",
+    "title": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds",
+    "abstract": [
+      "G-quadruplex (G4)-forming genomic sequences, including telomeres, represent natural replication fork barriers.",
+      "Stalled replication forks can be stabilized and restarted by homologous recombination (HR), which also repairs DNA double-strand breaks (DSBs) arising at collapsed forks.",
+      "We have previously shown that HR facilitates telomere replication.",
+      "Here, we demonstrate that the replication efficiency of guanine-rich (G-rich) telomeric repeats is decreased significantly in cells lacking HR.",
+      "Treatment with the G4-stabilizing compound pyridostatin (PDS) increases telomere fragility in BRCA2-deficient cells, suggesting that G4 formation drives telomere instability.",
+      "Remarkably, PDS reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression and by enhancing the replication defect intrinsic to HR deficiency.",
+      "PDS toxicity extends to HR-defective cells that have acquired olaparib resistance through loss of 53BP1 or REV7.",
+      "Altogether, these results highlight the therapeutic potential of G4-stabilizing drugs to selectively eliminate HR-compromised cells and tumors, including those resistant to PARP inhibition."
+    ],
+    "label": "CONTRADICT",
+    "gold_sets": [
+      [
+        4
+      ]
+    ],
+    "oracle": [
+      0,
+      4
+    ],
+    "note": "Sentence 4 explicitly describes pyridostatin as G4-stabilizing; telomeric fragility is a different measured property."
+  },
+  {
+    "claim_id": 1062,
+    "doc_id": 20381484,
+    "claim": "S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.",
+    "title": "GAPDH Mediates Nitrosylation of Nuclear Proteins",
+    "abstract": [
+      "S-nitrosylation of proteins by nitric oxide is a major mode of signalling in cells.",
+      "S-nitrosylation can mediate the regulation of a range of proteins, including prominent nuclear proteins, such as HDAC2 (ref.",
+      "2) and PARP1 (ref.",
+      "3).",
+      "The high reactivity of the nitric oxide group with protein thiols, but the selective nature of nitrosylation within the cell, implies the existence of targeting mechanisms.",
+      "Specificity of nitric oxide signalling is often achieved by the binding of nitric oxide synthase (NOS) to target proteins, either directly or through scaffolding proteins such as PSD-95 (ref.",
+      "5) and CAPON.",
+      "As the three principal isoforms of NOS--neuronal NOS (nNOS), endothelial NOS (eNOS) and inducible NOS (iNOS)--are primarily non-nuclear, the mechanisms by which nuclear proteins are selectively nitrosylated have been elusive.",
+      "Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) is physiologically nitrosylated at its Cys 150 residue.",
+      "Nitrosylated GAPDH (SNO-GAPDH) binds to Siah1, which possesses a nuclear localization signal, and is transported to the nucleus.",
+      "Here, we show that SNO-GAPDH physiologically transnitrosylates nuclear proteins, including the deacetylating enzyme sirtuin-1 (SIRT1), histone deacetylase-2 (HDAC2) and DNA-activated protein kinase (DNA-PK).",
+      "Our findings reveal a novel mechanism for targeted nitrosylation of nuclear proteins and suggest that protein-protein transfer of nitric oxide groups may be a general mechanism in cellular signal transduction."
+    ],
+    "label": "SUPPORT",
+    "gold_sets": [
+      [
+        10
+      ]
+    ],
+    "oracle": [
+      10
+    ],
+    "note": "Sentence 10 explicitly names SNO-GAPDH and HDAC2/SIRT1."
+  }
+]
