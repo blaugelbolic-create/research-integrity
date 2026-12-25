@@ -27,10 +27,8 @@ jobs:
       fail-fast: false
       matrix:
         model: [qwen3-4b, qwen25-7b, mistral-7b, qwen25-14b]
-        cohort: [replication, natural]
+        cohort: [natural]
         mode: [direct, free]
-        exclude:
-          - {model: qwen3-4b, cohort: replication}
     env:
       MODEL_KEY: ${{ matrix.model }}
       COHORT: ${{ matrix.cohort }}
