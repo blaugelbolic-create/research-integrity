@@ -29,11 +29,12 @@ def validate(spec):
     for k in ("engine_sha256","model_sha256"):
         if not re.fullmatch(r"[0-9a-f]{64}",p[k]): raise ValueError("invalid SHA256")
     s=spec.get("settings")
-    if not isinstance(s,dict) or set(s)!={"max_tokens","temperature","seed","stream","top_logprobs"}: raise ValueError("explicit settings required")
+    if not isinstance(s,dict) or set(s)-{"thinking"}!={"max_tokens","temperature","seed","stream","top_logprobs"}: raise ValueError("explicit settings required")
     if type(s["max_tokens"]) is not int or not 1<=s["max_tokens"]<=512: raise ValueError("token budget")
     if type(s["seed"]) is not int or not 0<=s["seed"]<2**31: raise ValueError("seed")
     if type(s["temperature"]) not in (int,float) or not math.isfinite(s["temperature"]) or not 0<=s["temperature"]<=2: raise ValueError("temperature")
     if type(s["stream"]) is not bool or type(s["top_logprobs"]) is not int or not 0<=s["top_logprobs"]<=20: raise ValueError("stream/logprobs")
+    if "thinking" in s and type(s["thinking"]) is not bool: raise ValueError("thinking must be explicit boolean")
     cases=spec.get("cases")
     if not isinstance(cases,list) or not 1<=len(cases)<=32: raise ValueError("one to 32 cases required")
     ids=set(); observations=[]; pair_rows={}
@@ -58,6 +59,11 @@ def payload(spec,c):
     if s["top_logprobs"]:
         x.update(logprobs=True,top_logprobs=s["top_logprobs"])
     if s["stream"]: x["stream_options"]={"include_usage":True}
+    if "thinking" in s:
+        x["chat_template_kwargs"]={"enable_thinking":s["thinking"]}
+        if spec["backend"]=="oxinfer":
+            x["enable_thinking"]=s["thinking"]
+            if not s["thinking"]: x["reasoning_effort"]="none"
     return x
 
 def capture_one(spec,c,on_delta=None):
@@ -119,8 +125,9 @@ def capture_one(spec,c,on_delta=None):
         if out["finish"] not in ("stop","length","eos"): raise ValueError("missing or unsupported finish")
         # A local alias is not a cryptographic model identity. A mismatch cannot be scored.
         if out["returned_model"]!=spec["model"]: raise ValueError("returned model alias mismatch")
-        if not out["text"].strip(): raise ValueError("empty visible answer")
-        out["status"]="COMPLETE" if out["finish"] in ("stop","eos") else "TRUNCATED"
+        if out["finish"]=="length": out["status"]="TRUNCATED"
+        elif not out["text"].strip(): raise ValueError("empty visible answer")
+        else: out["status"]="COMPLETE"
     except (OSError,ValueError,TypeError,KeyError,AttributeError,urllib.error.URLError) as exc:
         # Keep partial text/frames, no raw error strings that might contain private headers.
         out["error"]=type(exc).__name__+": "+(str(exc) if isinstance(exc,ValueError) and len(str(exc))<120 else "transport or format failure")

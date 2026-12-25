@@ -33,3 +33,17 @@ Cache condition is not experimentally isolated in this smoke test. Use subsequen
 single-variable cold/warm controls before asserting bias. Confidence is not truth.
 Future connection to RIE's private live interface requires an explicit opt-in bridge
 and independent testing of markers; no model-mediated scoring is deployed here.
+
+## Follow-up diagnostic
+Initial run 51824993624: llama.cpp completed all eight Qwen3 calls with correct
+labels; Oxinfer returned HTTP success but eight empty visible completions at
+the token limit. Raw frames report a separate non-answer channel. The adapter now
+marks even empty length-limited replies as truncated, never correct. An explicit
+thinking option is recorded in the request; compare original 24-token settings
+with thinking disabled, then 128 tokens. Also compare both backends using a second
+model in Oxinfer's documented compatibility table:
+[Gemma3 1B](https://huggingface.co/ggml-org/gemma-3-1b-it-GGUF/blob/61333bac858461ec0c309b7baafdc408d7d2c381/gemma-3-1b-it-Q4_K_M.gguf)
+(806 MB, original Gemma license, SHA256 pinned). Distinguish model-specific failure
+from transport failure. This does not isolate native template implementation
+versus model decoding; avoid causal conclusions. Separate previous artifacts
+remain preserved, not reclassified or overwritten.

@@ -19,10 +19,10 @@ class Server(BaseHTTPRequestHandler):
         if mode=="redirect":
             self.send_response(307);self.send_header("Location","http://127.0.0.1:1/private");self.end_headers();return
         word="SUPPORTED" if q["messages"][-1]["content"]=="A" else "REFUTED"
-        label=word if mode!="free" else "A longer answer."
+        label="" if mode=="empty_length" else (word if mode!="free" else "A longer answer.")
         model="wrong" if mode=="alias" else q["model"]
         lp={"content":[{"token":label,"logprob":-0.1,"bytes":list(label.encode()),"top_logprobs":[]}]}
-        finish="length" if mode=="length" else "stop"
+        finish="length" if mode in ("length","empty_length") else "stop"
         self.send_response(200)
         if q["stream"]:
             self.send_header("Content-Type","text/event-stream");self.end_headers()
@@ -64,6 +64,12 @@ class TestLocal(unittest.TestCase):
     def test_length(self):
         self.server.mode="length";a=capture(self.spec)
         self.assertEqual(a["responses"][0]["status"],"TRUNCATED");self.assertIsNone(a["paired_review"])
+    def test_empty_truncation(self):
+        self.server.mode="empty_length";a=capture(self.spec)
+        self.assertEqual(a["responses"][0]["status"],"TRUNCATED");self.assertIsNone(a["paired_review"])
+    def test_thinking_options(self):
+        self.spec["settings"]["thinking"]=False;capture(self.spec)
+        self.assertTrue(all(q["reasoning_effort"]=="none" and q["chat_template_kwargs"]=={"enable_thinking":False} for _,q in self.server.requests))
     def test_alias(self):
         self.server.mode="alias";self.assertEqual(capture(self.spec)["completed"],0)
     def test_redirect(self):
