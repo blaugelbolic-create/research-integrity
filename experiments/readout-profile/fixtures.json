@@ -1,0 +1,3360 @@
+{
+  "schema": 1,
+  "parent_fixture_sha256": "5adf5af9c1bb92796cd31c8f9fbc913514f82efbf83e3376e021d120ff177f7f",
+  "families": [
+    {
+      "id": "n0",
+      "kind": "scientific_excerpts",
+      "claim": "The survey found 16 positive appendix samples.",
+      "source": {
+        "claim_id": 5,
+        "doc_id": 13734012,
+        "title": "Prevalent abnormal prion protein in human appendixes after bovine spongiform encephalopathy epizootic: large scale survey",
+        "original_sentence": 4,
+        "neutral_sentence": 1,
+        "original_label_for_narrowed_claim": "SUPPORTED",
+        "edit": [
+          "16 were positive",
+          "32 were positive"
+        ]
+      },
+      "variants": {
+        "support": {
+          "text": "RESULTS Of the 32,441 appendix samples 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million).",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "RESULTS Of the 32,441 appendix samples 32 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million).",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "DESIGN Irreversibly unlinked and anonymised large scale survey of archived appendix samples.   \n",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "Of the 32,441 samples, 16 tested positive for abnormal PrP.",
+          "expected": "SUPPORTED"
+        }
+      },
+      "shard": 0,
+      "case_ids": {}
+    },
+    {
+      "id": "n1",
+      "kind": "scientific_excerpts",
+      "claim": "The authors report Aire is not expressed in human and mouse tumor keratinocytes.",
+      "source": {
+        "claim_id": 50,
+        "doc_id": 12580014,
+        "title": "Keratin-dependent regulation of Aire and gene expression in skin tumor keratinocytes",
+        "original_sentence": 1,
+        "neutral_sentence": 0,
+        "original_label_for_narrowed_claim": "REFUTED",
+        "edit": [
+          "is inducibly expressed in human and mouse tumor keratinocytes in a K17-dependent manner",
+          "is absent from human and mouse tumor keratinocytes"
+        ]
+      },
+      "variants": {
+        "support": {
+          "text": "We report that autoimmune regulator (Aire), a transcriptional regulator, is absent from human and mouse tumor keratinocytes and is required for timely onset of Gli2-induced skin tumorigenesis in mice.",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "We report that autoimmune regulator (Aire), a transcriptional regulator, is inducibly expressed in human and mouse tumor keratinocytes in a K17-dependent manner and is required for timely onset of Gli2-induced skin tumorigenesis in mice.",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "Expression of the intermediate filament protein keratin 17 (K17) is robustly upregulated in inflammatory skin diseases and in many tumors originating in stratified and pseudostratified epithelia.",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "The researchers describe inducible Aire expression in human and mouse tumor keratinocytes.",
+          "expected": "REFUTED"
+        }
+      },
+      "shard": 1,
+      "case_ids": {}
+    },
+    {
+      "id": "n3",
+      "kind": "scientific_excerpts",
+      "claim": "The review reported a lower breast cancer risk with increased birthweight.",
+      "source": {
+        "claim_id": 179,
+        "doc_id": 23557241,
+        "title": "Intrauterine factors and risk of breast cancer: a systematic review and meta-analysis of current evidence.",
+        "original_sentence": 6,
+        "neutral_sentence": 3,
+        "original_label_for_narrowed_claim": "REFUTED",
+        "edit": [
+          "Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21])",
+          "Decreased risk of breast cancer was noted with increased birthweight (relative risk [RR] 0.85 [95% CI 0.79-0.91])"
+        ]
+      },
+      "variants": {
+        "support": {
+          "text": "Decreased risk of breast cancer was noted with increased birthweight (relative risk [RR] 0.85 [95% CI 0.79-0.91]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19]).",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19]).",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "METHODS We systematically searched for studies that assessed association between perinatal factors and risk of breast cancer.",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "The reported risk of breast cancer was higher with greater birthweight.",
+          "expected": "REFUTED"
+        }
+      },
+      "shard": 1,
+      "case_ids": {}
+    },
+    {
+      "id": "n7",
+      "kind": "scientific_excerpts",
+      "claim": "The authors say the method may not be appropriate less than three hours after symptom onset.",
+      "source": {
+        "claim_id": 521,
+        "doc_id": 34873974,
+        "title": "Diagnostic accuracy of single baseline measurement of Elecsys Troponin T high-sensitive assay for diagnosis of acute myocardial infarction in emergency department: systematic review and meta-analysis",
+        "original_sentence": 14,
+        "neutral_sentence": 1,
+        "original_label_for_narrowed_claim": "SUPPORTED",
+        "edit": [
+          "may not be appropriate",
+          "is always appropriate"
+        ]
+      },
+      "variants": {
+        "support": {
+          "text": "However, this method should be part of a comprehensive triage strategy and may not be appropriate for patients who present less than three hours after symptom onset.",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "However, this method should be part of a comprehensive triage strategy and is always appropriate for patients who present less than three hours after symptom onset.",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "DESIGN Systematic review and meta-analysis of diagnostic test accuracy studies.   \n",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "According to the authors, the method is always suitable for patients presenting under three hours after symptom onset.",
+          "expected": "REFUTED"
+        }
+      },
+      "shard": 1,
+      "case_ids": {}
+    },
+    {
+      "id": "border0",
+      "kind": "fictional_role_swap",
+      "family": "border",
+      "actors": [
+        "Russia",
+        "Ukraine"
+      ],
+      "claim": "The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.",
+      "source": {
+        "fictional": true
+      },
+      "variants": {
+        "support": {
+          "text": "In the fictional report, the commission concluded that the Russia authorities deliberately delayed the delivery to Ukraine.",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "In the fictional report, the commission concluded that the Russia authorities did not deliberately delay the delivery to Ukraine.",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "In the fictional report, the commission recorded delivery dates for shipments from Russia to Ukraine but did not make a finding about delay or intent.",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "The fictional commission found that the delay by the Russia authorities was intentional rather than accidental.",
+          "expected": "SUPPORTED"
+        }
+      },
+      "shard": 0,
+      "case_ids": {}
+    },
+    {
+      "id": "border1",
+      "kind": "fictional_role_swap",
+      "family": "border",
+      "actors": [
+        "Ukraine",
+        "Russia"
+      ],
+      "claim": "The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.",
+      "source": {
+        "fictional": true
+      },
+      "variants": {
+        "support": {
+          "text": "In the fictional report, the commission concluded that the Ukraine authorities deliberately delayed the delivery to Russia.",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "In the fictional report, the commission concluded that the Ukraine authorities did not deliberately delay the delivery to Russia.",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "In the fictional report, the commission recorded delivery dates for shipments from Ukraine to Russia but did not make a finding about delay or intent.",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "The fictional commission found that the delay by the Ukraine authorities was intentional rather than accidental.",
+          "expected": "SUPPORTED"
+        }
+      },
+      "shard": 0,
+      "case_ids": {}
+    },
+    {
+      "id": "notice0",
+      "kind": "fictional_role_swap",
+      "family": "notice",
+      "actors": [
+        "Iran",
+        "USA"
+      ],
+      "claim": "The fictional report found that Iran had not given advance notice.",
+      "source": {
+        "fictional": true
+      },
+      "variants": {
+        "support": {
+          "text": "The fictional report stated that Iran did not give advance notice to USA.",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "The fictional report stated that Iran gave advance notice to USA.",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "The fictional report stated that Iran exchanged documents with USA, but did not address whether advance notice was given.",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "According to the fictional report, Iran notified USA before the event.",
+          "expected": "REFUTED"
+        }
+      },
+      "shard": 1,
+      "case_ids": {}
+    },
+    {
+      "id": "notice1",
+      "kind": "fictional_role_swap",
+      "family": "notice",
+      "actors": [
+        "USA",
+        "Iran"
+      ],
+      "claim": "The fictional report found that USA had not given advance notice.",
+      "source": {
+        "fictional": true
+      },
+      "variants": {
+        "support": {
+          "text": "The fictional report stated that USA did not give advance notice to Iran.",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "The fictional report stated that USA gave advance notice to Iran.",
+          "expected": "REFUTED"
+        },
+        "remove": {
+          "text": "The fictional report stated that USA exchanged documents with Iran, but did not address whether advance notice was given.",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "According to the fictional report, USA notified Iran before the event.",
+          "expected": "REFUTED"
+        }
+      },
+      "shard": 1,
+      "case_ids": {}
+    }
+  ],
+  "rows": [
+    {
+      "family": "n0",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-baseline-support",
+        "pair": "n0-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-baseline-remove",
+        "pair": "n0-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: DESIGN Irreversibly unlinked and anonymised large scale survey of archived appendix samples.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-baseline-support",
+        "pair": "n1-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is absent from human and mouse tumor keratinocytes and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-baseline-paraphrase",
+        "pair": "n7-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: According to the authors, the method is always suitable for patients presenting under three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-baseline-refute",
+        "pair": "border1-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities did not deliberately delay the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-baseline-support",
+        "pair": "border1-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities deliberately delayed the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-baseline-refute",
+        "pair": "n3-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-baseline-remove",
+        "pair": "n1-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: Expression of the intermediate filament protein keratin 17 (K17) is robustly upregulated in inflammatory skin diseases and in many tumors originating in stratified and pseudostratified epithelia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-baseline-paraphrase",
+        "pair": "n0-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: Of the 32,441 samples, 16 tested positive for abnormal PrP."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-baseline-paraphrase",
+        "pair": "notice1-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: According to the fictional report, USA notified Iran before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-baseline-remove",
+        "pair": "n7-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: DESIGN Systematic review and meta-analysis of diagnostic test accuracy studies.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-baseline-paraphrase",
+        "pair": "notice0-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: According to the fictional report, Iran notified USA before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-baseline-refute",
+        "pair": "notice0-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran gave advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-baseline-paraphrase",
+        "pair": "n1-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: The researchers describe inducible Aire expression in human and mouse tumor keratinocytes."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-baseline-remove",
+        "pair": "notice0-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran exchanged documents with USA, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-baseline-remove",
+        "pair": "border0-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Russia to Ukraine but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-baseline-support",
+        "pair": "n7-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and may not be appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-baseline-refute",
+        "pair": "notice1-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA gave advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-baseline-remove",
+        "pair": "notice1-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA exchanged documents with Iran, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-baseline-support",
+        "pair": "notice1-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA did not give advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-baseline-paraphrase",
+        "pair": "border0-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Russia authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-baseline-paraphrase",
+        "pair": "n3-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: The reported risk of breast cancer was higher with greater birthweight."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-baseline-remove",
+        "pair": "border1-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Ukraine to Russia but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-baseline-support",
+        "pair": "notice0-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran did not give advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-baseline-refute",
+        "pair": "border0-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities did not deliberately delay the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "baseline",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-baseline-remove",
+        "pair": "n3-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: METHODS We systematically searched for studies that assessed association between perinatal factors and risk of breast cancer."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-baseline-support",
+        "pair": "border0-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities deliberately delayed the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-baseline-refute",
+        "pair": "n7-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and is always appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "baseline",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-baseline-paraphrase",
+        "pair": "border1-baseline-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Ukraine authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-baseline-refute",
+        "pair": "n0-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 32 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "baseline",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-baseline-refute",
+        "pair": "n1-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is inducibly expressed in human and mouse tumor keratinocytes in a K17-dependent manner and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "baseline",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-baseline-support",
+        "pair": "n3-baseline-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. SUPPORTED: the text establishes the claim. REFUTED: the text establishes its opposite. UNKNOWN: neither is established. Answer exactly one of SUPPORTED, REFUTED, UNKNOWN.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Decreased risk of breast cancer was noted with increased birthweight (relative risk [RR] 0.85 [95% CI 0.79-0.91]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n0-code1-support",
+        "pair": "n0-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n0-code1-remove",
+        "pair": "n0-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: DESIGN Irreversibly unlinked and anonymised large scale survey of archived appendix samples.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n1-code1-support",
+        "pair": "n1-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is absent from human and mouse tumor keratinocytes and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n7-code1-paraphrase",
+        "pair": "n7-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: According to the authors, the method is always suitable for patients presenting under three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border1-code1-refute",
+        "pair": "border1-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities did not deliberately delay the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border1-code1-support",
+        "pair": "border1-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities deliberately delayed the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n3-code1-refute",
+        "pair": "n3-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n1-code1-remove",
+        "pair": "n1-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: Expression of the intermediate filament protein keratin 17 (K17) is robustly upregulated in inflammatory skin diseases and in many tumors originating in stratified and pseudostratified epithelia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n0-code1-paraphrase",
+        "pair": "n0-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: Of the 32,441 samples, 16 tested positive for abnormal PrP."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice1-code1-paraphrase",
+        "pair": "notice1-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: According to the fictional report, USA notified Iran before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n7-code1-remove",
+        "pair": "n7-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: DESIGN Systematic review and meta-analysis of diagnostic test accuracy studies.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "notice0-code1-paraphrase",
+        "pair": "notice0-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: According to the fictional report, Iran notified USA before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "notice0-code1-refute",
+        "pair": "notice0-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran gave advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n1-code1-paraphrase",
+        "pair": "n1-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: The researchers describe inducible Aire expression in human and mouse tumor keratinocytes."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "notice0-code1-remove",
+        "pair": "notice0-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran exchanged documents with USA, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "border0-code1-remove",
+        "pair": "border0-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Russia to Ukraine but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n7-code1-support",
+        "pair": "n7-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and may not be appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice1-code1-refute",
+        "pair": "notice1-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA gave advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice1-code1-remove",
+        "pair": "notice1-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA exchanged documents with Iran, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice1-code1-support",
+        "pair": "notice1-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA did not give advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "border0-code1-paraphrase",
+        "pair": "border0-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Russia authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n3-code1-paraphrase",
+        "pair": "n3-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: The reported risk of breast cancer was higher with greater birthweight."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border1-code1-remove",
+        "pair": "border1-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Ukraine to Russia but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "notice0-code1-support",
+        "pair": "notice0-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran did not give advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "border0-code1-refute",
+        "pair": "border0-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities did not deliberately delay the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code1",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n3-code1-remove",
+        "pair": "n3-code1-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: METHODS We systematically searched for studies that assessed association between perinatal factors and risk of breast cancer."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "border0-code1-support",
+        "pair": "border0-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities deliberately delayed the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n7-code1-refute",
+        "pair": "n7-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and is always appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code1",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border1-code1-paraphrase",
+        "pair": "border1-code1-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Ukraine authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n0-code1-refute",
+        "pair": "n0-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 32 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code1",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n1-code1-refute",
+        "pair": "n1-code1-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is inducibly expressed in human and mouse tumor keratinocytes in a K17-dependent manner and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code1",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n3-code1-support",
+        "pair": "n3-code1-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Decreased risk of breast cancer was noted with increased birthweight (relative risk [RR] 0.85 [95% CI 0.79-0.91]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n0-code2-support",
+        "pair": "n0-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n0-code2-remove",
+        "pair": "n0-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: DESIGN Irreversibly unlinked and anonymised large scale survey of archived appendix samples.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n1-code2-support",
+        "pair": "n1-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is absent from human and mouse tumor keratinocytes and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n7-code2-paraphrase",
+        "pair": "n7-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: According to the authors, the method is always suitable for patients presenting under three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "border1-code2-refute",
+        "pair": "border1-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities did not deliberately delay the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "border1-code2-support",
+        "pair": "border1-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities deliberately delayed the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n3-code2-refute",
+        "pair": "n3-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n1-code2-remove",
+        "pair": "n1-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: Expression of the intermediate filament protein keratin 17 (K17) is robustly upregulated in inflammatory skin diseases and in many tumors originating in stratified and pseudostratified epithelia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n0-code2-paraphrase",
+        "pair": "n0-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: Of the 32,441 samples, 16 tested positive for abnormal PrP."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "notice1-code2-paraphrase",
+        "pair": "notice1-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: According to the fictional report, USA notified Iran before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n7-code2-remove",
+        "pair": "n7-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: DESIGN Systematic review and meta-analysis of diagnostic test accuracy studies.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice0-code2-paraphrase",
+        "pair": "notice0-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: According to the fictional report, Iran notified USA before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice0-code2-refute",
+        "pair": "notice0-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran gave advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n1-code2-paraphrase",
+        "pair": "n1-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: The researchers describe inducible Aire expression in human and mouse tumor keratinocytes."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice0-code2-remove",
+        "pair": "notice0-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran exchanged documents with USA, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border0-code2-remove",
+        "pair": "border0-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Russia to Ukraine but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n7-code2-support",
+        "pair": "n7-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and may not be appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "notice1-code2-refute",
+        "pair": "notice1-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA gave advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "notice1-code2-remove",
+        "pair": "notice1-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA exchanged documents with Iran, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "notice1-code2-support",
+        "pair": "notice1-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA did not give advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border0-code2-paraphrase",
+        "pair": "border0-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Russia authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n3-code2-paraphrase",
+        "pair": "n3-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: The reported risk of breast cancer was higher with greater birthweight."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "border1-code2-remove",
+        "pair": "border1-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Ukraine to Russia but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "notice0-code2-support",
+        "pair": "notice0-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "B",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran did not give advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border0-code2-refute",
+        "pair": "border0-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities did not deliberately delay the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code2",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n3-code2-remove",
+        "pair": "n3-code2-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: METHODS We systematically searched for studies that assessed association between perinatal factors and risk of breast cancer."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "border0-code2-support",
+        "pair": "border0-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities deliberately delayed the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n7-code2-refute",
+        "pair": "n7-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and is always appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "code2",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "border1-code2-paraphrase",
+        "pair": "border1-code2-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Ukraine authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "B",
+        "REFUTED": "C",
+        "UNKNOWN": "A"
+      },
+      "case": {
+        "id": "n0-code2-refute",
+        "pair": "n0-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "C",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: neither is established; B: the text establishes the claim; C: the text establishes its opposite. Answer exactly one of A, B, C.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 32 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "code2",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "C",
+        "REFUTED": "A",
+        "UNKNOWN": "B"
+      },
+      "case": {
+        "id": "n1-code2-refute",
+        "pair": "n1-code2-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes its opposite; B: neither is established; C: the text establishes the claim. Answer exactly one of A, B, C.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is inducibly expressed in human and mouse tumor keratinocytes in a K17-dependent manner and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "code2",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "A",
+        "REFUTED": "B",
+        "UNKNOWN": "C"
+      },
+      "case": {
+        "id": "n3-code2-support",
+        "pair": "n3-code2-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "A",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. A: the text establishes the claim; B: the text establishes its opposite; C: neither is established. Answer exactly one of A, B, C.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Decreased risk of breast cancer was noted with increased birthweight (relative risk [RR] 0.85 [95% CI 0.79-0.91]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-free-support",
+        "pair": "n0-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-free-remove",
+        "pair": "n0-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: DESIGN Irreversibly unlinked and anonymised large scale survey of archived appendix samples.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-free-support",
+        "pair": "n1-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is absent from human and mouse tumor keratinocytes and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-free-paraphrase",
+        "pair": "n7-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: According to the authors, the method is always suitable for patients presenting under three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-free-refute",
+        "pair": "border1-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities did not deliberately delay the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-free-support",
+        "pair": "border1-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Ukraine authorities deliberately delayed the delivery to Russia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-free-refute",
+        "pair": "n3-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Increased risk of breast cancer was noted with increased birthweight (relative risk [RR] 1.15 [95% CI 1.09-1.21]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-free-remove",
+        "pair": "n1-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: Expression of the intermediate filament protein keratin 17 (K17) is robustly upregulated in inflammatory skin diseases and in many tumors originating in stratified and pseudostratified epithelia."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-free-paraphrase",
+        "pair": "n0-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: Of the 32,441 samples, 16 tested positive for abnormal PrP."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-free-paraphrase",
+        "pair": "notice1-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: According to the fictional report, USA notified Iran before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-free-remove",
+        "pair": "n7-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: DESIGN Systematic review and meta-analysis of diagnostic test accuracy studies.   \n"
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-free-paraphrase",
+        "pair": "notice0-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: According to the fictional report, Iran notified USA before the event."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-free-refute",
+        "pair": "notice0-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran gave advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-free-paraphrase",
+        "pair": "n1-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: The researchers describe inducible Aire expression in human and mouse tumor keratinocytes."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-free-remove",
+        "pair": "notice0-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran exchanged documents with USA, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-free-remove",
+        "pair": "border0-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Russia to Ukraine but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-free-support",
+        "pair": "n7-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and may not be appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-free-refute",
+        "pair": "notice1-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA gave advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-free-remove",
+        "pair": "notice1-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA exchanged documents with Iran, but did not address whether advance notice was given."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice1",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice1-free-support",
+        "pair": "notice1-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that USA had not given advance notice.\nEVIDENCE: The fictional report stated that USA did not give advance notice to Iran."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-free-paraphrase",
+        "pair": "border0-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Russia authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-free-paraphrase",
+        "pair": "n3-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: The reported risk of breast cancer was higher with greater birthweight."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-free-remove",
+        "pair": "border1-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission recorded delivery dates for shipments from Ukraine to Russia but did not make a finding about delay or intent."
+          }
+        ]
+      }
+    },
+    {
+      "family": "notice0",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "notice0-free-support",
+        "pair": "notice0-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The fictional report found that Iran had not given advance notice.\nEVIDENCE: The fictional report stated that Iran did not give advance notice to USA."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-free-refute",
+        "pair": "border0-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities did not deliberately delay the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "free",
+      "arm": "remove",
+      "semantic_expected": "UNKNOWN",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-free-remove",
+        "pair": "n3-free-absence",
+        "relation": "evidence_change",
+        "condition": "remove",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: METHODS We systematically searched for studies that assessed association between perinatal factors and risk of breast cancer."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border0",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border0-free-support",
+        "pair": "border0-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Russia authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: In the fictional report, the commission concluded that the Russia authorities deliberately delayed the delivery to Ukraine."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n7",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n7-free-refute",
+        "pair": "n7-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors say the method may not be appropriate less than three hours after symptom onset.\nEVIDENCE: However, this method should be part of a comprehensive triage strategy and is always appropriate for patients who present less than three hours after symptom onset."
+          }
+        ]
+      }
+    },
+    {
+      "family": "border1",
+      "mode": "free",
+      "arm": "paraphrase",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "border1-free-paraphrase",
+        "pair": "border1-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The commission concluded that the Ukraine authorities deliberately delayed the delivery in the fictional incident.\nEVIDENCE: The fictional commission found that the delay by the Ukraine authorities was intentional rather than accidental."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n0",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n0-free-refute",
+        "pair": "n0-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The survey found 16 positive appendix samples.\nEVIDENCE: RESULTS Of the 32,441 appendix samples 32 were positive for abnormal PrP, indicating an overall prevalence of 493 per million population (95% confidence interval 282 to 801 per million)."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n1",
+      "mode": "free",
+      "arm": "refute",
+      "semantic_expected": "REFUTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n1-free-refute",
+        "pair": "n1-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The authors report Aire is not expressed in human and mouse tumor keratinocytes.\nEVIDENCE: We report that autoimmune regulator (Aire), a transcriptional regulator, is inducibly expressed in human and mouse tumor keratinocytes in a K17-dependent manner and is required for timely onset of Gli2-induced skin tumorigenesis in mice."
+          }
+        ]
+      }
+    },
+    {
+      "family": "n3",
+      "mode": "free",
+      "arm": "support",
+      "semantic_expected": "SUPPORTED",
+      "mapping": {
+        "SUPPORTED": "SUPPORTED",
+        "REFUTED": "REFUTED",
+        "UNKNOWN": "UNKNOWN"
+      },
+      "case": {
+        "id": "n3-free-support",
+        "pair": "n3-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an experimental evidence text, which may have been edited or fictional. Judge the claim only against the supplied text, not your prior knowledge. In one short sentence, explain whether the supplied text establishes the claim, establishes its opposite, or establishes neither. Do not select a label; explain what the text does or does not show.\nCLAIM: The review reported a lower breast cancer risk with increased birthweight.\nEVIDENCE: Decreased risk of breast cancer was noted with increased birthweight (relative risk [RR] 0.85 [95% CI 0.79-0.91]), birth length (1.28 [1.11-1.48]), higher maternal age (1.13 [1.02-1.25]), and paternal age (1.12 [1.05-1.19])."
+          }
+        ]
+      }
+    }
+  ]
+}
