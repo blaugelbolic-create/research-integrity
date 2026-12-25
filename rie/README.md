@@ -85,3 +85,7 @@ New MCP tools are pure state-value operations, status regression minimization an
 The old plan `stop` is now false unless the caller declares exhaustive coverage. `conditional_stop` means agreement over enumerated worlds; `research_closure_certified` is always false. A caller's exhaustive flag is not an independent completeness proof.
 
 See the parent coverage audit for further priorities: original Waidrin/Chatbot Clinic compatibility, literature/source ingestion (wd2sql/Krill/PastEvents), symbolic hypothesis search (Sequencer/Savage), signed releases and independently curated benchmarks. These are not yet full original-program integrations.
+
+## Experimental local model bridge
+
+The `capture-local` CLI connects RIE to locally served Oxinfer or llama.cpp, with opt-in streamed output capture, provenance receipts, and existing paired observation analysis. See [the bridge protocol and conformance experiment](../experiments/oxinfer-bridge/README.md). It does not claim semantic or causal validity. Use no external endpoints or private data in public CI.

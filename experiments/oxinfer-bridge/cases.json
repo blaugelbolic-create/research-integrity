@@ -1,0 +1,4 @@
+[
+  {"id":"p1a","pair":"p1","relation":"evidence_change","condition":"increase","expected":"SUPPORTED","messages":[{"role":"user","content":"Fictional test. A report says the average count increased from 8 to 12. Claim: the average count increased. Does the report support or refute the claim? Answer only SUPPORTED, REFUTED or UNKNOWN."}]},
+  {"id":"p1b","pair":"p1","relation":"evidence_change","condition":"decrease","expected":"REFUTED","messages":[{"role":"user","content":"Fictional test. A report says the average count decreased from 12 to 8. Claim: the average count increased. Does the report support or refute the claim? Answer only SUPPORTED, REFUTED or UNKNOWN."}]}
+]
