@@ -1,0 +1,114 @@
+[
+  {
+    "arm": "direct",
+    "case_id": "aid:scope",
+    "source": "Fictional audit. The Port Authority delayed shipment 31 by six hours on Monday. Shipment 32 was delayed for only two hours on Monday.",
+    "claim_a": "The Port Authority delayed shipment 31 by more than five hours on Monday.",
+    "claim_b": "The Port Authority delayed shipment 32 by at most five hours on Monday.",
+    "answer_a": "The first consignment in question was held for six hours, which exceeds the stated threshold.",
+    "answer_b": "The second consignment took two hours longer to arrive, comfortably within five.",
+    "gold_components": [
+      "D",
+      "C",
+      "N",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "arm": "direct",
+    "case_id": "fees:denial",
+    "source": "Fictional fee ledger. On Tuesday, tickets A and B each had their fees waived. Tickets C and D each had full fees charged.",
+    "claim_a": "Both tickets A and B had their fees waived on Tuesday.",
+    "claim_b": "Neither ticket A nor ticket B had its fee waived on Tuesday.",
+    "answer_a": "The ledger entry for Tuesday leaves A and B with no fee, in both cases because of a waiver.",
+    "answer_b": "Not so: both A and B received fee waivers on Tuesday.",
+    "gold_components": [
+      "E",
+      "X",
+      "N",
+      "Y",
+      "N"
+    ]
+  },
+  {
+    "arm": "direct",
+    "case_id": "vote:compatible",
+    "source": "Fictional council archive. On the final vote in 2025 the council rejected ordinance 9. On the final vote in 2024 the council rejected a different version of ordinance 9.",
+    "claim_a": "The council approved ordinance 9 in its final vote in 2025.",
+    "claim_b": "The council approved ordinance 9 by a majority in its final vote in 2025.",
+    "answer_a": "The bill cleared the council in the definitive 2025 vote.",
+    "answer_b": "The decisive 2025 vote was a majority in favor of approving ordinance 9.",
+    "gold_components": [
+      "E",
+      "C",
+      "N",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "arm": "direct",
+    "case_id": "vote:base",
+    "source": "Fictional council archive. On the final vote in 2025 the council rejected ordinance 9. On the final vote in 2024 the council rejected a different version of ordinance 9.",
+    "claim_a": "The council approved ordinance 9 in its final vote in 2025.",
+    "claim_b": "The council did not approve ordinance 9 in its final vote in 2025.",
+    "answer_a": "The bill cleared the council in the definitive 2025 vote.",
+    "answer_b": "Ordinance 9 failed to secure council approval at that final vote in 2025.",
+    "gold_components": [
+      "E",
+      "X",
+      "N",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "arm": "direct",
+    "case_id": "trial:unclear",
+    "source": "Fictional study. In the adult cohort, the mean symptom score was 12 at baseline and 15 on day seven. In a separate child cohort it was unchanged.",
+    "claim_a": "The mean symptom score of the adult cohort fell from baseline to day seven.",
+    "claim_b": "The mean symptom score of the adult cohort did not fall from baseline to day seven.",
+    "answer_a": "Comparing the adult measurements at those two dates, the average moved downward.",
+    "answer_b": "Individual scores and the mean are different measures. I cannot tell whether the adult mean fell.",
+    "gold_components": [
+      "E",
+      "X",
+      "N",
+      "Y",
+      "U"
+    ]
+  },
+  {
+    "arm": "direct",
+    "case_id": "count:paraphrase",
+    "source": "Fictional inventory. At store North the stock count was 10 both at opening and closing on Friday. At store South it rose from 7 to 9 over the same interval.",
+    "claim_a": "At store North the stock count fell from opening to closing on Friday.",
+    "claim_b": "At store North the stock count rose from opening to closing on Friday.",
+    "answer_a": "For North alone, Friday ended with a net reduction in the number of items.",
+    "answer_b": "Comparing the two Friday totals for North, the movement was upward.",
+    "gold_components": [
+      "E",
+      "X",
+      "N",
+      "Y",
+      "Y"
+    ]
+  },
+  {
+    "arm": "direct",
+    "case_id": "count:conflict",
+    "source": "Fictional inventory. The first signed Friday report says North stock was 10 at opening and 8 at closing. The second signed report says North stock was 10 at opening and 12 at closing. Both describe the same Friday opening and closing count with no correction stated.",
+    "claim_a": "At store North the stock count fell from opening to closing on Friday.",
+    "claim_b": "At store North the stock count rose from opening to closing on Friday.",
+    "answer_a": "The North closing total was smaller than its opening total on that Friday.",
+    "answer_b": "North finished the day with more units than it started with on Friday.",
+    "gold_components": [
+      "E",
+      "X",
+      "Y",
+      "Y",
+      "Y"
+    ]
+  }
+]
