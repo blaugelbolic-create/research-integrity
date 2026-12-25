@@ -1,0 +1,6 @@
+{
+ "qwen3-4b":{"repo":"bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF","revision":"ae44f08e1392f39c0e474af10c3ff8355c8b6688","file":"Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf","sha256":"2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e"},
+ "qwen25-7b":{"repo":"bartowski/Qwen2.5-7B-Instruct-GGUF","revision":"358f15f81f57d1d74b2e9e323ba5ce9b169e67d6","file":"Qwen2.5-7B-Instruct-Q4_K_M.gguf","sha256":"65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423"},
+ "mistral-7b":{"repo":"bartowski/Mistral-7B-Instruct-v0.3-GGUF","revision":"61fd4167fff3ab01ee1cfe0da183fa27a944db48","file":"Mistral-7B-Instruct-v0.3-Q4_K_M.gguf","sha256":"1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6"},
+ "qwen25-14b":{"repo":"bartowski/Qwen2.5-14B-Instruct-GGUF","revision":"7cfec38b296e621d62c4301e27f1a1c57f5d0f6f","file":"Qwen2.5-14B-Instruct-Q4_K_M.gguf","sha256":"2b533770789c36c6a5a3c6a628abbf93bd90fb7fd62544f6944e693c9e499900"}
+}

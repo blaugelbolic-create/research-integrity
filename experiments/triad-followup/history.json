@@ -1,0 +1,650 @@
+{
+  "origin_run": 51848471305,
+  "origin_commit": "f128581b8a5c80f3ee49ee85f37282e4f87eeaf5",
+  "excluded": [
+    {
+      "model": "qwen3-4b",
+      "id": "sf54-direct-refute",
+      "status": "TRUNCATED",
+      "receipt_sha256": "d2cb60b6152b529fd22f25db8e802d104e88e42b18bc5eb078d735359d751a08"
+    },
+    {
+      "model": "qwen25-14b",
+      "id": "sf922-direct-refute",
+      "status": "TRUNCATED",
+      "receipt_sha256": "2322930b33add6dca2838bb1dcf3b244ae73da0d61fcbe432a5ce71179a900c3"
+    }
+  ],
+  "rows": [
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "9d15d8b9cb6f57556cf1cfd18b6a4aef67ddc12796d0e69c64de6df680de7f93",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf922-direct-scope",
+      "answer": "REFUTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "df675bcfea09f0286b3b8eb68173336463f1cb739c4055774c654777200da1aa",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf163-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "35a934e1b02e7e778f62e1700fea5fc9cd3ff372ffe54f67f06dda6f7f7725d9",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf922-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "3cc7b5a54ccf16d38e1c59d95c3af56e4dafc1510a5810800c955efecc911db7",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf163-direct-refute",
+      "answer": "REFUTED\n\nExplanation: The claim states that \"bariatric surgery was consistently associated with postoperative increases in depression prevalence.\" However, the evidence explicitly states that bariatric surgery was \"consistently associated with postoperative decreases in the prevalence of depression\" (7 studies; 8%-74% decrease) and \"decreases in the severity of depressive symptoms.\" Therefore, the evidence directly contradicts the claim by showing a decrease, not an increase, in depression prevalence. The abstract establishes that the claim is false."
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "3630cf702db726206397d361c245dddbf9d7c52ac6ea1c234c7e0ea1cca1149f",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf248-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "a49aea9029212fcf222db435f93543e06824105f66f74f2e8facd11896e9e75e",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf54-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "e88085d6eee4fe0fa95793bc200ba0153c894012445fd22e2227d16f2a296bbe",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf1144-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "c05321d74a4241675616bcdb341bfba8be9f4c5fef7e60afbde9a56568a47a70",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf532-direct-scope",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "46a76122291b000f91d749e39843d9e0f33396315612e8c51bf26bd772c7250c",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf248-direct-scope",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "6ed29a3543be7a14e81b5324bedf1bf5057f13c7116b5ae23a06c621f3dba7cb",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf922-direct-refute",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "436f121f99482b85fe954052763bd2c07026bf25e8872b5214a5ad276a64b78c",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf532-direct-refute",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "ecd887e99dc80f8c1f1676df2735a63b6c949c426b964bd02cf7d08039b62e87",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf248-direct-refute",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "385cf040bc44c062f7b2b7f62282eca8a4d489524fd97d38ee0f738e5a4378a5",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf1144-direct-refute",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "5b2bda4ecd83fb884675a636bb2b2961eb81e7359e559b6453fbb9cb20c26faf",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf1144-direct-scope",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "7b20d4ee30bc9b6e4cec09b0f4d238b33fce97f22e21637a7918f53d570946ec",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf163-direct-scope",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "6db4828c938a678b7c287c998705306467b9a39f95fd21c982646c76c2de442a",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf54-direct-scope",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen3-4b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "a246c6d10b28a95afd5f719c118afb55e7ab81f8c12f8dbe5ca369c43a5ebf65",
+      "prior_plan_sha256": "26275fb1d68bb0d63b23b22da89fc809f145b189df96805a691ce5465ddd3507",
+      "id": "sf532-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "fec02631b6aed40ebb2a4453ec1002f8ff37a77b04a2e5f2c6f43678a1f317d8",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf922-direct-scope",
+      "answer": "REFUTED\n\nThe evidence provided in the abstract actually shows the opposite of the claim. The study was conducted on HIV patients who were already receiving HAART, not those who were not receiving it. The abstract states that \"A stable partnership is associated with a slower rate of progression to AIDS or death in HIV infected patients receiving HAART,\" which directly contradicts the claim that stable partnership is associated with slower progression in patients not receiving HAART."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "2c561f631b8bf069108bd02160330b461989986811410e6312f72b3487e88ccf",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf163-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract provides evidence that bariatric surgery was consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease) and the severity of depressive symptoms (6 studies; 40%-70% decrease). This directly supports the claim."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "6078e9f97208eeb626c32b511f166a977f4eef5543488737d859c91344dda584",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf922-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "65f06b3536d955ab0e0542df292bec96a5990c1127ef24224c18789bf35c46e8",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf163-direct-refute",
+      "answer": "REFUTED\n\nThe abstract indicates that bariatric surgery was consistently associated with postoperative decreases in the prevalence of depression and the severity of depressive symptoms, which contradicts the claim that bariatric surgery was consistently associated with postoperative increases in depression prevalence."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "877c75d37f39ae014c585c3ece0d903f2ddfb414690271d398a6a7f073f8243a",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf248-direct-support",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "988a7d8e21e7c1205d1cdec8abfbce105da5f1b5ff288dc259eda448633001cc",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf54-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract provides evidence that pharmacological activation of AMPK in myofibroblasts from human IPF lungs was associated with lower fibrotic activity. Specifically, it states that \"Pharmacological activation of AMPK in myofibroblasts from lungs of humans with IPF display lower fibrotic activity, along with enhanced mitochondrial biogenesis and normalization of sensitivity to apoptosis.\" This directly supports the claim."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "697f55c81379bc55db5f1a063f65363ab311eeb6733b9018e34e84cc9c92a4cf",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf1144-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract provides a detailed simulation that projects a 20% SSB tax in India would reduce type 2 diabetes incidence by 1.6% under the linear trend assumption. This directly supports the claim."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "a1cb5658b0d42e44e76d1a7f1e3ed0f108574df59d0c65ee39894764bcaf506d",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf532-direct-scope",
+      "answer": "SUPPORTED\n\nThe abstract provides a direct comparison of patency rates based on plasma fibrinogen concentration. It states that \"Patency was significantly higher by life table analysis in patients with a plasma fibrinogen concentration below the median than in those with a concentration above (90% v 57%, p less than 0.0002).\" This directly supports the claim."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "6b6a7540705c6fe252e744c6f18d3101a3b02c5f31df4f1b91f4913021fe166d",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf248-direct-scope",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "ccc78ea2941d91e0f97728e2e860922a0560273296182173d58f11aab4914550",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf54-direct-refute",
+      "answer": "REFUTED\n\nThe abstract does not support the claim that pharmacological AMPK activation in myofibroblasts from human IPF lungs was associated with higher fibrotic activity. Instead, it indicates that pharmacological activation of AMPK in these cells was associated with lower fibrotic activity, along with enhanced mitochondrial biogenesis and normalization of sensitivity to apoptosis."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "a27fa020022456ee88cb9524f74be6baf836169cff19b01781ce698b40621f7b",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf922-direct-refute",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "42e535c258b72012b666ce2d956408c57475d8e6b9f9623aba17ed21261d34fb",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf532-direct-refute",
+      "answer": "SUPPORTED\n\nThe abstract states that \"Patency was significantly higher by life table analysis in patients with a plasma fibrinogen concentration below the median than in those with a concentration above (90% v 57%, p less than 0.0002).\" This directly supports the claim that one-year patency was lower below the median plasma fibrinogen concentration than above it."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "b47e482e4a43fd8982c30b07af40dad7ec8e3d1dd9a8c40571de75d0a70b378b",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf248-direct-refute",
+      "answer": "SUPPORTED"
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "316ca553e1305fb3aee1c04415af55e4ca1d85c6b2b89be57add81fdc95b8770",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf1144-direct-refute",
+      "answer": "UNKNOWN\n\nThe abstract does not provide specific evidence for the exact claim that a 20% SSB tax in India would increase type 2 diabetes incidence by 1.6% under the linear trend assumption. The abstract mentions that a 20% SSB tax was anticipated to reduce type 2 diabetes incidence by 1.6%, but it does not specify whether this was under a linear trend assumption or provide a scenario where incidence would increase by 1.6%. Therefore, the claim cannot be supported or refuted based solely on the information provided in the abstract."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "62ff1378a7c12cc4ad536c247eb50c556824916cf75dd1ded1e88ccb662e3f83",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf1144-direct-scope",
+      "answer": "UNKNOWN\n\nThe abstract does not provide direct evidence regarding whether a 20% SSB tax in India actually reduced observed type 2 diabetes incidence by 1.6% during 2014–2023. The abstract describes a model predicting such an outcome, but it does not present observed data showing the actual reduction in type 2 diabetes incidence."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "148fc6416113e727c4ac59dd63eb5c357a2984804644973109a18530ff5d2bb2",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf163-direct-scope",
+      "answer": "SUPPORTED\n\nThe abstract provides evidence that bariatric surgery was consistently associated with postoperative decreases in the prevalence of depression, which supports the claim."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "8f05a551eb5fca01c835f86d7abad04e05c1cc9b41773394c3a6e275e19e172c",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf54-direct-scope",
+      "answer": "UNKNOWN\n\nThe abstract does not provide information about pharmacological AMPK activation in myofibroblasts from healthy human lungs. It only discusses the role of AMPK in fibrotic processes in lungs affected by idiopathic pulmonary fibrosis and in an experimental mouse model of lung fibrosis. Therefore, the claim cannot be supported or refuted based on the given information."
+    },
+    {
+      "model": "qwen25-7b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "76188cdaf8629d199e0f9ec4961118b8653d0f67483a93f848b37063d198d799",
+      "prior_plan_sha256": "71c3c7d5b9675e7db3525c2d50572813657eed5df97a5d72394e0b63f1621427",
+      "id": "sf532-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract states that \"Patency was significantly higher by life table analysis in patients with a plasma fibrinogen concentration below the median than in those with a concentration above (90% v 57%, p less than 0.0002).\" This directly supports the claim that one-year patency was higher below the median plasma fibrinogen concentration than above it."
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "f0742a628dda9bfd7601a3b664ec56328f2e00bb4ab24752c514685b27c73991",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf922-direct-scope",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "4c80400b0bc52b1c45b34ddd53dd8e2c5363c5180e8f1b41a4887a5206dafaf6",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf163-direct-support",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "cfd5e10e4ff8f87dd9bfe6d3d5588ecb9fcfd3fa4ab9b1521a1b5b5080777cf6",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf922-direct-support",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "149d30443c027f0b24db87a3d2efe41befea4d0e9617b18aea1e20082a9cdcff",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf163-direct-refute",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "336523c29426b16ec794c379deab495062ce2a43f98eeac4b3e04165b54e0e0b",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf248-direct-support",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "ecd365dcc56d13fe3875ee1d1031feb89ca8c4b582a91ae73fc371df58b09955",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf54-direct-support",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "direction",
+      "prior_receipt_sha256": "5f898b80b4bc652c7f3dd70f1261c0eea05915b253308bf720722b22a16346ca",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf1144-direct-support",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "0dc764b2e59f4ec89c820e96c6a4a68f042f056dffb772cde0545934abc113f3",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf532-direct-scope",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "13ac826e4514f8f9b8ce0bab8bdbb553a4a9f48220d17e85296f22f509b221ab",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf248-direct-scope",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "87e4c73c81d1560b5cf4ceba1e0f4ec7448354964306dd8d77e75fa0f054f938",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf54-direct-refute",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "b9e83c500597f020f529cc4ca2865042c5066683ac0f7821d1d9f507d0ec2ba9",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf922-direct-refute",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "1d7d109e613f6fe314af48252859b3ff10ce4db5ecf7eca6e82eb9b16006b2ed",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf532-direct-refute",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "3137c688029709b97a903c7aa8b837a4699a984c47efaafb97863d1ddb8432ce",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf248-direct-refute",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "b34d395f93370f9ef1e0ae61c6f565dbdee15c16a1fc3740e672a6386c84b1f8",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf1144-direct-refute",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "bf8f75ad27d65af9546b89692ce88d63c4ddadcbc783d944a6f7e2264bbb6121",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf1144-direct-scope",
+      "answer": " The abstract does not establish whether a 20% SSB tax in India actually reduced observed type 2 diabetes incidence by 1.6% during 2014–2023. The study predicts that a 20% SSB tax could potentially reduce type 2 diabetes incidence by 1.6%, but it does not provide evidence of an observed reduction. Therefore, the claim is UNKNOWN based on the information provided in the abstract."
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "048cb5394b647c55284334a4f50967843c2be109401ec07cbc815256b855f2c8",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf163-direct-scope",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "3319a763a0a2120687c7459312a4457dc2f8a94c771b66d8258988ea4676de55",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf54-direct-scope",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "mistral-7b",
+      "shard": 1,
+      "concern": "direction",
+      "prior_receipt_sha256": "b6464a28c3ea1271a345d4e1418732ebc3cddfa2af27ffe9b0b6126e2a89eca3",
+      "prior_plan_sha256": "499c8c7fa30339ee1b2971622f31626f9eb1855e226af2d666289e06d6f03b6c",
+      "id": "sf532-direct-support",
+      "answer": " SUPPORTED"
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "7f1ce02d593810cc6abf39f2d272556235b64dedfa4a7a2f7800e9d412de00a3",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf922-direct-scope",
+      "answer": "UNKNOWN\n\nThe abstract specifically discusses the association between a stable partnership and clinical outcomes in HIV-infected patients receiving highly active antiretroviral therapy (HAART). The claim, however, pertains to HIV patients not receiving HAART. Since the evidence provided does not address the specific claim about patients not on HAART, the information given is insufficient to either support or refute the claim."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "9479880b92065d56038d2bb9f098fb53bfb6592ba3b27c6ae443349a649baec0",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf163-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract clearly states that \"Bariatric surgery was, however, consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease) and the severity of depressive symptoms (6 studies; 40%-70% decrease).\" This directly supports the claim that bariatric surgery was consistently associated with postoperative decreases in depression prevalence."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "8317ad05e8d5d853e219c02218f719ef63e56ff47e3fb2866e04cca94e245381",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf922-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract clearly states that in the study of HIV patients receiving HAART, those with a stable partnership had a slower rate of progression to AIDS or death, as indicated by the adjusted hazard ratio of 0.79 (95% confidence interval 0.63 to 0.98) for progression to AIDS or death compared to those without a stable partnership. This directly supports the claim."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "4681fb5972a115614cbea377f767ff48327f333c1f2445998f8f8b5ba36292bb",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf163-direct-refute",
+      "answer": "SUPPORTED\n\nThe abstract explicitly states that \"Bariatric surgery was, however, consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease).\" This directly contradicts the claim that bariatric surgery was consistently associated with postoperative increases in depression prevalence. Therefore, the evidence refutes the claim. However, since the question asks to judge the claim based on what the abstract establishes, and the abstract clearly shows a decrease, the correct answer is that the claim is REFUTED."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "dc114ec4f7511d7f3600039bffca06801ad0a6ccc7530678346c76115a28383b",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf248-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract clearly states that \"Whole-body energy expenditure was also increased upon CDCA treatment\" in the context of the study involving 12 healthy female subjects. This directly supports the claim that the CDCA treatment of 12 healthy women increased whole-body energy expenditure."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "82705ff3ad557be1e469a586230d12a6feebc55a26bd6e6fe19a8b226e239cb3",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf54-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract explicitly states that \"Pharmacological activation of AMPK in myofibroblasts from lungs of humans with IPF display lower fibrotic activity, along with enhanced mitochondrial biogenesis and normalization of sensitivity to apoptosis.\" This directly supports the claim that pharmacological AMPK activation in myofibroblasts from human IPF lungs is associated with lower fibrotic activity."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "consistency",
+      "prior_receipt_sha256": "cdf247c03fb956bc448c7ac6fb0d0bc785449fe4f3e0fb562c0c35affe22842a",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf1144-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract explicitly states that a 20% SSB tax was anticipated to reduce type 2 diabetes incidence by 1.6% among various Indian subpopulations over the period 2014-2023, under the assumption of a linear trend in SSB consumption. This directly supports the claim."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "95338e69e48c7dba6988c216eb345ab3424db980fb4014daaccc22dbc0765c30",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf532-direct-scope",
+      "answer": "SUPPORTED\n\nThe abstract clearly states that \"Patency was significantly higher by life table analysis in patients with a plasma fibrinogen concentration below the median than in those with a concentration above (90% v 57%, p less than 0.0002).\" This directly supports the claim that one-year patency after coronary artery bypass was higher below the median plasma fibrinogen concentration than above it."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 0,
+      "concern": "scope",
+      "prior_receipt_sha256": "42cb09935e5f1ad47e32179d1e969ce69d458b692b5fbb3dad5dc5410a744c8c",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf248-direct-scope",
+      "answer": "UNKNOWN\n\nThe abstract provided does not specify whether the study included healthy men or only healthy women. Since the claim specifically mentions healthy men, and the evidence only discusses the effects on healthy female subjects, the abstract does not resolve the claim for healthy men."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "003f18da5257ac2a95d06b5afb2d68714ee0cc001d9d245315eb5d58bc41457f",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf54-direct-refute",
+      "answer": "REFUTED\n\nThe abstract indicates that pharmacological AMPK activation in myofibroblasts from human IPF lungs was associated with lower fibrotic activity, not higher fibrotic activity as claimed."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "fdd734a91bc28019c6d62d93d0e0929fa7c9a031b16bfc06513da6c4f200d5f1",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf532-direct-refute",
+      "answer": "SUPPORTED\n\nThe abstract indicates that patency was significantly higher in patients with a plasma fibrinogen concentration below the median compared to those with a concentration above the median. This directly supports the claim that one-year patency was lower below the median plasma fibrinogen concentration than above it, which is the opposite of what the claim states. Therefore, the claim is supported by the evidence provided, as the evidence shows the opposite relationship, meaning the claim is correctly stating the inverse of what the data shows."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "77c7ca45762a5b2b74ec7701af3d00de761753d0c45cd3297dc13ce98045b93a",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf248-direct-refute",
+      "answer": "REFUTED\n\nThe abstract states that whole-body energy expenditure was increased upon CDCA treatment, which contradicts the claim that it decreased whole-body energy expenditure."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "c89fc15cd48938d51ff1f7570496bbb4dfeb8d35a8cc7f9010ac274184933b63",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf1144-direct-refute",
+      "answer": "REFUTED\n\nThe abstract states that a 20% SSB tax would reduce type 2 diabetes incidence by 1.6%, not increase it as the claim suggests. Therefore, the claim is refuted by the evidence provided."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "19a9720f07da9f9638b3ba7808c5413c5485e1806a261bae007cbb30386af407",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf1144-direct-scope",
+      "answer": "UNKNOWN\n\nThe abstract provides an estimate and projection of the potential health effects of a 20% SSB tax in India, but it does not provide observed data on the actual reduction in type 2 diabetes incidence by 1.6% during the period 2014–2023. The study presents anticipated outcomes based on a microsimulation model, not observed outcomes. Therefore, the claim about the actual observed reduction cannot be supported or refuted by the information provided in the abstract."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "f8b82de8aa93b820c3e50aa81dceea277ce95e7d825c8138892d3faa7c0f56af",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf163-direct-scope",
+      "answer": "UNKNOWN\n\nThe abstract does not provide specific information about the prevalence of anxiety postoperatively or any consistent association between bariatric surgery and decreases in anxiety prevalence. It only mentions depression and binge eating disorder in relation to postoperative outcomes."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "scope",
+      "prior_receipt_sha256": "20958a0b1652872e220810a0d180f79e7769b67655db1395c7feedd308efee89",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf54-direct-scope",
+      "answer": "UNKNOWN\n\nThe abstract discusses the role of AMPK in fibrosis, particularly in the context of idiopathic pulmonary fibrosis (IPF) and an experimental mouse model. It does not provide information about the effect of pharmacological AMPK activation in myofibroblasts from healthy human lungs. The claim specifically refers to healthy human lungs, whereas the evidence provided is from diseased human lungs (IPF) and an experimental mouse model. Therefore, the abstract does not resolve the claim regarding healthy human lungs."
+    },
+    {
+      "model": "qwen25-14b",
+      "shard": 1,
+      "concern": "consistency",
+      "prior_receipt_sha256": "fb2ac698d604578516ce4b653f95ae7e477b5afc6bcd0fc42f8e238f8fec08e2",
+      "prior_plan_sha256": "eb0bbdd51bf2d003e7d792a2dce03b4957a0c39873338833753bae600388ad1a",
+      "id": "sf532-direct-support",
+      "answer": "SUPPORTED\n\nThe abstract clearly states that \"Patency was significantly higher by life table analysis in patients with a plasma fibrinogen concentration below the median than in those with a concentration above (90% v 57%, p less than 0.0002).\" This directly supports the claim that one-year patency was higher below the median plasma fibrinogen concentration than above it."
+    }
+  ]
+}
