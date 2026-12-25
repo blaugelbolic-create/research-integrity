@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use RIE, cite the exact version or commit and credit the relevant contributors."
+title: "Research Integrity Engine (RIE)"
+type: software
+authors:
+  - family-names: Tuma
+    given-names: Oliver
+  - name: RIE contributors
+repository-code: "https://github.com/blaugelbolic-create/research-integrity"
+url: "https://github.com/blaugelbolic-create/research-integrity"
+abstract: "Open research software for conditional evidence reasoning, provenance, regression, and independent model-output evaluation. Consult the license for each component."
+keywords:
+  - evidence
+  - language models
+  - reproducibility
+  - model evaluation
