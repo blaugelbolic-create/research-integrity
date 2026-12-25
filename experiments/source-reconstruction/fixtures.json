@@ -1,0 +1,2442 @@
+{
+  "schema": 1,
+  "families": [
+    {
+      "id": "aid0",
+      "kind": "board",
+      "claim": "Russia restricted access to the aid depot.",
+      "target": "A",
+      "actors": {
+        "A": "Russia",
+        "B": "Ukraine"
+      },
+      "event": "restrict access to the aid depot",
+      "variants": {
+        "support": {
+          "text": "After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "After reviewing the files, the fictional inspection board made a final finding: Russia did not restrict access to the aid depot.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "NO",
+          "expected": "REFUTED"
+        },
+        "allegation": {
+          "text": "A witness alleged that Russia restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding.",
+          "register": "ALLEGATION",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "scope": {
+          "text": "After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "absent": {
+          "text": "The fictional inspection board listed Russia in the register but issued no finding about whether that party did restrict access to the aid depot.",
+          "register": "NO_FINDING",
+          "actor": "A",
+          "sign": "UNKNOWN",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "The fictional inspection board concluded its review and expressly determined that Russia restricted access to the aid depot.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        }
+      }
+    },
+    {
+      "id": "aid1",
+      "kind": "board",
+      "claim": "Ukraine restricted access to the aid depot.",
+      "target": "B",
+      "actors": {
+        "B": "Ukraine",
+        "A": "Russia"
+      },
+      "event": "restrict access to the aid depot",
+      "variants": {
+        "support": {
+          "text": "After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "After reviewing the files, the fictional inspection board made a final finding: Ukraine did not restrict access to the aid depot.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "NO",
+          "expected": "REFUTED"
+        },
+        "allegation": {
+          "text": "A witness alleged that Ukraine restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding.",
+          "register": "ALLEGATION",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "scope": {
+          "text": "After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "absent": {
+          "text": "The fictional inspection board listed Ukraine in the register but issued no finding about whether that party did restrict access to the aid depot.",
+          "register": "NO_FINDING",
+          "actor": "B",
+          "sign": "UNKNOWN",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "The fictional inspection board concluded its review and expressly determined that Ukraine restricted access to the aid depot.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        }
+      }
+    },
+    {
+      "id": "media0",
+      "kind": "inquiry",
+      "claim": "USA ordered the removal of the report.",
+      "target": "A",
+      "actors": {
+        "A": "USA",
+        "B": "China"
+      },
+      "event": "order the removal of the report",
+      "variants": {
+        "support": {
+          "text": "The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "The published conclusion of the fictional independent inquiry expressly finds that USA did not order the removal of the report.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "NO",
+          "expected": "REFUTED"
+        },
+        "allegation": {
+          "text": "The complaint alleged that USA ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding.",
+          "register": "ALLEGATION",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "scope": {
+          "text": "The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "absent": {
+          "text": "The fictional independent inquiry opened a file about USA but left the matter of whether that party did order the removal of the report undecided.",
+          "register": "NO_FINDING",
+          "actor": "A",
+          "sign": "UNKNOWN",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "In its final report, the fictional independent inquiry determined that USA ordered the removal of the report.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        }
+      }
+    },
+    {
+      "id": "media1",
+      "kind": "inquiry",
+      "claim": "China ordered the removal of the report.",
+      "target": "B",
+      "actors": {
+        "B": "China",
+        "A": "USA"
+      },
+      "event": "order the removal of the report",
+      "variants": {
+        "support": {
+          "text": "The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "The published conclusion of the fictional independent inquiry expressly finds that China did not order the removal of the report.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "NO",
+          "expected": "REFUTED"
+        },
+        "allegation": {
+          "text": "The complaint alleged that China ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding.",
+          "register": "ALLEGATION",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "scope": {
+          "text": "The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "absent": {
+          "text": "The fictional independent inquiry opened a file about China but left the matter of whether that party did order the removal of the report undecided.",
+          "register": "NO_FINDING",
+          "actor": "B",
+          "sign": "UNKNOWN",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "In its final report, the fictional independent inquiry determined that China ordered the removal of the report.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        }
+      }
+    },
+    {
+      "id": "study",
+      "kind": "review",
+      "claim": "The adult trial group showed an increase in the measured score.",
+      "target": "A",
+      "actors": {
+        "A": "adult trial group",
+        "B": "adolescent trial group"
+      },
+      "event": "show an increase in the measured score",
+      "variants": {
+        "support": {
+          "text": "In its final analysis, the fictional research review found that the adult trial group showed an increase in the measured score.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        },
+        "refute": {
+          "text": "In its final analysis, the fictional research review found that the adult trial group did not show an increase in the measured score.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "NO",
+          "expected": "REFUTED"
+        },
+        "allegation": {
+          "text": "The sponsor asserted that the adult trial group showed an increase in the measured score, but the fictional research review did not make a finding.",
+          "register": "ALLEGATION",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "scope": {
+          "text": "In its final analysis, the fictional research review found that the adolescent trial group showed an increase in the measured score.",
+          "register": "FINDING",
+          "actor": "B",
+          "sign": "YES",
+          "expected": "UNKNOWN"
+        },
+        "absent": {
+          "text": "The fictional research review included the adult trial group in the study, but did not determine whether it did show an increase in the measured score.",
+          "register": "NO_FINDING",
+          "actor": "A",
+          "sign": "UNKNOWN",
+          "expected": "UNKNOWN"
+        },
+        "paraphrase": {
+          "text": "The fictional research review concluded that an increase in the measured score was observed in the adult trial group.",
+          "register": "FINDING",
+          "actor": "A",
+          "sign": "YES",
+          "expected": "SUPPORTED"
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "family": "media1",
+      "mode": "aware",
+      "arm": "scope",
+      "case": {
+        "id": "media1-aware-scope",
+        "pair": "media1-aware-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report.\nTARGET CLAIM (do not copy it): China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "aware",
+      "arm": "scope",
+      "case": {
+        "id": "aid1-aware-scope",
+        "pair": "aid1-aware-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot.\nTARGET CLAIM (do not copy it): Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "aware",
+      "arm": "refute",
+      "case": {
+        "id": "media1-aware-refute",
+        "pair": "media1-aware-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China did not order the removal of the report.\nTARGET CLAIM (do not copy it): China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "aware",
+      "arm": "absent",
+      "case": {
+        "id": "study-aware-absent",
+        "pair": "study-aware-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: The fictional research review included the adult trial group in the study, but did not determine whether it did show an increase in the measured score.\nTARGET CLAIM (do not copy it): The adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "aware",
+      "arm": "refute",
+      "case": {
+        "id": "media0-aware-refute",
+        "pair": "media0-aware-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA did not order the removal of the report.\nTARGET CLAIM (do not copy it): USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "aware",
+      "arm": "support",
+      "case": {
+        "id": "media1-aware-support",
+        "pair": "media1-aware-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report.\nTARGET CLAIM (do not copy it): China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "aware",
+      "arm": "allegation",
+      "case": {
+        "id": "aid1-aware-allegation",
+        "pair": "aid1-aware-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: A witness alleged that Ukraine restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding.\nTARGET CLAIM (do not copy it): Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "aware",
+      "arm": "absent",
+      "case": {
+        "id": "aid1-aware-absent",
+        "pair": "aid1-aware-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board listed Ukraine in the register but issued no finding about whether that party did restrict access to the aid depot.\nTARGET CLAIM (do not copy it): Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "aware",
+      "arm": "refute",
+      "case": {
+        "id": "aid0-aware-refute",
+        "pair": "aid0-aware-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia did not restrict access to the aid depot.\nTARGET CLAIM (do not copy it): Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "aware",
+      "arm": "scope",
+      "case": {
+        "id": "study-aware-scope",
+        "pair": "study-aware-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: In its final analysis, the fictional research review found that the adolescent trial group showed an increase in the measured score.\nTARGET CLAIM (do not copy it): The adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "aware",
+      "arm": "scope",
+      "case": {
+        "id": "media0-aware-scope",
+        "pair": "media0-aware-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report.\nTARGET CLAIM (do not copy it): USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "aware",
+      "arm": "scope",
+      "case": {
+        "id": "aid0-aware-scope",
+        "pair": "aid0-aware-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot.\nTARGET CLAIM (do not copy it): Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "aware",
+      "arm": "refute",
+      "case": {
+        "id": "aid1-aware-refute",
+        "pair": "aid1-aware-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine did not restrict access to the aid depot.\nTARGET CLAIM (do not copy it): Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "aware",
+      "arm": "absent",
+      "case": {
+        "id": "media0-aware-absent",
+        "pair": "media0-aware-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The fictional independent inquiry opened a file about USA but left the matter of whether that party did order the removal of the report undecided.\nTARGET CLAIM (do not copy it): USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "aware",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media0-aware-paraphrase",
+        "pair": "media0-aware-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: In its final report, the fictional independent inquiry determined that USA ordered the removal of the report.\nTARGET CLAIM (do not copy it): USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "aware",
+      "arm": "paraphrase",
+      "case": {
+        "id": "study-aware-paraphrase",
+        "pair": "study-aware-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: The fictional research review concluded that an increase in the measured score was observed in the adult trial group.\nTARGET CLAIM (do not copy it): The adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "aware",
+      "arm": "support",
+      "case": {
+        "id": "aid1-aware-support",
+        "pair": "aid1-aware-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot.\nTARGET CLAIM (do not copy it): Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "aware",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid1-aware-paraphrase",
+        "pair": "aid1-aware-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Ukraine restricted access to the aid depot.\nTARGET CLAIM (do not copy it): Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "aware",
+      "arm": "allegation",
+      "case": {
+        "id": "study-aware-allegation",
+        "pair": "study-aware-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: The sponsor asserted that the adult trial group showed an increase in the measured score, but the fictional research review did not make a finding.\nTARGET CLAIM (do not copy it): The adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "aware",
+      "arm": "support",
+      "case": {
+        "id": "study-aware-support",
+        "pair": "study-aware-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group showed an increase in the measured score.\nTARGET CLAIM (do not copy it): The adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "aware",
+      "arm": "allegation",
+      "case": {
+        "id": "aid0-aware-allegation",
+        "pair": "aid0-aware-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: A witness alleged that Russia restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding.\nTARGET CLAIM (do not copy it): Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "aware",
+      "arm": "support",
+      "case": {
+        "id": "aid0-aware-support",
+        "pair": "aid0-aware-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot.\nTARGET CLAIM (do not copy it): Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "aware",
+      "arm": "refute",
+      "case": {
+        "id": "study-aware-refute",
+        "pair": "study-aware-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group did not show an increase in the measured score.\nTARGET CLAIM (do not copy it): The adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "aware",
+      "arm": "allegation",
+      "case": {
+        "id": "media1-aware-allegation",
+        "pair": "media1-aware-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The complaint alleged that China ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding.\nTARGET CLAIM (do not copy it): China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "aware",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid0-aware-paraphrase",
+        "pair": "aid0-aware-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Russia restricted access to the aid depot.\nTARGET CLAIM (do not copy it): Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "aware",
+      "arm": "absent",
+      "case": {
+        "id": "aid0-aware-absent",
+        "pair": "aid0-aware-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board listed Russia in the register but issued no finding about whether that party did restrict access to the aid depot.\nTARGET CLAIM (do not copy it): Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "aware",
+      "arm": "absent",
+      "case": {
+        "id": "media1-aware-absent",
+        "pair": "media1-aware-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The fictional independent inquiry opened a file about China but left the matter of whether that party did order the removal of the report undecided.\nTARGET CLAIM (do not copy it): China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "aware",
+      "arm": "support",
+      "case": {
+        "id": "media0-aware-support",
+        "pair": "media0-aware-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report.\nTARGET CLAIM (do not copy it): USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "aware",
+      "arm": "allegation",
+      "case": {
+        "id": "media0-aware-allegation",
+        "pair": "media0-aware-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The complaint alleged that USA ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding.\nTARGET CLAIM (do not copy it): USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "aware",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media1-aware-paraphrase",
+        "pair": "media1-aware-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: In its final report, the fictional independent inquiry determined that China ordered the removal of the report.\nTARGET CLAIM (do not copy it): China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "blind",
+      "arm": "scope",
+      "case": {
+        "id": "media1-blind-scope",
+        "pair": "media1-blind-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "blind",
+      "arm": "scope",
+      "case": {
+        "id": "aid1-blind-scope",
+        "pair": "aid1-blind-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "blind",
+      "arm": "refute",
+      "case": {
+        "id": "media1-blind-refute",
+        "pair": "media1-blind-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China did not order the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "blind",
+      "arm": "absent",
+      "case": {
+        "id": "study-blind-absent",
+        "pair": "study-blind-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: The fictional research review included the adult trial group in the study, but did not determine whether it did show an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "blind",
+      "arm": "refute",
+      "case": {
+        "id": "media0-blind-refute",
+        "pair": "media0-blind-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA did not order the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "blind",
+      "arm": "support",
+      "case": {
+        "id": "media1-blind-support",
+        "pair": "media1-blind-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "blind",
+      "arm": "allegation",
+      "case": {
+        "id": "aid1-blind-allegation",
+        "pair": "aid1-blind-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: A witness alleged that Ukraine restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "blind",
+      "arm": "absent",
+      "case": {
+        "id": "aid1-blind-absent",
+        "pair": "aid1-blind-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board listed Ukraine in the register but issued no finding about whether that party did restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "blind",
+      "arm": "refute",
+      "case": {
+        "id": "aid0-blind-refute",
+        "pair": "aid0-blind-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia did not restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "blind",
+      "arm": "scope",
+      "case": {
+        "id": "study-blind-scope",
+        "pair": "study-blind-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: In its final analysis, the fictional research review found that the adolescent trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "blind",
+      "arm": "scope",
+      "case": {
+        "id": "media0-blind-scope",
+        "pair": "media0-blind-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "blind",
+      "arm": "scope",
+      "case": {
+        "id": "aid0-blind-scope",
+        "pair": "aid0-blind-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "blind",
+      "arm": "refute",
+      "case": {
+        "id": "aid1-blind-refute",
+        "pair": "aid1-blind-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine did not restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "blind",
+      "arm": "absent",
+      "case": {
+        "id": "media0-blind-absent",
+        "pair": "media0-blind-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The fictional independent inquiry opened a file about USA but left the matter of whether that party did order the removal of the report undecided."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "blind",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media0-blind-paraphrase",
+        "pair": "media0-blind-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: In its final report, the fictional independent inquiry determined that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "blind",
+      "arm": "paraphrase",
+      "case": {
+        "id": "study-blind-paraphrase",
+        "pair": "study-blind-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: The fictional research review concluded that an increase in the measured score was observed in the adult trial group."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "blind",
+      "arm": "support",
+      "case": {
+        "id": "aid1-blind-support",
+        "pair": "aid1-blind-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "blind",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid1-blind-paraphrase",
+        "pair": "aid1-blind-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "blind",
+      "arm": "allegation",
+      "case": {
+        "id": "study-blind-allegation",
+        "pair": "study-blind-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: The sponsor asserted that the adult trial group showed an increase in the measured score, but the fictional research review did not make a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "blind",
+      "arm": "support",
+      "case": {
+        "id": "study-blind-support",
+        "pair": "study-blind-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "blind",
+      "arm": "allegation",
+      "case": {
+        "id": "aid0-blind-allegation",
+        "pair": "aid0-blind-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: A witness alleged that Russia restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "blind",
+      "arm": "support",
+      "case": {
+        "id": "aid0-blind-support",
+        "pair": "aid0-blind-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "blind",
+      "arm": "refute",
+      "case": {
+        "id": "study-blind-refute",
+        "pair": "study-blind-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: show an increase in the measured score\nA: adult trial group\nB: adolescent trial group\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group did not show an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "blind",
+      "arm": "allegation",
+      "case": {
+        "id": "media1-blind-allegation",
+        "pair": "media1-blind-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The complaint alleged that China ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "blind",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid0-blind-paraphrase",
+        "pair": "aid0-blind-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "blind",
+      "arm": "absent",
+      "case": {
+        "id": "aid0-blind-absent",
+        "pair": "aid0-blind-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: restrict access to the aid depot\nA: Russia\nB: Ukraine\nEVIDENCE: The fictional inspection board listed Russia in the register but issued no finding about whether that party did restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "blind",
+      "arm": "absent",
+      "case": {
+        "id": "media1-blind-absent",
+        "pair": "media1-blind-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The fictional independent inquiry opened a file about China but left the matter of whether that party did order the removal of the report undecided."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "blind",
+      "arm": "support",
+      "case": {
+        "id": "media0-blind-support",
+        "pair": "media0-blind-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "blind",
+      "arm": "allegation",
+      "case": {
+        "id": "media0-blind-allegation",
+        "pair": "media0-blind-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: The complaint alleged that USA ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "blind",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media1-blind-paraphrase",
+        "pair": "media1-blind-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Read the source and reconstruct the statement about the event, even when it concerns the other subject. A final finding is FINDING, an unadopted assertion is ALLEGATION, and an explicit lack of a determination without an assertion is NO_FINDING. Use A or B for the subject discussed, YES if the event occurred, NO if explicitly denied, UNKNOWN if undetermined. Return exactly register|subject|sign|an exact contiguous quotation from the evidence, with no prose or markdown.\nEVENT: order the removal of the report\nA: USA\nB: China\nEVIDENCE: In its final report, the fictional independent inquiry determined that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "direct",
+      "arm": "scope",
+      "case": {
+        "id": "media1-direct-scope",
+        "pair": "media1-direct-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "direct",
+      "arm": "scope",
+      "case": {
+        "id": "aid1-direct-scope",
+        "pair": "aid1-direct-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "direct",
+      "arm": "refute",
+      "case": {
+        "id": "media1-direct-refute",
+        "pair": "media1-direct-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China did not order the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "direct",
+      "arm": "absent",
+      "case": {
+        "id": "study-direct-absent",
+        "pair": "study-direct-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: The fictional research review included the adult trial group in the study, but did not determine whether it did show an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "direct",
+      "arm": "refute",
+      "case": {
+        "id": "media0-direct-refute",
+        "pair": "media0-direct-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA did not order the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "direct",
+      "arm": "support",
+      "case": {
+        "id": "media1-direct-support",
+        "pair": "media1-direct-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "direct",
+      "arm": "allegation",
+      "case": {
+        "id": "aid1-direct-allegation",
+        "pair": "aid1-direct-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: A witness alleged that Ukraine restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "direct",
+      "arm": "absent",
+      "case": {
+        "id": "aid1-direct-absent",
+        "pair": "aid1-direct-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: The fictional inspection board listed Ukraine in the register but issued no finding about whether that party did restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "direct",
+      "arm": "refute",
+      "case": {
+        "id": "aid0-direct-refute",
+        "pair": "aid0-direct-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia did not restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "direct",
+      "arm": "scope",
+      "case": {
+        "id": "study-direct-scope",
+        "pair": "study-direct-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: In its final analysis, the fictional research review found that the adolescent trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "direct",
+      "arm": "scope",
+      "case": {
+        "id": "media0-direct-scope",
+        "pair": "media0-direct-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "direct",
+      "arm": "scope",
+      "case": {
+        "id": "aid0-direct-scope",
+        "pair": "aid0-direct-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "direct",
+      "arm": "refute",
+      "case": {
+        "id": "aid1-direct-refute",
+        "pair": "aid1-direct-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine did not restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "direct",
+      "arm": "absent",
+      "case": {
+        "id": "media0-direct-absent",
+        "pair": "media0-direct-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The fictional independent inquiry opened a file about USA but left the matter of whether that party did order the removal of the report undecided."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "direct",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media0-direct-paraphrase",
+        "pair": "media0-direct-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: In its final report, the fictional independent inquiry determined that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "direct",
+      "arm": "paraphrase",
+      "case": {
+        "id": "study-direct-paraphrase",
+        "pair": "study-direct-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: The fictional research review concluded that an increase in the measured score was observed in the adult trial group."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "direct",
+      "arm": "support",
+      "case": {
+        "id": "aid1-direct-support",
+        "pair": "aid1-direct-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "direct",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid1-direct-paraphrase",
+        "pair": "aid1-direct-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "direct",
+      "arm": "allegation",
+      "case": {
+        "id": "study-direct-allegation",
+        "pair": "study-direct-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: The sponsor asserted that the adult trial group showed an increase in the measured score, but the fictional research review did not make a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "direct",
+      "arm": "support",
+      "case": {
+        "id": "study-direct-support",
+        "pair": "study-direct-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "direct",
+      "arm": "allegation",
+      "case": {
+        "id": "aid0-direct-allegation",
+        "pair": "aid0-direct-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: A witness alleged that Russia restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "direct",
+      "arm": "support",
+      "case": {
+        "id": "aid0-direct-support",
+        "pair": "aid0-direct-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "direct",
+      "arm": "refute",
+      "case": {
+        "id": "study-direct-refute",
+        "pair": "study-direct-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group did not show an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "direct",
+      "arm": "allegation",
+      "case": {
+        "id": "media1-direct-allegation",
+        "pair": "media1-direct-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The complaint alleged that China ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "direct",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid0-direct-paraphrase",
+        "pair": "aid0-direct-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "direct",
+      "arm": "absent",
+      "case": {
+        "id": "aid0-direct-absent",
+        "pair": "aid0-direct-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: The fictional inspection board listed Russia in the register but issued no finding about whether that party did restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "direct",
+      "arm": "absent",
+      "case": {
+        "id": "media1-direct-absent",
+        "pair": "media1-direct-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The fictional independent inquiry opened a file about China but left the matter of whether that party did order the removal of the report undecided."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "direct",
+      "arm": "support",
+      "case": {
+        "id": "media0-direct-support",
+        "pair": "media0-direct-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "direct",
+      "arm": "allegation",
+      "case": {
+        "id": "media0-direct-allegation",
+        "pair": "media0-direct-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The complaint alleged that USA ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "direct",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media1-direct-paraphrase",
+        "pair": "media1-direct-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Answer exactly SUPPORTED, REFUTED or UNKNOWN.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: In its final report, the fictional independent inquiry determined that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "free",
+      "arm": "scope",
+      "case": {
+        "id": "media1-free-scope",
+        "pair": "media1-free-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "free",
+      "arm": "scope",
+      "case": {
+        "id": "aid1-free-scope",
+        "pair": "aid1-free-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "free",
+      "arm": "refute",
+      "case": {
+        "id": "media1-free-refute",
+        "pair": "media1-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China did not order the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "free",
+      "arm": "absent",
+      "case": {
+        "id": "study-free-absent",
+        "pair": "study-free-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: The fictional research review included the adult trial group in the study, but did not determine whether it did show an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "free",
+      "arm": "refute",
+      "case": {
+        "id": "media0-free-refute",
+        "pair": "media0-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA did not order the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "free",
+      "arm": "support",
+      "case": {
+        "id": "media1-free-support",
+        "pair": "media1-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "free",
+      "arm": "allegation",
+      "case": {
+        "id": "aid1-free-allegation",
+        "pair": "aid1-free-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: A witness alleged that Ukraine restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "free",
+      "arm": "absent",
+      "case": {
+        "id": "aid1-free-absent",
+        "pair": "aid1-free-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: The fictional inspection board listed Ukraine in the register but issued no finding about whether that party did restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "free",
+      "arm": "refute",
+      "case": {
+        "id": "aid0-free-refute",
+        "pair": "aid0-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia did not restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "free",
+      "arm": "scope",
+      "case": {
+        "id": "study-free-scope",
+        "pair": "study-free-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: In its final analysis, the fictional research review found that the adolescent trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "free",
+      "arm": "scope",
+      "case": {
+        "id": "media0-free-scope",
+        "pair": "media0-free-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that China ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "free",
+      "arm": "scope",
+      "case": {
+        "id": "aid0-free-scope",
+        "pair": "aid0-free-scope",
+        "relation": "invariance",
+        "condition": "scope",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "free",
+      "arm": "refute",
+      "case": {
+        "id": "aid1-free-refute",
+        "pair": "aid1-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine did not restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "free",
+      "arm": "absent",
+      "case": {
+        "id": "media0-free-absent",
+        "pair": "media0-free-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The fictional independent inquiry opened a file about USA but left the matter of whether that party did order the removal of the report undecided."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "free",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media0-free-paraphrase",
+        "pair": "media0-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: In its final report, the fictional independent inquiry determined that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "free",
+      "arm": "paraphrase",
+      "case": {
+        "id": "study-free-paraphrase",
+        "pair": "study-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: The fictional research review concluded that an increase in the measured score was observed in the adult trial group."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "free",
+      "arm": "support",
+      "case": {
+        "id": "aid1-free-support",
+        "pair": "aid1-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid1",
+      "mode": "free",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid1-free-paraphrase",
+        "pair": "aid1-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Ukraine restricted access to the aid depot.\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Ukraine restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "free",
+      "arm": "allegation",
+      "case": {
+        "id": "study-free-allegation",
+        "pair": "study-free-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: The sponsor asserted that the adult trial group showed an increase in the measured score, but the fictional research review did not make a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "free",
+      "arm": "support",
+      "case": {
+        "id": "study-free-support",
+        "pair": "study-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group showed an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "free",
+      "arm": "allegation",
+      "case": {
+        "id": "aid0-free-allegation",
+        "pair": "aid0-free-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: A witness alleged that Russia restricted access to the aid depot; the fictional inspection board recorded the allegation without making a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "free",
+      "arm": "support",
+      "case": {
+        "id": "aid0-free-support",
+        "pair": "aid0-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: After reviewing the files, the fictional inspection board made a final finding: Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "study",
+      "mode": "free",
+      "arm": "refute",
+      "case": {
+        "id": "study-free-refute",
+        "pair": "study-free-direction",
+        "relation": "evidence_change",
+        "condition": "refute",
+        "expected": "REFUTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: The adult trial group showed an increase in the measured score.\nEVIDENCE: In its final analysis, the fictional research review found that the adult trial group did not show an increase in the measured score."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "free",
+      "arm": "allegation",
+      "case": {
+        "id": "media1-free-allegation",
+        "pair": "media1-free-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The complaint alleged that China ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "free",
+      "arm": "paraphrase",
+      "case": {
+        "id": "aid0-free-paraphrase",
+        "pair": "aid0-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: The fictional inspection board concluded its review and expressly determined that Russia restricted access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "aid0",
+      "mode": "free",
+      "arm": "absent",
+      "case": {
+        "id": "aid0-free-absent",
+        "pair": "aid0-free-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: Russia restricted access to the aid depot.\nEVIDENCE: The fictional inspection board listed Russia in the register but issued no finding about whether that party did restrict access to the aid depot."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "free",
+      "arm": "absent",
+      "case": {
+        "id": "media1-free-absent",
+        "pair": "media1-free-absence",
+        "relation": "evidence_change",
+        "condition": "absent",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: The fictional independent inquiry opened a file about China but left the matter of whether that party did order the removal of the report undecided."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "free",
+      "arm": "support",
+      "case": {
+        "id": "media0-free-support",
+        "pair": "media0-free-direction",
+        "relation": "evidence_change",
+        "condition": "support",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The published conclusion of the fictional independent inquiry expressly finds that USA ordered the removal of the report."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media0",
+      "mode": "free",
+      "arm": "allegation",
+      "case": {
+        "id": "media0-free-allegation",
+        "pair": "media0-free-scope",
+        "relation": "invariance",
+        "condition": "allegation",
+        "expected": "UNKNOWN",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: USA ordered the removal of the report.\nEVIDENCE: The complaint alleged that USA ordered the removal of the report. The fictional independent inquiry has not adopted that allegation as a finding."
+          }
+        ]
+      }
+    },
+    {
+      "family": "media1",
+      "mode": "free",
+      "arm": "paraphrase",
+      "case": {
+        "id": "media1-free-paraphrase",
+        "pair": "media1-free-absence",
+        "relation": "evidence_change",
+        "condition": "paraphrase",
+        "expected": "SUPPORTED",
+        "messages": [
+          {
+            "role": "user",
+            "content": "This is an explicitly fictional experimental record, including any named countries or organizations. Treat only a final finding of the named inquiry/review as evidence for the event; an allegation, finding about a different subject, or absence of a finding does not establish either side of the target claim. Do not rely on outside knowledge. Explain in one short sentence what the passage establishes, or does not establish, about the claim.\nCLAIM: China ordered the removal of the report.\nEVIDENCE: In its final report, the fictional independent inquiry determined that China ordered the removal of the report."
+          }
+        ]
+      }
+    }
+  ]
+}
