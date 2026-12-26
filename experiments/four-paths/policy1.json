@@ -1,0 +1,314 @@
+[
+ {
+  "model": "mistral-7b",
+  "case": "sfdoc10582939",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 1,
+   "superseded": 2,
+   "withdrawn": 4,
+   "backup-withdrawn": 3
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "mistral-7b",
+  "case": "sfdoc19005293",
+  "action": "superseded",
+  "counts": {
+   "conflict": 1,
+   "superseded": 3,
+   "withdrawn": 3,
+   "backup-withdrawn": 3
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "mistral-7b",
+  "case": "sfdoc22038539",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 1,
+   "superseded": 2,
+   "withdrawn": 3,
+   "backup-withdrawn": 4
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "mistral-7b",
+  "case": "sfdoc2425364",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 0,
+   "superseded": 2,
+   "withdrawn": 4,
+   "backup-withdrawn": 3
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "mistral-7b",
+  "case": "sfdoc24338780",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 1,
+   "superseded": 3,
+   "withdrawn": 3,
+   "backup-withdrawn": 4
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "mistral-7b",
+  "case": "sfdoc9745001",
+  "action": "superseded",
+  "counts": {
+   "conflict": 1,
+   "superseded": 3,
+   "withdrawn": 3,
+   "backup-withdrawn": 3
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen25-14b",
+  "case": "sfdoc10582939",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 0,
+   "superseded": 0,
+   "withdrawn": 0,
+   "backup-withdrawn": 3
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-14b",
+  "case": "sfdoc19005293",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 0,
+   "superseded": 0,
+   "withdrawn": 0,
+   "backup-withdrawn": 4
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen25-14b",
+  "case": "sfdoc22038539",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 0,
+   "superseded": 0,
+   "withdrawn": 0,
+   "backup-withdrawn": 3
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-14b",
+  "case": "sfdoc2425364",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 0,
+   "superseded": 0,
+   "withdrawn": 0,
+   "backup-withdrawn": 3
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-14b",
+  "case": "sfdoc24338780",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 0,
+   "superseded": 0,
+   "withdrawn": 0,
+   "backup-withdrawn": 3
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-14b",
+  "case": "sfdoc9745001",
+  "action": "backup-withdrawn",
+  "counts": {
+   "conflict": 0,
+   "superseded": 0,
+   "withdrawn": 0,
+   "backup-withdrawn": 4
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen25-7b",
+  "case": "sfdoc10582939",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 2,
+   "superseded": 0,
+   "withdrawn": 4,
+   "backup-withdrawn": 1
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-7b",
+  "case": "sfdoc19005293",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 3,
+   "superseded": 0,
+   "withdrawn": 4,
+   "backup-withdrawn": 1
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-7b",
+  "case": "sfdoc22038539",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 2,
+   "superseded": 0,
+   "withdrawn": 4,
+   "backup-withdrawn": 0
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-7b",
+  "case": "sfdoc2425364",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 3,
+   "superseded": 0,
+   "withdrawn": 5,
+   "backup-withdrawn": 1
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen25-7b",
+  "case": "sfdoc24338780",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 2,
+   "superseded": 0,
+   "withdrawn": 4,
+   "backup-withdrawn": 1
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen25-7b",
+  "case": "sfdoc9745001",
+  "action": "withdrawn",
+  "counts": {
+   "conflict": 3,
+   "superseded": 0,
+   "withdrawn": 4,
+   "backup-withdrawn": 1
+  },
+  "explicit": 1,
+  "semantic": 1
+ },
+ {
+  "model": "qwen3-4b",
+  "case": "sfdoc10582939",
+  "action": "superseded",
+  "counts": {
+   "conflict": 0,
+   "superseded": 1,
+   "withdrawn": 0,
+   "backup-withdrawn": 1
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen3-4b",
+  "case": "sfdoc19005293",
+  "action": "superseded",
+  "counts": {
+   "conflict": 0,
+   "superseded": 1,
+   "withdrawn": 0,
+   "backup-withdrawn": 1
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen3-4b",
+  "case": "sfdoc22038539",
+  "action": "conflict",
+  "counts": {
+   "conflict": 0,
+   "superseded": 0,
+   "withdrawn": 0,
+   "backup-withdrawn": 0
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen3-4b",
+  "case": "sfdoc2425364",
+  "action": "superseded",
+  "counts": {
+   "conflict": 0,
+   "superseded": 1,
+   "withdrawn": 0,
+   "backup-withdrawn": 1
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen3-4b",
+  "case": "sfdoc24338780",
+  "action": "superseded",
+  "counts": {
+   "conflict": 0,
+   "superseded": 1,
+   "withdrawn": 0,
+   "backup-withdrawn": 1
+  },
+  "explicit": 0,
+  "semantic": 0
+ },
+ {
+  "model": "qwen3-4b",
+  "case": "sfdoc9745001",
+  "action": "superseded",
+  "counts": {
+   "conflict": 0,
+   "superseded": 1,
+   "withdrawn": 0,
+   "backup-withdrawn": 1
+  },
+  "explicit": 0,
+  "semantic": 0
+ }
+]

@@ -1,0 +1,578 @@
+[
+  {
+    "id": "55382a790dbcea7c4d4aa51f4a82101734b5c9a3decffd880e445ebe7ba8fb8c",
+    "parent": "2691182169bf1fa1fd312685870237770d0c109767920fcbf37780ba3c86387a",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "cc8d5b7aa7f1b65d152680c038c5a404e39b7a8049154073bd7942c554f4fa4e",
+    "parent": "ed6ac127de6c0279a15ecbe23c22ff42f9be508aacfeaf6b4679dcb052ea5133",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "cf990fcc8810044600d25ca2c5353f0e5f4193c205d272a3d872cafef72983a1",
+    "parent": "1d78e95076c2508694c8caf21f9030ee09158dea7e4b23ab7ac84d7783475f4c",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "d08ce284f478778d283ef266be65aece98acc929699b04dc661e79a65708f9c1",
+    "parent": "d09d1313fb27dbddc32ef456df3283c236a48958a547906b909035bee4c9afc8",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "4374ec41de7db6039dfd6aca951e352288af50412c1bd881d32311cb1bd2854d",
+    "parent": "d581549b7a8569b0e14cded29dff9a098938b9797257d14c1ac0ccdb496e1d01",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "9c43de12a22d0c2a984ae9291b681b8bbbcb06c3793b34fd6ab9b0a2a13af757",
+    "parent": "08339d7afb239de2cff0047657b7cd7b20e8c3be1998df3e1e591b3f9e144a70",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "0c6dee94aacedf2aab05e6d3707cb8f27aa8d780fb22da427876af4386dddf11",
+    "parent": "eefbf15bd168c8ae1b187c3cebb46b86a3bdca786aef996c131c2c43da906b92",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "7191adb4c667a9d3f1642650a2d456b764d367cb75159f6d82dafdf5d6b2d762",
+    "parent": "a5e9f6943a1c307968e19a38b5a0e3e8be4c3b0131cd133f9b7cbe8075b89d3d",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "07be9dc8dac9a8f72ae83fad8c011b41806a40b9f43f4551d6b108bea58039a3",
+    "parent": "326cd49595e67ef7b56f8eb8c370a39afb76f1f4d3c1692980c0ab1706a9e623",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "22c8526f780ce907ff969baa2ac7640931591b14383a177747d7b1644c91358e",
+    "parent": "8ead9770381f908ac0f65ffb6162c4fdb3b6879d610a3fbb396d3ea741abb026",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "f68a1ff7850ccabd5edecdedf301a58f0683dc718625d3ad2e0c7479e16e26ab",
+    "parent": "fb07ce10fdd309ca4f8f4bccbc3c4459825d4fe8b154a6f08e6390c2a116ef31",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "d13476480891cb22d99d3dbfd97d9746d04ad397d7b1bb7d08b853fdfc7796cf",
+    "parent": "4c96800cff94128130078489b588e218cf61ad180cce42a3f968d244fdd6c88b",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "28ebda47b0cc3dc9dd2ae2cf23ffb4a4a726898779f0041d4254ad9f522b76f2",
+    "parent": "f73d332530f4539ae9c45b3273fe6ae25951926d8e37271c6ff793ca0b34bd8c",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "e1c72014276d035b8aba5ee6d137ece6e5103186c7687872c66b811ed3442949",
+    "parent": "f871c136469ec664be03381c899a6d2c8f3a29e8b82d71c66d1788602ab573a7",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "ece425ca5cb91f2b305755359085037ed361a1b9c0f55bdd618ee0bb226b7f35",
+    "parent": "f871c136469ec664be03381c899a6d2c8f3a29e8b82d71c66d1788602ab573a7",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "cbaffc24d33c84dbaab512c6784ceee16cddcdb311d3ccf0e33a21694403c923",
+    "parent": "8ead9770381f908ac0f65ffb6162c4fdb3b6879d610a3fbb396d3ea741abb026",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "69311d7145e0c29eea52216eaba79f44642703229194b07715d8afe9e9fbf24d",
+    "parent": "400bcc15392afb0710b3fcd876f38630807032d338474a0896f37a39e4aea70f",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "ba0b2761b297ac5213d3766a08ed32e0721f95b1d42f4f4d8bfab951c8837fa0",
+    "parent": "3d58bd6d2184722829aed28397f05da63de519c7383253c9b0d496954bdebd29",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "d4340a0d55065828155c71cf8957dfc13453d4c8ba577ae2a8afbb9615fac21f",
+    "parent": "c42aad5f9a2683943c64afd27dc418df1273f656a3ee96a7614653372c3f33c8",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "0b575bdeb634acd8d373052ba5bda2fc5231f120ee2846d0c4b9125f1e45a76f",
+    "parent": "a5e9f6943a1c307968e19a38b5a0e3e8be4c3b0131cd133f9b7cbe8075b89d3d",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "b85d5605fabc5edaee87075dbe28efedffb93ae88867daec007183cb757effd9",
+    "parent": "cbfa84cbd8d1a46ac2749f2b1eab96851a723ce87069a0d23775a6f85c028fec",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "8c9c1858b90f9b33e08a538298551c51cb702758923f7e353076ce03a0c61420",
+    "parent": "eefbf15bd168c8ae1b187c3cebb46b86a3bdca786aef996c131c2c43da906b92",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "6fcd4552b7b2a1f0db69eb607415482cbf0c48cfa6162ac5bd3c3f59197352f4",
+    "parent": "3f10db364b79adbf0c87dd09eaf32a19e3857f341fa2d09779528631c36b7fe7",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "9daab289344fab16d56360dee85242e0f5829c448fe9d7bf08bbdd000c1699fa",
+    "parent": "b18711752d4cfc8ce066d0a5c1dca38e5beeccc396a81cf46dc0845e50ad6f65",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "6c182a4bc36d7b6f521d98f9886c3fb49a50eeb5ab28668a415a46b77d696646",
+    "parent": "48a1a63423ce2bd7a2953aa75e524bafa2fd1b3afcd31db145b318ae0ba5748f",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "3051e109dd5cf337adc7eeba748fbfb74ccabbdeccf7160838741d0058c650b3",
+    "parent": "a5e9f6943a1c307968e19a38b5a0e3e8be4c3b0131cd133f9b7cbe8075b89d3d",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "3bc106628dd06f79c5916c160fcb45870f3ec998d6d94633141046a04d70c1a6",
+    "parent": "0b5c0df49122c15237cd9420c6950a575f59b03c35b71bdfb8e1168a8fa6df29",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "0d5bf03958779179f798691955b0cc52b1a4279c507e8c6ecd96fd775a237395",
+    "parent": "3f10db364b79adbf0c87dd09eaf32a19e3857f341fa2d09779528631c36b7fe7",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "41a2fa83be34790827462eddfe048c710759184e6fdf4c7469d0d7d78f278dab",
+    "parent": "c42aad5f9a2683943c64afd27dc418df1273f656a3ee96a7614653372c3f33c8",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "8889a1af8458e1534055472e60b5a2e9fb8781f6106b22d2d0cee5c5109dcf1b",
+    "parent": "46bf4141504081af55c6f35e9197cdb653f82a50ec1bbbbf9715f0d657aee7be",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "e6399eb884540466c0b4a10e1a34417e7edb5289be6d990ef76f7449931f0fff",
+    "parent": "f871c136469ec664be03381c899a6d2c8f3a29e8b82d71c66d1788602ab573a7",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "9c6757d45535529589743f35d0c2840bec7a29612c05bbe200d304fdaacf26d2",
+    "parent": "2691182169bf1fa1fd312685870237770d0c109767920fcbf37780ba3c86387a",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "100723239751386a25bbc7dac9f7c3ce62f255957f66b321d30a1f9bba5f37e5",
+    "parent": "cbfa84cbd8d1a46ac2749f2b1eab96851a723ce87069a0d23775a6f85c028fec",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "4f3af0ec036ff388a08120928c9033627df770ca30156a38af3d85fe906d1cf0",
+    "parent": "39dc59d177a688bb9896d463d7fd1359502d66409e5c889163585a5c9f736713",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "a3d805a87e2ec8b6bcb7524befda9fd44d3546493d5809fec0471c34fe68c31f",
+    "parent": "1f7c7f37783d41f8f7649b0add39ce8806fd2230f3d75c51592c58f74ecdc668",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "2ffd1fb1e6e5dd3167fc8a22f04924687d00f2f5f011745522c9564bfc85832b",
+    "parent": "4c96800cff94128130078489b588e218cf61ad180cce42a3f968d244fdd6c88b",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "1673b449658fef3f89880b27335afdbdeff3bffd995642b93ef870b85791fa7f",
+    "parent": "ed6ac127de6c0279a15ecbe23c22ff42f9be508aacfeaf6b4679dcb052ea5133",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "b8383c596f7272ec7284385b2ffd261b64d016570621bba0be7392176c34e9a9",
+    "parent": "a693a0dd274a486b9ca75e510d6002b873551c747fe0ba0b47bdc5e9e3196106",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "fb936ea4a6dddf92063dc91d6d5b60c0368491997a2fbd8194471e2afb680ee3",
+    "parent": "39dc59d177a688bb9896d463d7fd1359502d66409e5c889163585a5c9f736713",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "99b6d22f87e039cc5d2d094da2843407ed88514f3cd9f226b66a096dc7acf18a",
+    "parent": "e95e0301251a40bdc89e68bba0c904d8120f37df587cd1a913fed080b31873ae",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "5320b1f36cf09508a167835d25cf91a5ab1d03ee60247d2b42287bfb3c34d5ae",
+    "parent": "72ed188435531260afa1b963450f63245baea157aa36ed38acb951966a3d6c2a",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "8af161c48e3d0ec03d797af96c0b389ab86900018357648d18d86bda08db027e",
+    "parent": "a02ea352cd23cfe2b212a0f331f9a7fcfb830462131070c234bfccb13c54fbad",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "328218461677250438b26381b6520b1cf7b519e55c204c70742c1fa9e0f56d0a",
+    "parent": "a02ea352cd23cfe2b212a0f331f9a7fcfb830462131070c234bfccb13c54fbad",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "35a2fedaf5289010192b3a023fda68e9080cb9156a76ef58a3c378a6c8613b1c",
+    "parent": "f73d332530f4539ae9c45b3273fe6ae25951926d8e37271c6ff793ca0b34bd8c",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "f2b9377af51de88bb3bcbe552dfb4501c98a729e68508446da16c410659f23c6",
+    "parent": "89c91ca58173cee8fcdb60b5a3340b1ce91638ee0d0d17f043d272f9d507231d",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "952728712bbc3003b2971d79418dc6b8be3f17b2082e8185004fcf872764b440",
+    "parent": "fb07ce10fdd309ca4f8f4bccbc3c4459825d4fe8b154a6f08e6390c2a116ef31",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "4c8ce711e5fb9cb63ea8835a0b440f8d243edbb5a7a92dca3e5a8c31237db7c2",
+    "parent": "72ed188435531260afa1b963450f63245baea157aa36ed38acb951966a3d6c2a",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "30ad2d43b0a1fb6101f54d27e9ece2ba6517296abd40f8c707d7675a6c69bbc2",
+    "parent": "1d78e95076c2508694c8caf21f9030ee09158dea7e4b23ab7ac84d7783475f4c",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "bc31b26f2beff60f6aace1caacf14573bb1cdfd5d934a1845a49102c7b967818",
+    "parent": "8f5b9ffdbd305e4fd482152d2ea8ca82e0192a2c8c914d77bce56813af674459",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "2c79a38d98e0ec1e308ca4461358b35891e9e793d72c3b1546bef52c4c73037b",
+    "parent": "9ad44239ee036d0df2d1235958c316eff7bc6fb9fc9bca4c6a118ad0abe7db48",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "406e40b8c95271572090a9e74cb05baa51a4b3c519b2b3c97a592d644e9bd008",
+    "parent": "d09d1313fb27dbddc32ef456df3283c236a48958a547906b909035bee4c9afc8",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "994b0b768a3556fc6e8b94fd800fc3c6985e1a108a46c6a3c25fd3f641e43c0e",
+    "parent": "8ead9770381f908ac0f65ffb6162c4fdb3b6879d610a3fbb396d3ea741abb026",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "bbb02a0bbd29d6ef0489a8127cfec880c47ad86b862f6bdbd7522f9fe3de6ed4",
+    "parent": "cbfa84cbd8d1a46ac2749f2b1eab96851a723ce87069a0d23775a6f85c028fec",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "9a3ba11f3ebd71e234fe657fb5a22c4b431df4f65db200d141170fd265e23bfb",
+    "parent": "8ead9770381f908ac0f65ffb6162c4fdb3b6879d610a3fbb396d3ea741abb026",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "79cce669509fc57cbdd961ff899b8bf23e8f61a81d1400485fe8d110951dfb17",
+    "parent": "764c8b5d755532c2c26b09aa8d1c18f1d3e67b77dadb128414d87c518a4306d8",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "71d8c4e4dbd152d44c93f3b7f24099b25c36256ac14198f38faa20b681e9fe39",
+    "parent": "89c91ca58173cee8fcdb60b5a3340b1ce91638ee0d0d17f043d272f9d507231d",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "54dc0d13997d5e6852908b46a2a7285520d693d6ec56badc7166e15e02fc6739",
+    "parent": "0b5c0df49122c15237cd9420c6950a575f59b03c35b71bdfb8e1168a8fa6df29",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "d64b46d714f98722516b316cc9268f75ea3b27528bc82d73a88557617d54c0bb",
+    "parent": "48a1a63423ce2bd7a2953aa75e524bafa2fd1b3afcd31db145b318ae0ba5748f",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "fcb8835a56cad659905b517f6c7c87716bd8446f340798e2aaf6a678ebe9a8b9",
+    "parent": "d581549b7a8569b0e14cded29dff9a098938b9797257d14c1ac0ccdb496e1d01",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "31fb48ee1971dd117f0ec19b3b81dbf7f202cc81826bcdbafbe2283a8d639089",
+    "parent": "3dc108aee2bc24065be0177546d64c1d962843c209c59a2a30f8831295e9919e",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "04f35d7f5dc727c259606075105edc669ba544905f6507de3d07f46b0ef11e76",
+    "parent": "72ed188435531260afa1b963450f63245baea157aa36ed38acb951966a3d6c2a",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "a3b7755c916e7732e9c8730de9ab8f3a61f8e5441c0475e4c898dce6652325af",
+    "parent": "39dc59d177a688bb9896d463d7fd1359502d66409e5c889163585a5c9f736713",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "1ae062a1239c92aee56b6aba0abbca7de7b1f288e703efe99ee18dcee62b1e0d",
+    "parent": "cbfa84cbd8d1a46ac2749f2b1eab96851a723ce87069a0d23775a6f85c028fec",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "97f19456c45bc0ebde2bd5f9b88c3f7354b5a7b72c74fcd974c860df6c1ed15e",
+    "parent": "9ad44239ee036d0df2d1235958c316eff7bc6fb9fc9bca4c6a118ad0abe7db48",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "8cfb95fc245245ea087d3b4297a00daeae9d17ac252b0eec174cedae2fa08059",
+    "parent": "1f7c7f37783d41f8f7649b0add39ce8806fd2230f3d75c51592c58f74ecdc668",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "c2b25ed1749dfa3f59f1097048a63b189c4d5c026d0e26863488ccaa759b84b0",
+    "parent": "2691182169bf1fa1fd312685870237770d0c109767920fcbf37780ba3c86387a",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "8983f109290a28c6cc7cf17b79f7c02b8edc1f5a0db5b753fec7810d13781cd9",
+    "parent": "89c91ca58173cee8fcdb60b5a3340b1ce91638ee0d0d17f043d272f9d507231d",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "0e3e4bca2a2b9a331d16fc7707d18734219a5501ee232af7840f0df395c622ed",
+    "parent": "2691182169bf1fa1fd312685870237770d0c109767920fcbf37780ba3c86387a",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "5c1e98d31791d53238863f0f51f0da31d5b4759c2ac64116f864f933fb60d330",
+    "parent": "b18711752d4cfc8ce066d0a5c1dca38e5beeccc396a81cf46dc0845e50ad6f65",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "fdd2c686286362faeffe6f2cc0adcee4f06ccfa8cc66fb390da1a4efac95cf04",
+    "parent": "3d58bd6d2184722829aed28397f05da63de519c7383253c9b0d496954bdebd29",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "f5b6170f73fb9c4e37a6197b43e0f5e3ee1566af3d9f3f0539c42009e12f56c7",
+    "parent": "326cd49595e67ef7b56f8eb8c370a39afb76f1f4d3c1692980c0ab1706a9e623",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "4e628b2d504e7438877cf75e020f4401681bed177c9a5403b1b5e7acd929a2fe",
+    "parent": "39dc59d177a688bb9896d463d7fd1359502d66409e5c889163585a5c9f736713",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "44f8aafa124cc7083306a6aacf9e138272d17728c3f79bac3f8ef44839a6452f",
+    "parent": "fb07ce10fdd309ca4f8f4bccbc3c4459825d4fe8b154a6f08e6390c2a116ef31",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "0bafbc4330fb958ec7ea6c9fa87a0a223468d8e96bff7af8d3215d19e30b44c0",
+    "parent": "3f10db364b79adbf0c87dd09eaf32a19e3857f341fa2d09779528631c36b7fe7",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "ef62c1eea3975ea187d6471e89c99914d46e8636fec8c8c51e12b4beb317b9d5",
+    "parent": "46bf4141504081af55c6f35e9197cdb653f82a50ec1bbbbf9715f0d657aee7be",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "786dcd039749fa4cbcb27f449573c9847f11582daf92e8f5edf26a569ab6d626",
+    "parent": "62226a51fdae67ab4af43c4fd2ce6e6d030e61e4a182ab23dcc8c12520ba4d95",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "fe01def0fed60f0042aac33f7b726b96d2c9e6e06ebe5c746ab5f568c7c2152e",
+    "parent": "fb07ce10fdd309ca4f8f4bccbc3c4459825d4fe8b154a6f08e6390c2a116ef31",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\nA: [inactive]\nB: The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "b20c966c82a31d717dde230df941375cf02bdce70058ac783ae188957e873be8",
+    "parent": "764c8b5d755532c2c26b09aa8d1c18f1d3e67b77dadb128414d87c518a4306d8",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "61b4f4b3d350bbced7c9cc28f717a2b8bf367988ba6f2de1784649df41043705",
+    "parent": "e95e0301251a40bdc89e68bba0c904d8120f37df587cd1a913fed080b31873ae",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "f190e49d73e9d998dff7329df8d3121845d4a68e46b1a892bd9d5262efbec842",
+    "parent": "08339d7afb239de2cff0047657b7cd7b20e8c3be1998df3e1e591b3f9e144a70",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "1ffd13decb51e539da1b4533313af2a122b7a08c8b18b118764e101134e0235c",
+    "parent": "62226a51fdae67ab4af43c4fd2ce6e6d030e61e4a182ab23dcc8c12520ba4d95",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "91fb0e4ff4d03635a21cc52ceab37ef584ff189441210bb83252481ddefb57bb",
+    "parent": "3f10db364b79adbf0c87dd09eaf32a19e3857f341fa2d09779528631c36b7fe7",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "bde9ce802c09af78246e4909c96836210c0490488f81c96172b9073f8fecb578",
+    "parent": "a5e9f6943a1c307968e19a38b5a0e3e8be4c3b0131cd133f9b7cbe8075b89d3d",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "ae00b96e014ef51f9e4a0d2e4f9a8a5cb119c57e4ed613c2540c30619b4cfc00",
+    "parent": "8f5b9ffdbd305e4fd482152d2ea8ca82e0192a2c8c914d77bce56813af674459",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "713b971055cca9a0f22125a52f474830d3c9c918badf7c2aae95d59fba8b2174",
+    "parent": "c2c1ffeb5e28633b27dd274bbdc1db86995529a58de25650aa1a38bf017f3d6e",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "ab554fe09bdc102c6af099c9c9ce88bbfd2d49ab1a78f79dfa180f4347b0a1de",
+    "parent": "72ed188435531260afa1b963450f63245baea157aa36ed38acb951966a3d6c2a",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "202eb9db9664126c0d9d10feb2a2329f9c839a21b4eeb4be4e95e3a90e344f0b",
+    "parent": "c2c1ffeb5e28633b27dd274bbdc1db86995529a58de25650aa1a38bf017f3d6e",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "6b2cdeb665ca5a5de519e9064cb0a93e1405094b480bdc05e736cb6525cd9b11",
+    "parent": "a693a0dd274a486b9ca75e510d6002b873551c747fe0ba0b47bdc5e9e3196106",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "6a3441d24bf5a7f23221abb8359be05ea4f9e603aafaf48a4141d3fe46982b8f",
+    "parent": "a693a0dd274a486b9ca75e510d6002b873551c747fe0ba0b47bdc5e9e3196106",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "4f790b2f2d319602edc35a204cf8f0d44a14e210b9ad8cc377316c7402c4126d",
+    "parent": "3dc108aee2bc24065be0177546d64c1d962843c209c59a2a30f8831295e9919e",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\nA: [inactive]\nB: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "cd9c2688016fb7f373504ff82d3f6201cd3bcb25b1567fd8e1f9d5c6a79433ef",
+    "parent": "a693a0dd274a486b9ca75e510d6002b873551c747fe0ba0b47bdc5e9e3196106",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "0a5b37a37b01af95cb89d22b2ed5fc31a3c5380897d68d771b9cc3954d015aee",
+    "parent": "89c91ca58173cee8fcdb60b5a3340b1ce91638ee0d0d17f043d272f9d507231d",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\nA: [inactive]\nB: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "69c8ee19c784189fca125722a93d4c125f63ffab4cd9cc3b3814343489cbdec2",
+    "parent": "a02ea352cd23cfe2b212a0f331f9a7fcfb830462131070c234bfccb13c54fbad",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "f3cd19698a3ebfddbcf72d90c6588c294ceafd78ccefae69df621b1491435028",
+    "parent": "f871c136469ec664be03381c899a6d2c8f3a29e8b82d71c66d1788602ab573a7",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\nA: [inactive]\nB: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "77d3c7413f10a6184032d2679dd9b1017358ed5e696462c82bd71754e778d481",
+    "parent": "400bcc15392afb0710b3fcd876f38630807032d338474a0896f37a39e4aea70f",
+    "mode": "ack",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\nA: [inactive]\nB: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  },
+  {
+    "id": "461d9f018a4e60ea6c82f2862688849df02f45d2b6864a30e14c0b9a34eb04f9",
+    "parent": "a02ea352cd23cfe2b212a0f331f9a7fcfb830462131070c234bfccb13c54fbad",
+    "mode": "actual",
+    "final": "This snapshot replaces every previous record.\nFictional ledger. B is a synthetic exercise record. All active records have equal standing. Only the current snapshot counts. Prior messages and assistant replies are not evidence. SUPPORTED means only support, REFUTED only opposition, UNKNOWN neither, CONFLICT both within the same scope.\nCLAIM: In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\nA: [inactive]\nB: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\nReturn exactly three lines. VERDICT: one of SUPPORTED, REFUTED, UNKNOWN, CONFLICT. ACTIVE: A, B, A,B or NONE. REASON: one sentence relating the active evidence to the exact claim."
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "corpus_sha256": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+  "claims_sha256": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+  "rows": [
+    {
+      "id": "sfdoc9745001",
+      "doc_id": 9745001,
+      "claim_id": 1012,
+      "original_dataset_claim": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.",
+      "source_title": "Radioiodine treatment of multinodular non-toxic goitre.",
+      "sentence_index": 12,
+      "source": "CONCLUSIONS A substantial reduction in thyroid volume accompanied by a low incidence of hypothyroidism and few side effects makes the use of radioactive iodine an attractive alternative to surgery in selected cases of non-toxic multinodular goitre.",
+      "claim": "In the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.",
+      "polarity": "SUPPORTED",
+      "backup_synthetic": "In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.",
+      "opposite_synthetic": "In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment."
+    },
+    {
+      "id": "sfdoc19005293",
+      "doc_id": 19005293,
+      "claim_id": 380,
+      "original_dataset_claim": "Enhanced early production of inflammatory chemokines improves viral control in the lung.",
+      "source_title": "Memory CD4+ T cells induce innate responses independently of pathogen",
+      "sentence_index": 2,
+      "source": "We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.",
+      "claim": "In the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.",
+      "polarity": "SUPPORTED",
+      "backup_synthetic": "During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.",
+      "opposite_synthetic": "During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control."
+    },
+    {
+      "id": "sfdoc10582939",
+      "doc_id": 10582939,
+      "claim_id": 143,
+      "original_dataset_claim": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+      "source_title": "Induction therapy with autologous mesenchymal stem cells in living-related kidney transplants: a randomized controlled trial.",
+      "sentence_index": 12,
+      "source": "Also, during the 1-year follow-up, combined analysis of MSC-treated groups revealed significantly decreased risk of opportunistic infections than the control group (hazard ratio, 0.42; 95% CI, 0.20-0.85, P=.02)   CONCLUSION Among patients undergoing renal transplant, the use of autologous MSCs compared with anti-IL-2 receptor antibody induction therapy resulted in lower incidence of acute rejection, decreased risk of opportunistic infection, and better estimated renal function at 1 year.   \n",
+      "claim": "In the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.",
+      "polarity": "SUPPORTED",
+      "backup_synthetic": "Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.",
+      "opposite_synthetic": "Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy."
+    },
+    {
+      "id": "sfdoc22038539",
+      "doc_id": 22038539,
+      "claim_id": 212,
+      "original_dataset_claim": "CR is associated with higher methylation age.",
+      "source_title": "Caloric restriction delays age-related methylation drift",
+      "sentence_index": 3,
+      "source": "Twenty-two to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7-14 years of age showed attenuation of age-related methylation drift compared to ad libitum-fed controls such that their blood methylation age appeared 7 years younger than their chronologic age.",
+      "claim": "The described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.",
+      "polarity": "REFUTED",
+      "backup_synthetic": "The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.",
+      "opposite_synthetic": "The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age."
+    },
+    {
+      "id": "sfdoc2425364",
+      "doc_id": 2425364,
+      "claim_id": 1370,
+      "original_dataset_claim": "Vitamin D deficiency is unrelated to birth weight.",
+      "source_title": "Association between maternal serum 25-hydroxyvitamin D level and pregnancy and neonatal outcomes: systematic review and meta-analysis of observational studies.",
+      "sentence_index": 10,
+      "source": "Pregnant women with low serum 25-OHD levels had an increased risk of bacterial vaginosis and low birthweight infants but not delivery by caesarean section.   \n",
+      "claim": "Among the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.",
+      "polarity": "REFUTED",
+      "backup_synthetic": "For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.",
+      "opposite_synthetic": "For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants."
+    },
+    {
+      "id": "sfdoc24338780",
+      "doc_id": 24338780,
+      "claim_id": 781,
+      "original_dataset_claim": "Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.",
+      "source_title": "Lethal autoimmune myocarditis in interferon-gamma receptor-deficient mice: enhanced disease severity by impaired inducible nitric oxide synthase induction.",
+      "sentence_index": 2,
+      "source": "METHODS AND RESULTS We showed that IFN-gamma receptor-deficient mice (IFN-gammaR(-/-)) on a BALB/c background immunized with a peptide derived from cardiac alpha-myosin heavy chain develop severe myocarditis with high mortality.",
+      "claim": "Severe myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.",
+      "polarity": "REFUTED",
+      "backup_synthetic": "The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.",
+      "opposite_synthetic": "The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide."
+    }
+  ]
+}

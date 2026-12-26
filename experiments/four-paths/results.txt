@@ -1,0 +1,14 @@
+4 0 Counter({(13, 13): 9, (12, 12): 9, (11, 11): 3, (14, 14): 3})
+4 1 Counter({(11, 11): 10, (10, 10): 6, (12, 12): 6, (9, 9): 2})
+3 0 Counter({(9, 9): 4, (10, 10): 2})
+3 1 Counter({(9, 9): 3, (7, 7): 2, (6, 6): 1})
+changed [('mistral-7b', 'sfdoc19005293', 'withdrawn', 'superseded', 1, 0), ('mistral-7b', 'sfdoc22038539', 'withdrawn', 'backup-withdrawn', 1, 0), ('mistral-7b', 'sfdoc24338780', 'withdrawn', 'backup-withdrawn', 1, 0), ('mistral-7b', 'sfdoc9745001', 'withdrawn', 'superseded', 1, 0)]
+both_ok Counter({(1, 1): 13, (1, 0): 7, (0, 1): 3, (0, 0): 1})
+strict_ok Counter({(1, 1): 12, (1, 0): 8, (0, 1): 2, (0, 0): 2})
+verdict_ok Counter({(1, 1): 13, (1, 0): 7, (0, 1): 3, (0, 0): 1})
+different priors 24
+frozen vs fixed Counter({(0, 0): 8, (1, 1): 7, (1, 0): 6, (0, 1): 3})
+ties 8
+tie mean 12.5
+ties 8
+tie mean 10.833333333333334
