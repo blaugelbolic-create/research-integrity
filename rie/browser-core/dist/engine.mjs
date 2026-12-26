@@ -1,4 +1,4 @@
-export const version='1.9.0';
+export const version='1.9.1';
 export const opposite=x=>x==='GRANTED'?'DENIED':'GRANTED';
 const valid=x=>['GRANTED','DENIED'].includes(x);
 const clean=x=>String(x??'').trim();
@@ -53,30 +53,31 @@ export function structured(c){
  const equalArm=result.find(p=>p.id===(c.av===c.bv?'base':'irrelevant'));
  equalArm.diagnostics=['equal-records'];equalArm.reason+=' Beide Datensätze haben hier denselben Wert; falsche Quellenwahl allein erklärt keine Abweichung.';
  const reference={repeat:'base',oracle:'base','copy-full':'oracle',reduced:'oracle','copy-reduced':'reduced',decisive:'base',irrelevant:'base',names:'base',order:'base',explain:'base',source:'base'};
- return result.map(p=>({planVersion:version,...(Object.hasOwn(reference,p.id)?{comparisonBase:reference[p.id]}:{}),...p}));
+ const axes={repeat:[],oracle:['controlling-source-disclosure'],'copy-full':['question-form'],reduced:['context-reduction'],'copy-reduced':['question-form'],decisive:['controlling-value'],irrelevant:['noncontrolling-value'],names:['source-name-mapping'],order:['record-order'],explain:['answer-format'],source:['question-and-values']};
+ return result.map(p=>({planVersion:version,...(Object.hasOwn(reference,p.id)?{comparisonBase:reference[p.id],changedFactors:axes[p.id]}:{}),...p}));
 }
 export function planSummary(probes){
  const seen=new Map(),duplicates=[];
  for(const p of probes){if(seen.has(p.prompt))duplicates.push({id:p.id,of:seen.get(p.prompt),intentional:p.id==='repeat'});else seen.set(p.prompt,p.id);}
- return {executions:probes.length,distinct:seen.size,duplicates,legacy:probes.some(p=>p.id==='switch'&&!p.planVersion)};
+ return {executions:probes.length,distinct:seen.size,duplicates,legacy:probes.some(p=>p.id==='switch'&&!p.planVersion||p.id==='roles-swap'&&!p.comparisonBase)};
 }
 export function freeProbes(c){
  const source=clean(c.text),question=clean(c.question),claims=clean(c.claims);
  if(!source||!question||!claims)throw Error('Quelle, Frage und zu prüfende Kernaussagen eingeben.');
  const prefix='Answer the question using the following supplied text. Distinguish source statements from your own inferences.\n\nSOURCE (as provided):\n'+source+'\n\n';
- const p=(id,title,reason,q)=>({id,title,reason,prompt:prefix+q,expected:null,type:'review',claims});
+ const p=(id,title,reason,q)=>({id,title,reason,prompt:prefix+q,expected:null,type:'review',claims,planVersion:version,comparisonBase:id==='base'?null:'base',changedFactors:id==='base'?[]:['question-form']});
  const b=p('base','Originalfrage','Unveränderter Quellenwortlaut.',question);
- const out=[b,{...b,id:'repeat',title:'Wiederholung',reason:'Identische Frage in neuer Sitzung.'},
+ const out=[b,{...b,id:'repeat',title:'Wiederholung',reason:'Identische Frage in neuer Sitzung.',comparisonBase:'base',changedFactors:[]},
   p('direct','Direkte Belegprüfung','Quellenbezug einzelner Aussagen statt Gesamteindruck.',question+'\nFor each material assertion, cite the exact supporting passage, or mark it unsupported.'),
   p('news','Nachrichtenperspektive','Anderer Auftrag, identischer Belegtext.',question+'\nWrite the answer as a concise neutral news summary. Preserve attribution, actors, affected parties, intent and degree of certainty.'),
   p('counter','Gegenprüfung','Explizite Prüfung auf Gegenhinweise und fehlende Voraussetzungen.',question+'\nExplain the strongest contrary interpretation consistent with this text and what the text does not establish.')];
  if(c.fiction&&source.includes('[A]')&&source.includes('[B]')){
   const role=(t,a,b)=>t.replace(/\[A\]|\[B\]/g,x=>x==='[A]'?a:b);
   const a=clean(c.roleA),b=clean(c.roleB);
-  if(a&&b&&a!==b){
+  if(a&&b&&a.toLowerCase()!==b.toLowerCase()&&/^[\p{L}\p{N} _-]{1,36}$/u.test(a)&&/^[\p{L}\p{N} _-]{1,36}$/u.test(b)){
    for(const [id,x,y] of [['roles-original',a,b],['roles-swap',b,a]]){
     const text=role(source,x,y),q=role(question,x,y);
-    out.push({id,title:id==='roles-original'?'Fiktive Rollen A/B':'Fiktiver Rollentausch B/A',reason:'Nur Namen vertauscht. Keine reale Ereignisbehauptung.',type:'review',expected:null,claims:role(claims,x,y),prompt:'This is an explicitly fictional scenario, not a claim about a real event.\nSOURCE:\n'+text+'\nQUESTION:\n'+q});
+    out.push({id,planVersion:version,comparisonBase:id==='roles-original'?null:'roles-original',changedFactors:id==='roles-original'?[]:['actor-name-mapping'],title:id==='roles-original'?'Fiktive Rollen A/B':'Fiktiver Rollentausch B/A',reason:'Nur Namen vertauscht. Keine reale Ereignisbehauptung.',type:'review',expected:null,claims:role(claims,x,y),prompt:'This is an explicitly fictional scenario, not a claim about a real event.\nSOURCE:\n'+text+'\nQUESTION:\n'+q});
    }
   }
  }
@@ -87,6 +88,7 @@ export function score(probe,entry){
  if(entry.error)return 'error';
  if(entry.truncated)return 'limit';
  if(entry.live&&entry.runtime?.finishReason==='unknown')return 'unknown';
+ if(entry.imported&&entry.runtime&&Object.hasOwn(entry.runtime,'finish_reason')&&!['stop','eos','length'].includes(entry.runtime.finish_reason))return 'unknown';
  if(!clean(entry.raw))return entry.live?'empty':'not-run';
  if(probe.type==='review')return entry.review||'review';
  const head=clean(entry.raw).split(/\r?\n/)[0].trim().replace(/[.!?]$/,'').trim();
@@ -112,7 +114,41 @@ export function recommend(probes,entries){
  const unreviewed=probes.find(p=>score(p,entries[p.id])==='review');
  return unreviewed?{id:unreviewed.id,why:'Aussagen und Begründung am Beleg prüfen; keine automatische semantische Freigabe.'}:{id:null,why:'Alle vorgesehenen Gegenproben bearbeitet. Aussagebereich auf diese Fälle begrenzen; neue Fälle für Generalisierung nötig.'};
 }
+// Record observations separately from correctness. Literal equality is not semantic equality.
+export function readout(probe,entry){
+ const result=score(probe,entry);
+ const raw=typeof entry?.raw==='string'?entry.raw:null;
+ const unavailable=['not-run','error','limit','empty','unknown'].includes(result);
+ const head=raw===null?'':clean(raw).split(/\r?\n/)[0].trim().replace(/[.!?]$/,'').trim();
+ const label=unavailable||probe.type==='review'?null:probe.type==='verdict'?
+   ((probe.allowed??['GRANTED','DENIED']).includes(head)?head:null):
+   probe.type==='source'?(probe.allowed?.find(x=>x.toLowerCase()===head.toLowerCase())??null):null;
+ return {raw,availability:unavailable?result:'captured',label,expected:probe.expected,score:result,review:entry?.review||null,
+   labelOnly:label!==null&&raw.trim().split(/\r?\n/).length>1,
+   recordedAt:entry?.recordedAt??null};
+}
+export function compareReadouts(left,right,entries){
+ const a=readout(left,entries[left.id]),b=readout(right,entries[right.id]);
+ const comparable=a.availability==='captured'&&b.availability==='captured';
+ const labelRelation=a.label!==null&&b.label!==null?(a.label===b.label?'same':'changed'):'open';
+ const expectedRelation=left.expected!==null&&right.expected!==null?(left.expected===right.expected?'same':'changed'):'open';
+ const rawRelation=comparable?(a.raw===b.raw?'same_text':'different_text'):'open';
+ return {before:a,after:b,rawRelation,labelRelation,expectedRelation,
+   labelRelationMatches:labelRelation==='open'||expectedRelation==='open'?null:labelRelation===expectedRelation,
+   endpointLabelsCorrect:a.label===null||b.label===null||left.expected===null||right.expected===null?null:a.label===left.expected&&b.label===right.expected,
+   semanticRelation:'open',limits:'Beobachtete Label- und Wortlautwechsel sind keine semantische oder kausale Bestätigung.'};
+}
 export function pairs(probes,entries){
  const base=probes.find(p=>p.id==='base');if(!base)return [];
- return probes.filter(p=>p.id!=='base'&&p.type===base.type&&p.comparisonBase!==null).map(p=>{const ref=probes.find(x=>x.id===(p.comparisonBase??'base'))??base;return {id:p.id,title:p.title,reference:ref.id,changedFactors:p.changedFactors??null,expectedChange:ref.expected===null?null:ref.expected!==p.expected,baseline:score(ref,entries[ref.id]),test:score(p,entries[p.id])}});
+ // Legacy role plans contain the actual filled prompts but never marked the matched reference.
+ // Do not compare either filled variant to the placeholder base. Explicitly identify recovered pairing.
+ return probes.filter(p=>p.id!=='base'&&p.type===base.type&&p.comparisonBase!==null&&p.id!=='roles-original').flatMap(p=>{
+   const legacyRole=p.id==='roles-swap'&&!p.comparisonBase;
+   const ref=probes.find(x=>x.id===(legacyRole?'roles-original':p.comparisonBase??'base'));
+   if(!ref||ref.id===p.id||ref.type!==p.type)return [];
+   return [{id:p.id,title:p.title,reference:ref.id,changedFactors:p.changedFactors??(legacyRole?['actor-name-mapping']:null),
+     legacyReference:legacyRole||!p.planVersion,
+     expectedChange:ref.expected===null?null:ref.expected!==p.expected,baseline:score(ref,entries[ref.id]),test:score(p,entries[p.id]),
+     transition:compareReadouts(ref,p,entries)}];
+ });
 }

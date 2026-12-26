@@ -17,3 +17,5 @@ jobs:
           node tests/engine.test.mjs
           node tests/span-coverage.test.mjs
           node tests/compact-coverage-replay.test.mjs
+          node tests/transition-profile.test.mjs
+          node tests/evidence-removal/replay.test.mjs
