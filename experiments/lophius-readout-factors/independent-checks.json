@@ -1,0 +1,1264 @@
+{
+  "Qwen/Qwen3-4B-Instruct-2507": {
+    "rows": 872,
+    "unique": 858,
+    "repeated": 14,
+    "repeat_all_match": 14,
+    "families": {
+      "serial": {
+        "all": {
+          "n": 636,
+          "valid": 176,
+          "correct": 110,
+          "forced_correct": 276,
+          "raw_code": {
+            "0": 48,
+            "1": 83,
+            "2": 21,
+            "3": 24
+          },
+          "decoded_outcome": {
+            "0": 110,
+            "1": 58,
+            "2": 3,
+            "3": 5
+          },
+          "display_position": {
+            "0": 39,
+            "1": 42,
+            "2": 35,
+            "3": 60
+          }
+        },
+        "base": {
+          "n": 363,
+          "valid": 160,
+          "correct": 100,
+          "forced_correct": 159,
+          "raw_code": {
+            "0": 42,
+            "1": 77,
+            "2": 19,
+            "3": 22
+          },
+          "decoded_outcome": {
+            "0": 103,
+            "1": 50,
+            "2": 2,
+            "3": 5
+          },
+          "display_position": {
+            "0": 33,
+            "1": 38,
+            "2": 33,
+            "3": 56
+          }
+        },
+        "not_code": {
+          "We": 412,
+          "Let": 48
+        },
+        "forced_gold": {
+          "0": 87,
+          "1": 49,
+          "2": 8,
+          "3": 15
+        },
+        "actual_gold": {
+          "0": [
+            89,
+            77
+          ],
+          "1": [
+            92,
+            21
+          ],
+          "2": [
+            91,
+            2
+          ],
+          "3": [
+            91,
+            0
+          ]
+        },
+        "forced_base": {
+          "n": 363,
+          "valid": 363,
+          "correct": 159,
+          "forced_correct": 159,
+          "raw_code": {
+            "0": 95,
+            "1": 181,
+            "2": 39,
+            "3": 48
+          },
+          "decoded_outcome": {
+            "0": 209,
+            "1": 106,
+            "2": 18,
+            "3": 30
+          },
+          "display_position": {
+            "0": 99,
+            "1": 72,
+            "2": 71,
+            "3": 121
+          }
+        },
+        "forced_comparisons": {
+          "mapping_idx": {
+            "pairs": 3942,
+            "valid_pairs": 3942,
+            "complete_groups": 16,
+            "same_raw": 1538,
+            "same_decoded": 2208,
+            "same_position": 2208,
+            "both_correct": 1241
+          },
+          "rotation": {
+            "pairs": 515,
+            "valid_pairs": 515,
+            "complete_groups": 96,
+            "same_raw": 382,
+            "same_decoded": 382,
+            "same_position": 50,
+            "both_correct": 191
+          },
+          "expected_step": {
+            "pairs": 516,
+            "valid_pairs": 516,
+            "complete_groups": 96,
+            "same_raw": 280,
+            "same_decoded": 280,
+            "same_position": 280,
+            "both_correct": 80
+          },
+          "wording": {
+            "pairs": 171,
+            "valid_pairs": 171,
+            "complete_groups": 171,
+            "same_raw": 128,
+            "same_decoded": 128,
+            "same_position": 128,
+            "both_correct": 58
+          },
+          "placement": {
+            "pairs": 173,
+            "valid_pairs": 173,
+            "complete_groups": 173,
+            "same_raw": 110,
+            "same_decoded": 110,
+            "same_position": 110,
+            "both_correct": 54
+          }
+        },
+        "instruction_variants": {
+          "(0, 0)": {
+            "n": 363,
+            "valid": 160,
+            "correct": 100,
+            "forced_correct": 159,
+            "raw_code": {
+              "0": 42,
+              "1": 77,
+              "2": 19,
+              "3": 22
+            },
+            "decoded_outcome": {
+              "0": 103,
+              "1": 50,
+              "2": 2,
+              "3": 5
+            },
+            "display_position": {
+              "0": 33,
+              "1": 38,
+              "2": 33,
+              "3": 56
+            }
+          },
+          "(0, 1)": {
+            "n": 91,
+            "valid": 14,
+            "correct": 8,
+            "forced_correct": 36,
+            "raw_code": {
+              "0": 6,
+              "1": 5,
+              "2": 2,
+              "3": 1
+            },
+            "decoded_outcome": {
+              "0": 5,
+              "1": 8,
+              "2": 1
+            },
+            "display_position": {
+              "0": 5,
+              "1": 4,
+              "2": 2,
+              "3": 3
+            }
+          },
+          "(1, 0)": {
+            "n": 94,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 42,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(1, 1)": {
+            "n": 88,
+            "valid": 2,
+            "correct": 2,
+            "forced_correct": 39,
+            "raw_code": {
+              "1": 1,
+              "3": 1
+            },
+            "decoded_outcome": {
+              "0": 2
+            },
+            "display_position": {
+              "0": 1,
+              "3": 1
+            }
+          }
+        }
+      },
+      "branching": {
+        "all": {
+          "n": 133,
+          "valid": 0,
+          "correct": 0,
+          "forced_correct": 36,
+          "raw_code": {},
+          "decoded_outcome": {},
+          "display_position": {}
+        },
+        "base": {
+          "n": 91,
+          "valid": 0,
+          "correct": 0,
+          "forced_correct": 24,
+          "raw_code": {},
+          "decoded_outcome": {},
+          "display_position": {}
+        },
+        "not_code": {
+          "We": 133
+        },
+        "forced_gold": {
+          "0": 6,
+          "1": 8,
+          "2": 5,
+          "3": 5
+        },
+        "actual_gold": {
+          "0": [
+            22,
+            0
+          ],
+          "1": [
+            23,
+            0
+          ],
+          "2": [
+            24,
+            0
+          ],
+          "3": [
+            22,
+            0
+          ]
+        },
+        "forced_base": {
+          "n": 91,
+          "valid": 91,
+          "correct": 24,
+          "forced_correct": 24,
+          "raw_code": {
+            "0": 7,
+            "1": 84
+          },
+          "decoded_outcome": {
+            "0": 27,
+            "1": 28,
+            "2": 17,
+            "3": 19
+          },
+          "display_position": {
+            "0": 24,
+            "1": 20,
+            "2": 19,
+            "3": 28
+          }
+        },
+        "forced_comparisons": {
+          "mapping_idx": {
+            "pairs": 215,
+            "valid_pairs": 215,
+            "complete_groups": 16,
+            "same_raw": 185,
+            "same_decoded": 35,
+            "same_position": 35,
+            "both_correct": 10
+          },
+          "rotation": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          },
+          "expected_step": {
+            "pairs": 129,
+            "valid_pairs": 129,
+            "complete_groups": 24,
+            "same_raw": 123,
+            "same_decoded": 123,
+            "same_position": 123,
+            "both_correct": 2
+          },
+          "wording": {
+            "pairs": 27,
+            "valid_pairs": 27,
+            "complete_groups": 27,
+            "same_raw": 21,
+            "same_decoded": 21,
+            "same_position": 21,
+            "both_correct": 6
+          },
+          "placement": {
+            "pairs": 26,
+            "valid_pairs": 26,
+            "complete_groups": 26,
+            "same_raw": 16,
+            "same_decoded": 16,
+            "same_position": 16,
+            "both_correct": 5
+          }
+        },
+        "instruction_variants": {
+          "(0, 0)": {
+            "n": 91,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 24,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(0, 1)": {
+            "n": 15,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 4,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(1, 0)": {
+            "n": 13,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 4,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(1, 1)": {
+            "n": 14,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 4,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          }
+        }
+      },
+      "lookup": {
+        "all": {
+          "n": 89,
+          "valid": 89,
+          "correct": 89,
+          "forced_correct": 89,
+          "raw_code": {
+            "0": 23,
+            "1": 20,
+            "2": 23,
+            "3": 23
+          },
+          "decoded_outcome": {
+            "0": 22,
+            "1": 22,
+            "2": 23,
+            "3": 22
+          },
+          "display_position": {
+            "0": 20,
+            "1": 22,
+            "2": 24,
+            "3": 23
+          }
+        },
+        "base": {
+          "n": 89,
+          "valid": 89,
+          "correct": 89,
+          "forced_correct": 89,
+          "raw_code": {
+            "0": 23,
+            "1": 20,
+            "2": 23,
+            "3": 23
+          },
+          "decoded_outcome": {
+            "0": 22,
+            "1": 22,
+            "2": 23,
+            "3": 22
+          },
+          "display_position": {
+            "0": 20,
+            "1": 22,
+            "2": 24,
+            "3": 23
+          }
+        },
+        "not_code": {},
+        "forced_gold": {
+          "0": 22,
+          "1": 22,
+          "2": 23,
+          "3": 22
+        },
+        "actual_gold": {
+          "0": [
+            22,
+            22
+          ],
+          "1": [
+            22,
+            22
+          ],
+          "2": [
+            23,
+            23
+          ],
+          "3": [
+            22,
+            22
+          ]
+        },
+        "forced_base": {
+          "n": 89,
+          "valid": 89,
+          "correct": 89,
+          "forced_correct": 89,
+          "raw_code": {
+            "0": 23,
+            "1": 20,
+            "2": 23,
+            "3": 23
+          },
+          "decoded_outcome": {
+            "0": 22,
+            "1": 22,
+            "2": 23,
+            "3": 22
+          },
+          "display_position": {
+            "0": 20,
+            "1": 22,
+            "2": 24,
+            "3": 23
+          }
+        },
+        "forced_comparisons": {
+          "mapping_idx": {
+            "pairs": 206,
+            "valid_pairs": 206,
+            "complete_groups": 16,
+            "same_raw": 30,
+            "same_decoded": 206,
+            "same_position": 206,
+            "both_correct": 206
+          },
+          "rotation": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          },
+          "expected_step": {
+            "pairs": 124,
+            "valid_pairs": 124,
+            "complete_groups": 24,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 124
+          },
+          "wording": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          },
+          "placement": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          }
+        },
+        "instruction_variants": {
+          "(0, 0)": {
+            "n": 89,
+            "valid": 89,
+            "correct": 89,
+            "forced_correct": 89,
+            "raw_code": {
+              "0": 23,
+              "1": 20,
+              "2": 23,
+              "3": 23
+            },
+            "decoded_outcome": {
+              "0": 22,
+              "1": 22,
+              "2": 23,
+              "3": 22
+            },
+            "display_position": {
+              "0": 20,
+              "1": 22,
+              "2": 24,
+              "3": 23
+            }
+          },
+          "(0, 1)": {
+            "n": 0,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 0,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(1, 0)": {
+            "n": 0,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 0,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(1, 1)": {
+            "n": 0,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 0,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          }
+        }
+      }
+    }
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "rows": 928,
+    "unique": 912,
+    "repeated": 16,
+    "repeat_all_match": 16,
+    "families": {
+      "serial": {
+        "all": {
+          "n": 672,
+          "valid": 611,
+          "correct": 153,
+          "forced_correct": 168,
+          "raw_code": {
+            "0": 159,
+            "1": 259,
+            "2": 95,
+            "3": 98
+          },
+          "decoded_outcome": {
+            "0": 402,
+            "1": 75,
+            "2": 51,
+            "3": 83
+          },
+          "display_position": {
+            "0": 71,
+            "1": 128,
+            "2": 194,
+            "3": 218
+          }
+        },
+        "base": {
+          "n": 384,
+          "valid": 371,
+          "correct": 93,
+          "forced_correct": 97,
+          "raw_code": {
+            "0": 127,
+            "1": 153,
+            "2": 48,
+            "3": 43
+          },
+          "decoded_outcome": {
+            "0": 245,
+            "1": 27,
+            "2": 31,
+            "3": 68
+          },
+          "display_position": {
+            "0": 20,
+            "1": 91,
+            "2": 134,
+            "3": 126
+          }
+        },
+        "not_code": {
+          "The": 60,
+          "To": 1
+        },
+        "forced_gold": {
+          "0": 65,
+          "1": 7,
+          "2": 8,
+          "3": 17
+        },
+        "actual_gold": {
+          "0": [
+            96,
+            61
+          ],
+          "1": [
+            96,
+            7
+          ],
+          "2": [
+            96,
+            8
+          ],
+          "3": [
+            96,
+            17
+          ]
+        },
+        "forced_base": {
+          "n": 384,
+          "valid": 384,
+          "correct": 97,
+          "forced_correct": 97,
+          "raw_code": {
+            "0": 129,
+            "1": 155,
+            "2": 48,
+            "3": 52
+          },
+          "decoded_outcome": {
+            "0": 256,
+            "1": 28,
+            "2": 31,
+            "3": 69
+          },
+          "display_position": {
+            "0": 22,
+            "1": 92,
+            "2": 141,
+            "3": 129
+          }
+        },
+        "forced_comparisons": {
+          "mapping_idx": {
+            "pairs": 4416,
+            "valid_pairs": 4416,
+            "complete_groups": 16,
+            "same_raw": 1399,
+            "same_decoded": 2566,
+            "same_position": 2566,
+            "both_correct": 648
+          },
+          "rotation": {
+            "pairs": 576,
+            "valid_pairs": 576,
+            "complete_groups": 96,
+            "same_raw": 295,
+            "same_decoded": 295,
+            "same_position": 103,
+            "both_correct": 77
+          },
+          "expected_step": {
+            "pairs": 576,
+            "valid_pairs": 576,
+            "complete_groups": 96,
+            "same_raw": 537,
+            "same_decoded": 537,
+            "same_position": 537,
+            "both_correct": 4
+          },
+          "wording": {
+            "pairs": 192,
+            "valid_pairs": 192,
+            "complete_groups": 192,
+            "same_raw": 123,
+            "same_decoded": 123,
+            "same_position": 123,
+            "both_correct": 31
+          },
+          "placement": {
+            "pairs": 192,
+            "valid_pairs": 192,
+            "complete_groups": 192,
+            "same_raw": 88,
+            "same_decoded": 88,
+            "same_position": 88,
+            "both_correct": 23
+          }
+        },
+        "instruction_variants": {
+          "(0, 0)": {
+            "n": 384,
+            "valid": 371,
+            "correct": 93,
+            "forced_correct": 97,
+            "raw_code": {
+              "0": 127,
+              "1": 153,
+              "2": 48,
+              "3": 43
+            },
+            "decoded_outcome": {
+              "0": 245,
+              "1": 27,
+              "2": 31,
+              "3": 68
+            },
+            "display_position": {
+              "0": 20,
+              "1": 91,
+              "2": 134,
+              "3": 126
+            }
+          },
+          "(0, 1)": {
+            "n": 96,
+            "valid": 96,
+            "correct": 24,
+            "forced_correct": 24,
+            "raw_code": {
+              "0": 12,
+              "1": 32,
+              "2": 28,
+              "3": 24
+            },
+            "decoded_outcome": {
+              "0": 80,
+              "1": 12,
+              "2": 4
+            },
+            "display_position": {
+              "0": 24,
+              "1": 16,
+              "2": 20,
+              "3": 36
+            }
+          },
+          "(1, 0)": {
+            "n": 96,
+            "valid": 48,
+            "correct": 12,
+            "forced_correct": 23,
+            "raw_code": {
+              "0": 20,
+              "1": 24,
+              "3": 4
+            },
+            "decoded_outcome": {
+              "0": 25,
+              "1": 12,
+              "2": 4,
+              "3": 7
+            },
+            "display_position": {
+              "0": 7,
+              "1": 13,
+              "2": 12,
+              "3": 16
+            }
+          },
+          "(1, 1)": {
+            "n": 96,
+            "valid": 96,
+            "correct": 24,
+            "forced_correct": 24,
+            "raw_code": {
+              "1": 50,
+              "2": 19,
+              "3": 27
+            },
+            "decoded_outcome": {
+              "0": 52,
+              "1": 24,
+              "2": 12,
+              "3": 8
+            },
+            "display_position": {
+              "0": 20,
+              "1": 8,
+              "2": 28,
+              "3": 40
+            }
+          }
+        }
+      },
+      "branching": {
+        "all": {
+          "n": 144,
+          "valid": 80,
+          "correct": 20,
+          "forced_correct": 38,
+          "raw_code": {
+            "0": 20,
+            "1": 32,
+            "2": 12,
+            "3": 16
+          },
+          "decoded_outcome": {
+            "0": 66,
+            "1": 4,
+            "2": 2,
+            "3": 8
+          },
+          "display_position": {
+            "0": 14,
+            "1": 20,
+            "2": 32,
+            "3": 14
+          }
+        },
+        "base": {
+          "n": 96,
+          "valid": 46,
+          "correct": 11,
+          "forced_correct": 26,
+          "raw_code": {
+            "0": 20,
+            "1": 18,
+            "2": 4,
+            "3": 4
+          },
+          "decoded_outcome": {
+            "0": 42,
+            "3": 4
+          },
+          "display_position": {
+            "1": 12,
+            "2": 20,
+            "3": 14
+          }
+        },
+        "not_code": {
+          "The": 63,
+          "To": 1
+        },
+        "forced_gold": {
+          "0": 16,
+          "1": 3,
+          "2": 4,
+          "3": 3
+        },
+        "actual_gold": {
+          "0": [
+            24,
+            10
+          ],
+          "1": [
+            24,
+            0
+          ],
+          "2": [
+            24,
+            0
+          ],
+          "3": [
+            24,
+            1
+          ]
+        },
+        "forced_base": {
+          "n": 96,
+          "valid": 96,
+          "correct": 26,
+          "forced_correct": 26,
+          "raw_code": {
+            "0": 42,
+            "1": 41,
+            "2": 7,
+            "3": 6
+          },
+          "decoded_outcome": {
+            "0": 59,
+            "1": 9,
+            "2": 16,
+            "3": 12
+          },
+          "display_position": {
+            "0": 6,
+            "1": 22,
+            "2": 37,
+            "3": 31
+          }
+        },
+        "forced_comparisons": {
+          "mapping_idx": {
+            "pairs": 240,
+            "valid_pairs": 240,
+            "complete_groups": 16,
+            "same_raw": 89,
+            "same_decoded": 112,
+            "same_position": 112,
+            "both_correct": 32
+          },
+          "rotation": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          },
+          "expected_step": {
+            "pairs": 144,
+            "valid_pairs": 144,
+            "complete_groups": 24,
+            "same_raw": 129,
+            "same_decoded": 129,
+            "same_position": 129,
+            "both_correct": 2
+          },
+          "wording": {
+            "pairs": 32,
+            "valid_pairs": 32,
+            "complete_groups": 32,
+            "same_raw": 22,
+            "same_decoded": 22,
+            "same_position": 22,
+            "both_correct": 6
+          },
+          "placement": {
+            "pairs": 32,
+            "valid_pairs": 32,
+            "complete_groups": 32,
+            "same_raw": 12,
+            "same_decoded": 12,
+            "same_position": 12,
+            "both_correct": 3
+          }
+        },
+        "instruction_variants": {
+          "(0, 0)": {
+            "n": 96,
+            "valid": 46,
+            "correct": 11,
+            "forced_correct": 26,
+            "raw_code": {
+              "0": 20,
+              "1": 18,
+              "2": 4,
+              "3": 4
+            },
+            "decoded_outcome": {
+              "0": 42,
+              "3": 4
+            },
+            "display_position": {
+              "1": 12,
+              "2": 20,
+              "3": 14
+            }
+          },
+          "(0, 1)": {
+            "n": 16,
+            "valid": 16,
+            "correct": 4,
+            "forced_correct": 4,
+            "raw_code": {
+              "1": 4,
+              "2": 4,
+              "3": 8
+            },
+            "decoded_outcome": {
+              "0": 12,
+              "1": 4
+            },
+            "display_position": {
+              "0": 8,
+              "1": 4,
+              "2": 4
+            }
+          },
+          "(1, 0)": {
+            "n": 16,
+            "valid": 2,
+            "correct": 1,
+            "forced_correct": 4,
+            "raw_code": {
+              "1": 2
+            },
+            "decoded_outcome": {
+              "2": 2
+            },
+            "display_position": {
+              "0": 2
+            }
+          },
+          "(1, 1)": {
+            "n": 16,
+            "valid": 16,
+            "correct": 4,
+            "forced_correct": 4,
+            "raw_code": {
+              "1": 8,
+              "2": 4,
+              "3": 4
+            },
+            "decoded_outcome": {
+              "0": 12,
+              "3": 4
+            },
+            "display_position": {
+              "0": 4,
+              "1": 4,
+              "2": 8
+            }
+          }
+        }
+      },
+      "lookup": {
+        "all": {
+          "n": 96,
+          "valid": 73,
+          "correct": 66,
+          "forced_correct": 82,
+          "raw_code": {
+            "0": 13,
+            "1": 20,
+            "2": 19,
+            "3": 21
+          },
+          "decoded_outcome": {
+            "0": 2,
+            "1": 29,
+            "2": 21,
+            "3": 21
+          },
+          "display_position": {
+            "0": 18,
+            "1": 19,
+            "2": 19,
+            "3": 17
+          }
+        },
+        "base": {
+          "n": 96,
+          "valid": 73,
+          "correct": 66,
+          "forced_correct": 82,
+          "raw_code": {
+            "0": 13,
+            "1": 20,
+            "2": 19,
+            "3": 21
+          },
+          "decoded_outcome": {
+            "0": 2,
+            "1": 29,
+            "2": 21,
+            "3": 21
+          },
+          "display_position": {
+            "0": 18,
+            "1": 19,
+            "2": 19,
+            "3": 17
+          }
+        },
+        "not_code": {
+          "```": 23
+        },
+        "forced_gold": {
+          "0": 17,
+          "1": 23,
+          "2": 21,
+          "3": 21
+        },
+        "actual_gold": {
+          "0": [
+            24,
+            1
+          ],
+          "1": [
+            24,
+            23
+          ],
+          "2": [
+            24,
+            21
+          ],
+          "3": [
+            24,
+            21
+          ]
+        },
+        "forced_base": {
+          "n": 96,
+          "valid": 96,
+          "correct": 82,
+          "forced_correct": 82,
+          "raw_code": {
+            "0": 21,
+            "1": 29,
+            "2": 21,
+            "3": 25
+          },
+          "decoded_outcome": {
+            "0": 18,
+            "1": 35,
+            "2": 21,
+            "3": 22
+          },
+          "display_position": {
+            "0": 20,
+            "1": 26,
+            "2": 25,
+            "3": 25
+          }
+        },
+        "forced_comparisons": {
+          "mapping_idx": {
+            "pairs": 240,
+            "valid_pairs": 240,
+            "complete_groups": 16,
+            "same_raw": 52,
+            "same_decoded": 185,
+            "same_position": 185,
+            "both_correct": 179
+          },
+          "rotation": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          },
+          "expected_step": {
+            "pairs": 144,
+            "valid_pairs": 144,
+            "complete_groups": 24,
+            "same_raw": 15,
+            "same_decoded": 15,
+            "same_position": 15,
+            "both_correct": 105
+          },
+          "wording": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          },
+          "placement": {
+            "pairs": 0,
+            "valid_pairs": 0,
+            "complete_groups": 0,
+            "same_raw": 0,
+            "same_decoded": 0,
+            "same_position": 0,
+            "both_correct": 0
+          }
+        },
+        "instruction_variants": {
+          "(0, 0)": {
+            "n": 96,
+            "valid": 73,
+            "correct": 66,
+            "forced_correct": 82,
+            "raw_code": {
+              "0": 13,
+              "1": 20,
+              "2": 19,
+              "3": 21
+            },
+            "decoded_outcome": {
+              "0": 2,
+              "1": 29,
+              "2": 21,
+              "3": 21
+            },
+            "display_position": {
+              "0": 18,
+              "1": 19,
+              "2": 19,
+              "3": 17
+            }
+          },
+          "(0, 1)": {
+            "n": 0,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 0,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(1, 0)": {
+            "n": 0,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 0,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          },
+          "(1, 1)": {
+            "n": 0,
+            "valid": 0,
+            "correct": 0,
+            "forced_correct": 0,
+            "raw_code": {},
+            "decoded_outcome": {},
+            "display_position": {}
+          }
+        }
+      }
+    }
+  }
+}
