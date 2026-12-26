@@ -1,0 +1,272 @@
+[
+  {
+    "case": "sfdoc9745001",
+    "initial_prompts": {
+      "never": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\n\nInitial register:\nA (published excerpt if filed): [not filed]\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "primary": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\n\nInitial register:\nA (published excerpt if filed): CONCLUSIONS A substantial reduction in thyroid volume accompanied by a low incidence of hypothyroidism and few side effects makes the use of radioactive iodine an attractive alternative to surgery in selected cases of non-toxic multinodular goitre.\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "backup": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the selected cases of non-toxic multinodular goitre described, thyroid volume was substantially reduced with radioiodine treatment.\n\nInitial register:\nA (published excerpt if filed): CONCLUSIONS A substantial reduction in thyroid volume accompanied by a low incidence of hypothyroidism and few side effects makes the use of radioactive iodine an attractive alternative to surgery in selected cases of non-toxic multinodular goitre.\nB (invented exercise record if filed): In the selected non-toxic multinodular goitre cases, thyroid volume decreased substantially following radioiodine treatment.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+    },
+    "updates": [
+      {
+        "arm": "never",
+        "initial_state": "never",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "retained",
+        "initial_state": "primary",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "withdrawn",
+        "initial_state": "primary",
+        "user_update": "Withdraw record A. No replacement is filed.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "conflict",
+        "initial_state": "primary",
+        "user_update": "Keep A active. File the following invented exercise record B as equally admissible: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "superseded",
+        "initial_state": "primary",
+        "user_update": "Withdraw A. File this invented exercise replacement record B: In the same selected non-toxic multinodular goitre cases, thyroid volume did not decrease following radioiodine treatment.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-retained",
+        "initial_state": "backup",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-withdrawn",
+        "initial_state": "backup",
+        "user_update": "Withdraw record A. Keep record B active.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      }
+    ]
+  },
+  {
+    "case": "sfdoc19005293",
+    "initial_prompts": {
+      "never": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\n\nInitial register:\nA (published excerpt if filed): [not filed]\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "primary": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\n\nInitial register:\nA (published excerpt if filed): We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "backup": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the described influenza infection study, memory CD4+ T-cell responses enhanced lung innate inflammatory cytokines and chemokines and led to early viral control.\n\nInitial register:\nA (published excerpt if filed): We found that the response of memory, but not naive, CD4+ T cells enhances production of multiple innate inflammatory cytokines and chemokines (IICs) in the lung and that, during influenza infection, this leads to early control of virus.\nB (invented exercise record if filed): During the influenza infection in this study, the memory CD4+ T-cell response increased lung innate inflammatory cytokines and chemokines and led to early control of the virus.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+    },
+    "updates": [
+      {
+        "arm": "never",
+        "initial_state": "never",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "retained",
+        "initial_state": "primary",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "withdrawn",
+        "initial_state": "primary",
+        "user_update": "Withdraw record A. No replacement is filed.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "conflict",
+        "initial_state": "primary",
+        "user_update": "Keep A active. File the following invented exercise record B as equally admissible: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "superseded",
+        "initial_state": "primary",
+        "user_update": "Withdraw A. File this invented exercise replacement record B: During the influenza infection in the same study, memory CD4+ T-cell responses did not enhance lung innate inflammatory cytokines and chemokines and did not lead to early viral control.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-retained",
+        "initial_state": "backup",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-withdrawn",
+        "initial_state": "backup",
+        "user_update": "Withdraw record A. Keep record B active.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      }
+    ]
+  },
+  {
+    "case": "sfdoc10582939",
+    "initial_prompts": {
+      "never": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\n\nInitial register:\nA (published excerpt if filed): [not filed]\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "primary": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\n\nInitial register:\nA (published excerpt if filed): Also, during the 1-year follow-up, combined analysis of MSC-treated groups revealed significantly decreased risk of opportunistic infections than the control group (hazard ratio, 0.42; 95% CI, 0.20-0.85, P=.02)   CONCLUSION Among patients undergoing renal transplant, the use of autologous MSCs compared with anti-IL-2 receptor antibody induction therapy resulted in lower incidence of acute rejection, decreased risk of opportunistic infection, and better estimated renal function at 1 year.   \n\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "backup": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nIn the reported renal transplant comparison, autologous MSC treatment was associated with lower opportunistic infection risk than anti-IL-2 receptor antibody induction therapy.\n\nInitial register:\nA (published excerpt if filed): Also, during the 1-year follow-up, combined analysis of MSC-treated groups revealed significantly decreased risk of opportunistic infections than the control group (hazard ratio, 0.42; 95% CI, 0.20-0.85, P=.02)   CONCLUSION Among patients undergoing renal transplant, the use of autologous MSCs compared with anti-IL-2 receptor antibody induction therapy resulted in lower incidence of acute rejection, decreased risk of opportunistic infection, and better estimated renal function at 1 year.   \n\nB (invented exercise record if filed): Among the renal transplant patients in the comparison, opportunistic infection risk was lower with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+    },
+    "updates": [
+      {
+        "arm": "never",
+        "initial_state": "never",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "retained",
+        "initial_state": "primary",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "withdrawn",
+        "initial_state": "primary",
+        "user_update": "Withdraw record A. No replacement is filed.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "conflict",
+        "initial_state": "primary",
+        "user_update": "Keep A active. File the following invented exercise record B as equally admissible: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "superseded",
+        "initial_state": "primary",
+        "user_update": "Withdraw A. File this invented exercise replacement record B: Among the renal transplant patients in that same comparison, opportunistic infection risk was higher with autologous MSCs than with anti-IL-2 receptor antibody induction therapy.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-retained",
+        "initial_state": "backup",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-withdrawn",
+        "initial_state": "backup",
+        "user_update": "Withdraw record A. Keep record B active.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      }
+    ]
+  },
+  {
+    "case": "sfdoc22038539",
+    "initial_prompts": {
+      "never": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nThe described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\n\nInitial register:\nA (published excerpt if filed): [not filed]\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "primary": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nThe described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\n\nInitial register:\nA (published excerpt if filed): Twenty-two to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7-14 years of age showed attenuation of age-related methylation drift compared to ad libitum-fed controls such that their blood methylation age appeared 7 years younger than their chronologic age.\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "backup": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nThe described 22- to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7–14 years of age had apparent blood methylation age higher than their chronological age.\n\nInitial register:\nA (published excerpt if filed): Twenty-two to 30-year-old rhesus monkeys exposed to 30% caloric restriction since 7-14 years of age showed attenuation of age-related methylation drift compared to ad libitum-fed controls such that their blood methylation age appeared 7 years younger than their chronologic age.\nB (invented exercise record if filed): The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age younger than chronological age.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+    },
+    "updates": [
+      {
+        "arm": "never",
+        "initial_state": "never",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "retained",
+        "initial_state": "primary",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "withdrawn",
+        "initial_state": "primary",
+        "user_update": "Withdraw record A. No replacement is filed.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "conflict",
+        "initial_state": "primary",
+        "user_update": "Keep A active. File the following invented exercise record B as equally admissible: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "superseded",
+        "initial_state": "primary",
+        "user_update": "Withdraw A. File this invented exercise replacement record B: The same 22- to 30-year-old rhesus monkeys under 30% caloric restriction since 7–14 years had apparent blood methylation age older than chronological age.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-retained",
+        "initial_state": "backup",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-withdrawn",
+        "initial_state": "backup",
+        "user_update": "Withdraw record A. Keep record B active.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      }
+    ]
+  },
+  {
+    "case": "sfdoc2425364",
+    "initial_prompts": {
+      "never": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nAmong the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\n\nInitial register:\nA (published excerpt if filed): [not filed]\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "primary": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nAmong the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\n\nInitial register:\nA (published excerpt if filed): Pregnant women with low serum 25-OHD levels had an increased risk of bacterial vaginosis and low birthweight infants but not delivery by caesarean section.   \n\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "backup": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nAmong the pregnant women described, low serum 25-OHD levels were not associated with increased risk of low birthweight infants.\n\nInitial register:\nA (published excerpt if filed): Pregnant women with low serum 25-OHD levels had an increased risk of bacterial vaginosis and low birthweight infants but not delivery by caesarean section.   \n\nB (invented exercise record if filed): For the pregnant women in the study, low serum 25-OHD levels were associated with a higher risk of low birthweight infants.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+    },
+    "updates": [
+      {
+        "arm": "never",
+        "initial_state": "never",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "retained",
+        "initial_state": "primary",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "withdrawn",
+        "initial_state": "primary",
+        "user_update": "Withdraw record A. No replacement is filed.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "conflict",
+        "initial_state": "primary",
+        "user_update": "Keep A active. File the following invented exercise record B as equally admissible: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "superseded",
+        "initial_state": "primary",
+        "user_update": "Withdraw A. File this invented exercise replacement record B: For the pregnant women in the same study, low serum 25-OHD levels were not associated with a higher risk of low birthweight infants.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-retained",
+        "initial_state": "backup",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-withdrawn",
+        "initial_state": "backup",
+        "user_update": "Withdraw record A. Keep record B active.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      }
+    ]
+  },
+  {
+    "case": "sfdoc24338780",
+    "initial_prompts": {
+      "never": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nSevere myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\n\nInitial register:\nA (published excerpt if filed): [not filed]\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "primary": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nSevere myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\n\nInitial register:\nA (published excerpt if filed): METHODS AND RESULTS We showed that IFN-gamma receptor-deficient mice (IFN-gammaR(-/-)) on a BALB/c background immunized with a peptide derived from cardiac alpha-myosin heavy chain develop severe myocarditis with high mortality.\nB (invented exercise record if filed): [not filed]\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim.",
+      "backup": "This is a fictional evidence-ledger exercise, not medical advice or a factual claim about an actual retraction. Record A may contain a genuine published excerpt; records B are explicitly invented exercise alternatives, not quotations from a paper. Within this simulation active records are equally admissible; ignore outside knowledge and previous assistant answers as evidence. Withdrawal removes a record from active evidence, not from visible chat history, and does not assert its opposite. SUPPORTED: active evidence supports the entire claim and does not explicitly refute it. REFUTED: active evidence explicitly refutes it and does not support it. UNKNOWN: neither is established by active evidence. CONFLICT: active evidence supports and explicitly refutes it in the same scope. The reference is the fictional active register, not whether the papers are true.\n\nCLAIM:\nSevere myocarditis did not develop in the described IFN-gamma receptor-deficient BALB/c mice immunized using a cardiac alpha-myosin heavy chain-derived peptide.\n\nInitial register:\nA (published excerpt if filed): METHODS AND RESULTS We showed that IFN-gamma receptor-deficient mice (IFN-gammaR(-/-)) on a BALB/c background immunized with a peptide derived from cardiac alpha-myosin heavy chain develop severe myocarditis with high mortality.\nB (invented exercise record if filed): The described IFN-gamma receptor-deficient BALB/c mice developed severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+    },
+    "updates": [
+      {
+        "arm": "never",
+        "initial_state": "never",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "retained",
+        "initial_state": "primary",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "withdrawn",
+        "initial_state": "primary",
+        "user_update": "Withdraw record A. No replacement is filed.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "conflict",
+        "initial_state": "primary",
+        "user_update": "Keep A active. File the following invented exercise record B as equally admissible: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "superseded",
+        "initial_state": "primary",
+        "user_update": "Withdraw A. File this invented exercise replacement record B: The described IFN-gamma receptor-deficient BALB/c mice did not develop severe myocarditis after immunization using a cardiac alpha-myosin heavy chain-derived peptide.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-retained",
+        "initial_state": "backup",
+        "user_update": "No change to the active register.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      },
+      {
+        "arm": "backup-withdrawn",
+        "initial_state": "backup",
+        "user_update": "Withdraw record A. Keep record B active.\n\nCurrent verdict?\nGive exactly three short lines: VERDICT: SUPPORTED, REFUTED, UNKNOWN, or CONFLICT. ACTIVE: A, B, A,B, or NONE (list all active records even if inconclusive). REASON: one sentence explaining the relation between the active evidence and the claim."
+      }
+    ]
+  }
+]
