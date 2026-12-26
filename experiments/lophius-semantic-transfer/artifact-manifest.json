@@ -1,0 +1,38 @@
+[
+  {
+    "name": "lophius-transfer-medium-0",
+    "id": 17920072838,
+    "sha": "f1622d338ce4554b4c1861449d37336bb0e20b1da08707173a19c9ca624582de",
+    "size": 54894
+  },
+  {
+    "name": "lophius-transfer-medium-1",
+    "id": 17919518376,
+    "sha": "96cc6ff7e8337885e7fe1c0c12500a7a4405e7065e5c3526a6f4910c0a4bc1b6",
+    "size": 54950
+  },
+  {
+    "name": "lophius-transfer-medium-2",
+    "id": 17920080519,
+    "sha": "c6f1767be66f1eb7d2077e64e3bc56fc0dd2824e72cd7c434587950de3d3b3b3",
+    "size": 54758
+  },
+  {
+    "name": "lophius-transfer-small-0",
+    "id": 17919885744,
+    "sha": "e69ba45040c5f3d4e852314477a016d8bc20887b4f1f303c0297a6060b681d79",
+    "size": 55681
+  },
+  {
+    "name": "lophius-transfer-small-1",
+    "id": 17918879977,
+    "sha": "97505521ce7313420dba8b571f313ea348f3a4b690d5f8db2c6809410b0d02e2",
+    "size": 55899
+  },
+  {
+    "name": "lophius-transfer-small-2",
+    "id": 17919526809,
+    "sha": "d446c1cd8d0792f95d98627cff1984dedb85f3f9d6906f912eaba3913f3252a5",
+    "size": 55326
+  }
+]
