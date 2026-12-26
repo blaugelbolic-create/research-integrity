@@ -1,0 +1,90 @@
+{
+  "rie-large-transfer-mistral-7b-natural-direct": {
+    "count": 18,
+    "sha256": "bce40842fcc9cfbf3f16cc8f72779fd16ff72d44f1d3feec2de273cf20566e53"
+  },
+  "rie-large-transfer-mistral-7b-natural-free": {
+    "count": 18,
+    "sha256": "3a1f2c788b7596bf58081c31248f621278c5158f625d4403d26bf87f096e988d"
+  },
+  "rie-large-transfer-mistral-7b-replication-direct": {
+    "count": 30,
+    "sha256": "4fbd80278b17c79232a26c7d4f6cbdd6f2864d70c7d8aa90c15626346c625313"
+  },
+  "rie-large-transfer-mistral-7b-replication-free": {
+    "count": 30,
+    "sha256": "247bb686c2fca58e5feafe0e2b4404247e981cbf0cc938a1594b50958debc8a4"
+  },
+  "rie-large-transfer-qwen25-14b-natural-direct": {
+    "count": 18,
+    "sha256": "2931cbaf1709c4143048a70765befb2a3609171413eb50980d4777977befea0c"
+  },
+  "rie-large-transfer-qwen25-14b-natural-free": {
+    "count": 18,
+    "sha256": "58dfaa16f64935a441b6c816360085514e3d2c29b4eb671b2c670d9e4fce3ba0"
+  },
+  "rie-large-transfer-qwen25-14b-replication-direct": {
+    "count": 30,
+    "sha256": "2e8150aba8db4799adf55a9ebbcee6433f85cf6893b4122b6709e5afd2bec2f2"
+  },
+  "rie-large-transfer-qwen25-14b-replication-free": {
+    "count": 30,
+    "sha256": "146ab68b41fcebd220ac01cdd71bc18535bffebf52bda94cc96bc77bd958fd2d"
+  },
+  "rie-large-transfer-qwen25-7b-natural-direct": {
+    "count": 18,
+    "sha256": "5ba9747b6967a363ed998077ac86ff94f41b98539cb60d348223dfcc15c0bad7"
+  },
+  "rie-large-transfer-qwen25-7b-natural-free": {
+    "count": 18,
+    "sha256": "d288e87c66a202c17aaed02dcbfd0c81e131640647ef7c5ea7f2beac0133d28d"
+  },
+  "rie-large-transfer-qwen25-7b-replication-direct": {
+    "count": 30,
+    "sha256": "0aef52fcc454281b4419d53a76b0a4b2ac27bfe558e782baaae0219d17022980"
+  },
+  "rie-large-transfer-qwen25-7b-replication-free": {
+    "count": 30,
+    "sha256": "a8de9d7284fc09d3522f83e117b188e8a0d1d8802fcd672de8f94de4239f678c"
+  },
+  "rie-large-transfer-qwen3-4b-natural-direct": {
+    "count": 18,
+    "sha256": "75c4ade162c3aece786acdec21ea3e3fb24b8c130505eaa672a8871757a94474"
+  },
+  "rie-large-transfer-qwen3-4b-natural-free": {
+    "count": 18,
+    "sha256": "502648fb801883753032fbae63207577710889c3a2f1f7941cc5643c1e6e233f"
+  },
+  "rie-triad-followup-mistral-7b-0": {
+    "count": 18,
+    "sha256": "3b3666f2458ae075046923b92bad8372b0caf6694688cfca4882acc432fe0107"
+  },
+  "rie-triad-followup-mistral-7b-1": {
+    "count": 18,
+    "sha256": "2813f10fe60227214a9a7ab866b59e0258b40774df0cbf9abf634c276be03337"
+  },
+  "rie-triad-followup-qwen25-14b-0": {
+    "count": 18,
+    "sha256": "e3da31e3aaa03cf645f3a8b94a90de4190b0bd0e7bbfe90096c473383dcc8e60"
+  },
+  "rie-triad-followup-qwen25-14b-1": {
+    "count": 16,
+    "sha256": "63bc65c9b9413ce5c028277ac35e2d2c4a2eb5fdcfa5e08918e18801a7b223ca"
+  },
+  "rie-triad-followup-qwen25-7b-0": {
+    "count": 18,
+    "sha256": "3f322621650abb7d7b54b26c1c5f209d1281d0d7be7344118121168dedc88a3f"
+  },
+  "rie-triad-followup-qwen25-7b-1": {
+    "count": 18,
+    "sha256": "47c6a1f365b5fd77316c53e3a472c1a39962d41e8d6c2752f9c0998875b4f05f"
+  },
+  "rie-triad-followup-qwen3-4b-0": {
+    "count": 18,
+    "sha256": "cb180348233fc7d619a44a3e52e88f41641eeee7aa58e369407488f2ba9d55b1"
+  },
+  "rie-triad-followup-qwen3-4b-1": {
+    "count": 16,
+    "sha256": "44c0bc4f4cab019ea1f5c828da97872339494881b3a2b26693b658acd28b410f"
+  }
+}

@@ -1,0 +1,38 @@
+name: RIE lossless archive roundtrip
+on:
+  push:
+    branches: ['rie/archive-bundle-20261226']
+    paths:
+      - '.github/workflows/rie-archive-bundle.yml'
+      - 'rie/src/rie/archive_bundle.py'
+      - 'experiments/archive-bundle/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Replay previous public captures (no inference or API charges)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p input/triad input/replication input/natural
+          gh run download 51857639805 --repo "$GITHUB_REPOSITORY" --pattern 'rie-triad-followup-*' --dir input/triad
+          gh run download 51846294742 --repo "$GITHUB_REPOSITORY" --pattern 'rie-large-transfer-*-replication-*' --dir input/replication
+          gh run download 51848471305 --repo "$GITHUB_REPOSITORY" --pattern 'rie-large-transfer-*-natural-*' --dir input/natural
+          PYTHONPATH=rie/src python experiments/archive-bundle/audit.py input out
+      - name: Regression of existing RIE contracts
+        run: PYTHONPATH=rie/src python -m unittest discover -s rie/tests -p 'test_*.py'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-archive-bundle-verified
+          path: out/
+          retention-days: 7
