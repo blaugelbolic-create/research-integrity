@@ -1,0 +1,24 @@
+{
+  "Qwen/Qwen3-4B-Instruct-2507": {
+    "old_matched": 46,
+    "old_prompt_exact": 46,
+    "old_first_exact": 46,
+    "old_logits_exact": 15,
+    "free_constrained_prompt_exact": 48,
+    "free_constrained_scores_exact": 47,
+    "free_constrained_candidate_choice_exact": 48,
+    "capped": 62,
+    "stopped": 34
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "old_matched": 48,
+    "old_prompt_exact": 48,
+    "old_first_exact": 48,
+    "old_logits_exact": 11,
+    "free_constrained_prompt_exact": 48,
+    "free_constrained_scores_exact": 48,
+    "free_constrained_candidate_choice_exact": 48,
+    "capped": 8,
+    "stopped": 88
+  }
+}

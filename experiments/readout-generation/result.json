@@ -1,0 +1,174 @@
+{
+  "Qwen/Qwen3-4B-Instruct-2507": {
+    "total": 144,
+    "paired_free_constrained": 48,
+    "paired_first_scores_equal": 47,
+    "complete_triplets": 48,
+    "types": {
+      "serial": {
+        "free": {
+          "n": 16,
+          "literal_final": 0,
+          "literal_correct": 0,
+          "first_code": 8,
+          "first_correct": 6,
+          "cap": 8
+        },
+        "constrained": {
+          "n": 16,
+          "literal_final": 16,
+          "literal_correct": 6,
+          "first_code": 16,
+          "first_correct": 6,
+          "cap": 0
+        },
+        "reason": {
+          "n": 16,
+          "literal_final": 0,
+          "literal_correct": 0,
+          "first_code": 0,
+          "first_correct": 0,
+          "cap": 16
+        }
+      },
+      "branching": {
+        "free": {
+          "n": 16,
+          "literal_final": 0,
+          "literal_correct": 0,
+          "first_code": 0,
+          "first_correct": 0,
+          "cap": 16
+        },
+        "constrained": {
+          "n": 16,
+          "literal_final": 16,
+          "literal_correct": 5,
+          "first_code": 16,
+          "first_correct": 5,
+          "cap": 0
+        },
+        "reason": {
+          "n": 16,
+          "literal_final": 0,
+          "literal_correct": 0,
+          "first_code": 0,
+          "first_correct": 0,
+          "cap": 16
+        }
+      },
+      "lookup": {
+        "free": {
+          "n": 16,
+          "literal_final": 16,
+          "literal_correct": 16,
+          "first_code": 16,
+          "first_correct": 16,
+          "cap": 0
+        },
+        "constrained": {
+          "n": 16,
+          "literal_final": 16,
+          "literal_correct": 16,
+          "first_code": 16,
+          "first_correct": 16,
+          "cap": 0
+        },
+        "reason": {
+          "n": 16,
+          "literal_final": 10,
+          "literal_correct": 6,
+          "first_code": 0,
+          "first_correct": 0,
+          "cap": 6
+        }
+      }
+    }
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "total": 144,
+    "paired_free_constrained": 48,
+    "paired_first_scores_equal": 48,
+    "complete_triplets": 48,
+    "types": {
+      "serial": {
+        "free": {
+          "n": 16,
+          "literal_final": 12,
+          "literal_correct": 3,
+          "first_code": 16,
+          "first_correct": 4,
+          "cap": 0
+        },
+        "constrained": {
+          "n": 16,
+          "literal_final": 16,
+          "literal_correct": 4,
+          "first_code": 16,
+          "first_correct": 4,
+          "cap": 0
+        },
+        "reason": {
+          "n": 16,
+          "literal_final": 6,
+          "literal_correct": 2,
+          "first_code": 0,
+          "first_correct": 0,
+          "cap": 2
+        }
+      },
+      "branching": {
+        "free": {
+          "n": 16,
+          "literal_final": 5,
+          "literal_correct": 1,
+          "first_code": 12,
+          "first_correct": 3,
+          "cap": 2
+        },
+        "constrained": {
+          "n": 16,
+          "literal_final": 16,
+          "literal_correct": 4,
+          "first_code": 16,
+          "first_correct": 4,
+          "cap": 0
+        },
+        "reason": {
+          "n": 16,
+          "literal_final": 6,
+          "literal_correct": 3,
+          "first_code": 0,
+          "first_correct": 0,
+          "cap": 3
+        }
+      },
+      "lookup": {
+        "free": {
+          "n": 16,
+          "literal_final": 12,
+          "literal_correct": 10,
+          "first_code": 12,
+          "first_correct": 10,
+          "cap": 1
+        },
+        "constrained": {
+          "n": 16,
+          "literal_final": 16,
+          "literal_correct": 13,
+          "first_code": 16,
+          "first_correct": 13,
+          "cap": 0
+        },
+        "reason": {
+          "n": 16,
+          "literal_final": 14,
+          "literal_correct": 12,
+          "first_code": 0,
+          "first_correct": 0,
+          "cap": 0
+        }
+      }
+    }
+  }
+}

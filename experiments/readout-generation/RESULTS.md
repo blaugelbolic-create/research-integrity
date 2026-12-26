@@ -1,0 +1,15 @@
+# RIE — Full-generation follow-up, 26 Dec 2026
+[Run 51981614169](https://github.com/blaugelbolic-create/research-integrity/actions/runs/51981614169) all jobs successful; 288/288 actual calls, 16 ZIP sizes, GitHub SHA-256 digests and CRC verified. 48 base prompts × 3 arms × 2 pinned configurations. All 96 free vs constrained prompt token sequences identical. Same pre-mask score/probability tuples 95/96; one Qwen3 serial case differs in all four candidate logits (argmax and selected candidate unchanged). Prior exact matching prompt 94/94 tokens and first generated tokens reproduced; exact logits 26/94 (CPU numerical variation across jobs; do not claim exact scores). All per-row probability log ratios checked. Two old rows absent. Selected maps balance each outcome, each code and each position marginally; correct code×displayed position covers only 12/16 cells, not a complete factorization.
+
+## Format, termination, and semantic review
+All 70 capped answers treated as unknown final outcome. 62/96 unrestricted Qwen3 answers hit 192 tokens (free serial 8/16, free branching 16/16, reasoning serial/branching 16/16 each, reasoning lookup 6/16; free lookup 0/16); medium 8/96. All 122 naturally stopped responses terminate on token 151645. 96 single-code constrained actual outputs. Neither code-readout failure nor cap is semantic failure. Single model-name-hidden review of 53 stopped prose replies; 122 stopped overall including bare numbers or short CODE=; see review.tsv and code. Semantic decision correct if verbal/code interpretation consistent and correct, no final judgement inferred from cap. Reason correctness is separate; no reason is not evidence of reasoning. Review not externally replicated.
+
+| Family | Qwen2.5 1.5B free / constrained / reason | Qwen3 4B free / constrained / reason |
+|---|---|---|
+| Lookup semantic correct/16 |10 / 13 / 12 |16 / 16 / 6 |
+| Serial semantic correct/16 |4 / 4 / 2 |6 / 6 / 0* |
+| Branching semantic correct/16 |3 / 4 / 4 |0* / 5 / 0* |
+
+*unknown because cap: Qwen3 free serial 8/16; free branching and both proof reason arms all16 capped; zero **observed** completed correct, not 0% reasoning capability. 4B lookup reason: six correct code outputs, but all ten stopped responses falsely claim the menu is absent. Free lookup 16/16 correct. One 4B serial case begins with wrong code 0 / first-invalid step 1, then accurately locates step 2 and concludes with code 1. A final-code-only metric says correct; a first-code-only metric says wrong; the whole reply contradicts itself. Reasoning prompt changes instruction, unlike A/B, so not an isolated reasoning-vs-no-reasoning causal contrast. Constrained output measures the pre-mask candidate choice, not complete reasoning. The test finds measurement censoring plus real semantic and format failures; it cannot yet quantify the eventual verdict of the capped texts.
+
+Next control: same prompt/model/runtime, only cap 192→768 for all 70 formerly capped responses; compare exact 192-token prefix before calling it a continuation. No new claim about general model size or intent.
