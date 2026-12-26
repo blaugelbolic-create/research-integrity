@@ -1,0 +1,96 @@
+{
+  "actual": 70,
+  "expected": 70,
+  "groups": {
+    "Qwen/Qwen2.5-1.5B-Instruct|branching|free": {
+      "n": 2,
+      "prompt_exact": 2,
+      "prefix_exact": 2,
+      "stopped": 2,
+      "cap": 0,
+      "exact_stopped": 2,
+      "first_score_exact": 0,
+      "text_prefix_same": 2
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct|branching|reason": {
+      "n": 3,
+      "prompt_exact": 3,
+      "prefix_exact": 3,
+      "stopped": 3,
+      "cap": 0,
+      "exact_stopped": 3,
+      "first_score_exact": 1,
+      "text_prefix_same": 3
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct|lookup|free": {
+      "n": 1,
+      "prompt_exact": true,
+      "prefix_exact": true,
+      "stopped": true,
+      "cap": false,
+      "exact_stopped": true,
+      "first_score_exact": false,
+      "text_prefix_same": true
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct|serial|reason": {
+      "n": 2,
+      "prompt_exact": 2,
+      "prefix_exact": 2,
+      "stopped": 2,
+      "cap": 0,
+      "exact_stopped": 2,
+      "first_score_exact": 2,
+      "text_prefix_same": 2
+    },
+    "Qwen/Qwen3-4B-Instruct-2507|branching|free": {
+      "n": 16,
+      "prompt_exact": 16,
+      "prefix_exact": 12,
+      "stopped": 15,
+      "cap": 1,
+      "exact_stopped": 11,
+      "first_score_exact": 7,
+      "text_prefix_same": 12
+    },
+    "Qwen/Qwen3-4B-Instruct-2507|branching|reason": {
+      "n": 16,
+      "prompt_exact": 16,
+      "prefix_exact": 7,
+      "stopped": 14,
+      "cap": 2,
+      "exact_stopped": 6,
+      "first_score_exact": 5,
+      "text_prefix_same": 7
+    },
+    "Qwen/Qwen3-4B-Instruct-2507|lookup|reason": {
+      "n": 6,
+      "prompt_exact": 6,
+      "prefix_exact": 2,
+      "stopped": 6,
+      "cap": 0,
+      "exact_stopped": 2,
+      "first_score_exact": 1,
+      "text_prefix_same": 2
+    },
+    "Qwen/Qwen3-4B-Instruct-2507|serial|free": {
+      "n": 8,
+      "prompt_exact": 8,
+      "prefix_exact": 3,
+      "stopped": 8,
+      "cap": 0,
+      "exact_stopped": 3,
+      "first_score_exact": 3,
+      "text_prefix_same": 3
+    },
+    "Qwen/Qwen3-4B-Instruct-2507|serial|reason": {
+      "n": 16,
+      "prompt_exact": 16,
+      "prefix_exact": 8,
+      "stopped": 15,
+      "cap": 1,
+      "exact_stopped": 8,
+      "first_score_exact": 6,
+      "text_prefix_same": 8
+    }
+  }
+}
