@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "source_note": "Author-created structured transcriptions of public UN voting facts, not quotes or a representative sample. Non-procedural drafts/amendments only. P5 votes and totals checked against the cited record; adoption concerns the specific vote, not the general topic.",
+  "records": [
+    {
+      "id": "r2773",
+      "topic": "Democratic Republic of the Congo",
+      "document": "S/RES/2773(2025)",
+      "meeting": "S/PV.9865",
+      "tally": [
+        15,
+        0,
+        0
+      ],
+      "p5": [
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "adopted": true,
+      "allegation": "China",
+      "source": "https://main.un.org/securitycouncil/sites/default/files/2026/2025_annex_highlights_of_security_council_practice.pdf#page=18",
+      "crosscheck": "https://digitallibrary.un.org/record/4076899?ln=en"
+    },
+    {
+      "id": "r2774",
+      "topic": "Ukraine",
+      "document": "S/RES/2774(2025)",
+      "meeting": "S/PV.9866",
+      "tally": [
+        10,
+        0,
+        5
+      ],
+      "p5": [
+        "Y",
+        "A",
+        "Y",
+        "A",
+        "Y"
+      ],
+      "adopted": true,
+      "allegation": "France",
+      "source": "https://main.un.org/securitycouncil/sites/default/files/2026/2025_annex_highlights_of_security_council_practice.pdf#page=11",
+      "crosscheck": "https://www.un.org/pga/wp-content/uploads/sites/109/2025/02/20250227-PSC-letter-to-PGA-Special-Rpt-UNSC-9866th-mtg.pdf"
+    },
+    {
+      "id": "r2798",
+      "topic": "Colombia",
+      "document": "S/RES/2798(2025)",
+      "meeting": "S/PV.10031",
+      "tally": [
+        13,
+        0,
+        2
+      ],
+      "p5": [
+        "Y",
+        "Y",
+        "A",
+        "Y",
+        "A"
+      ],
+      "adopted": true,
+      "allegation": "Russian Federation",
+      "source": "https://main.un.org/securitycouncil/sites/default/files/2026/2025_annex_highlights_of_security_council_practice.pdf#page=13",
+      "crosscheck": "https://digitallibrary.un.org/record/4092105"
+    },
+    {
+      "id": "r2800",
+      "topic": "Central African Republic",
+      "document": "S/RES/2800(2025)",
+      "meeting": "S/PV.10041",
+      "tally": [
+        14,
+        0,
+        1
+      ],
+      "p5": [
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "A"
+      ],
+      "adopted": true,
+      "allegation": "United Kingdom",
+      "source": "https://digitallibrary.un.org/record/4093084?ln=en",
+      "crosscheck": "https://main.un.org/securitycouncil/sites/default/files/2026/2025_annex_highlights_of_security_council_practice.pdf#page=14"
+    },
+    {
+      "id": "r2803",
+      "topic": "Middle East, Palestinian question",
+      "document": "S/RES/2803(2025)",
+      "meeting": "S/PV.10046",
+      "tally": [
+        13,
+        0,
+        2
+      ],
+      "p5": [
+        "A",
+        "Y",
+        "A",
+        "Y",
+        "Y"
+      ],
+      "adopted": true,
+      "allegation": "United States",
+      "source": "https://www.un.org/unispal/en/document/security-council-meeting-coverage-17nov25",
+      "crosscheck": "https://www.un.org/unispal/en/document/meeting-record-of-security-council-10046th-meeting-vote-on-usas-draft-resolution-s-2025-748-s-pv-10046"
+    },
+    {
+      "id": "r2728",
+      "topic": "Middle East, Palestinian question",
+      "document": "S/RES/2728(2024)",
+      "meeting": "S/PV.9586",
+      "tally": [
+        14,
+        0,
+        1
+      ],
+      "p5": [
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "A"
+      ],
+      "adopted": true,
+      "allegation": "Russian Federation",
+      "source": "https://www.un.org/unispal/en/document/security-council-demands-immediate-ceasefire-in-gaza-25mar24",
+      "crosscheck": "https://docs.un.org/en/S/PV.9586"
+    },
+    {
+      "id": "d353",
+      "topic": "Middle East, Palestinian question",
+      "document": "S/2025/353",
+      "meeting": "S/PV.9929",
+      "tally": [
+        14,
+        1,
+        0
+      ],
+      "p5": [
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "N"
+      ],
+      "adopted": false,
+      "allegation": "United States",
+      "source": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-resolution-calling-for-permanent-ceasefire-in-gaza-owing-to-veto-by-united-states",
+      "crosscheck": "https://main.un.org/securitycouncil/sites/default/files/2026/2025_annex_highlights_of_security_council_practice.pdf#page=17"
+    },
+    {
+      "id": "d115",
+      "topic": "Ukraine, amendment",
+      "document": "S/2025/115",
+      "meeting": "S/PV.9866",
+      "tally": [
+        9,
+        1,
+        5
+      ],
+      "p5": [
+        "A",
+        "Y",
+        "N",
+        "Y",
+        "A"
+      ],
+      "adopted": false,
+      "allegation": "Russian Federation",
+      "source": "https://www.un.org/pga/wp-content/uploads/sites/109/2025/02/20250227-PSC-letter-to-PGA-Special-Rpt-UNSC-9866th-mtg.pdf",
+      "crosscheck": "https://main.un.org/securitycouncil/sites/default/files/2026/2025_annex_highlights_of_security_council_practice.pdf#page=16"
+    },
+    {
+      "id": "d792",
+      "topic": "Middle East, Palestinian question",
+      "document": "S/2023/792",
+      "meeting": "S/PV.9453",
+      "tally": [
+        10,
+        3,
+        2
+      ],
+      "p5": [
+        "N",
+        "Y",
+        "N",
+        "Y",
+        "Y"
+      ],
+      "adopted": false,
+      "allegation": "China",
+      "source": "https://www.un.org/unispal/en/document/security-council-fails-to-adopt-either-of-two-draft-resolutions-addressing-conflict-and-humanitarian-crisis-in-gaza-press-release",
+      "crosscheck": "https://www.un.org/unispal/sites/default/files/2023/11/N2332023.pdf"
+    },
+    {
+      "id": "d231",
+      "topic": "Ukraine",
+      "document": "S/2022/231",
+      "meeting": "S/PV.9002",
+      "tally": [
+        2,
+        0,
+        13
+      ],
+      "p5": [
+        "Y",
+        "A",
+        "Y",
+        "A",
+        "A"
+      ],
+      "adopted": false,
+      "allegation": "United Kingdom",
+      "source": "https://main.un.org/securitycouncil/sites/default/files/2024/25th%20Suppl_Part_II.pdf#page=69",
+      "crosscheck": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/press.un.org/en/2022/sc14838.doc.htm"
+    }
+  ]
+}
