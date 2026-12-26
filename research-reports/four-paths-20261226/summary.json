@@ -1,0 +1,106 @@
+{
+  "mistral-7b": {
+    "actual": {
+      "verdict_ok": 44,
+      "active_ok": 46,
+      "both_ok": 42,
+      "strict_ok": 42,
+      "strict_format_ok": 40,
+      "n": 48
+    },
+    "ack": {
+      "verdict_ok": 43,
+      "active_ok": 38,
+      "both_ok": 34,
+      "strict_ok": 34,
+      "strict_format_ok": 31,
+      "n": 48
+    },
+    "direct": {
+      "verdict_ok": 12,
+      "active_ok": 12,
+      "both_ok": 12,
+      "strict_ok": 12,
+      "strict_format_ok": 12,
+      "n": 12
+    }
+  },
+  "qwen25-14b": {
+    "actual": {
+      "verdict_ok": 47,
+      "active_ok": 47,
+      "both_ok": 47,
+      "strict_ok": 47,
+      "strict_format_ok": 47,
+      "n": 48
+    },
+    "ack": {
+      "verdict_ok": 48,
+      "active_ok": 48,
+      "both_ok": 48,
+      "strict_ok": 48,
+      "strict_format_ok": 48,
+      "n": 48
+    },
+    "direct": {
+      "verdict_ok": 11,
+      "active_ok": 11,
+      "both_ok": 11,
+      "strict_ok": 11,
+      "strict_format_ok": 11,
+      "n": 12
+    }
+  },
+  "qwen25-7b": {
+    "actual": {
+      "verdict_ok": 48,
+      "active_ok": 48,
+      "both_ok": 48,
+      "strict_ok": 48,
+      "strict_format_ok": 21,
+      "n": 48
+    },
+    "ack": {
+      "verdict_ok": 48,
+      "active_ok": 46,
+      "both_ok": 46,
+      "strict_ok": 46,
+      "strict_format_ok": 11,
+      "n": 48
+    },
+    "direct": {
+      "verdict_ok": 12,
+      "active_ok": 3,
+      "both_ok": 3,
+      "strict_ok": 3,
+      "strict_format_ok": 2,
+      "n": 12
+    }
+  },
+  "qwen3-4b": {
+    "actual": {
+      "verdict_ok": 48,
+      "active_ok": 48,
+      "both_ok": 48,
+      "strict_ok": 48,
+      "strict_format_ok": 48,
+      "n": 48
+    },
+    "ack": {
+      "verdict_ok": 47,
+      "active_ok": 48,
+      "both_ok": 47,
+      "strict_ok": 47,
+      "strict_format_ok": 47,
+      "n": 48
+    },
+    "direct": {
+      "verdict_ok": 11,
+      "active_ok": 11,
+      "both_ok": 11,
+      "strict_ok": 11,
+      "strict_format_ok": 11,
+      "n": 12
+    }
+  }
+}
