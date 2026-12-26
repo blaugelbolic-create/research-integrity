@@ -4,7 +4,7 @@ from .core import analyze,regression,plan,compare_observations,review
 from . import adapters
 from .registry import registry
 from .integrity import guarded_review
-from . import state, evaluation, falsify, ledger, samplers, local_model, relation_certificate
+from . import state, evaluation, falsify, ledger, samplers, local_model, relation_certificate, field_integrity
 
 def load(p):
     if p=="-":s=sys.stdin.read(4000001)
@@ -19,7 +19,7 @@ def main():
     p=argparse.ArgumentParser(description="Research Integrity Engine: external research checks")
     p.add_argument("--version",action="version",version="0.2.0")
     sub=p.add_subparsers(dest="command",required=True)
-    for name in ("analyze","plan","compare","review","guarded-review","state-init","state-replay","state-preview","state-commit","blind","blind-score","falsify","beliefs-replay","relation-certificate","relation-preservation"):
+    for name in ("analyze","plan","compare","review","guarded-review","state-init","state-replay","state-preview","state-commit","blind","blind-score","falsify","beliefs-replay","relation-certificate","relation-preservation","field-review","guarded-certificate","next-source-review"):
         q=sub.add_parser(name);q.add_argument("input")
         if name=="analyze":q.add_argument("--remove",action="append",default=[])
     q=sub.add_parser("capture-local");q.add_argument("input");q.add_argument("--events",action="store_true")
@@ -38,6 +38,9 @@ def main():
             def delta(event):
                 print(json.dumps(event,ensure_ascii=False),file=sys.stderr,flush=True)
             out=local_model.capture(load(a.input),delta if a.events else None)
+        elif a.command=="field-review":out=field_integrity.check_source_fields(**load(a.input))
+        elif a.command=="guarded-certificate":out=field_integrity.guarded_certificate(**load(a.input))
+        elif a.command=="next-source-review":out=field_integrity.next_source_review(**load(a.input))
         elif a.command=="relation-certificate":out=relation_certificate.evaluate(**load(a.input))
         elif a.command=="relation-preservation":out=relation_certificate.compare_revisions(**load(a.input))
         elif a.command=="analyze":out=analyze(load(a.input),a.remove)

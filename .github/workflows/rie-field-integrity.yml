@@ -1,0 +1,29 @@
+name: RIE source field integrity gate
+on:
+  push:
+    branches: ['rie/field-integrity-20261226']
+    paths:
+      - '.github/workflows/rie-field-integrity.yml'
+      - 'rie/src/rie/field_integrity.py'
+      - 'rie/tests/test_field_integrity.py'
+      - 'experiments/field-integrity/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: PYTHONPATH=rie/src python3 experiments/typed-relations/build_reviews.py
+      - run: PYTHONPATH=rie/src python3 experiments/field-integrity/audit.py
+      - run: PYTHONPATH=rie/src python3 -m unittest discover -s rie/tests -p 'test_*.py' -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rie-field-integrity-audit
+          path: experiments/field-integrity/field-results.json
+          retention-days: 7
