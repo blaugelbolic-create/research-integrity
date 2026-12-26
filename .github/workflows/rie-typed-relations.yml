@@ -1,0 +1,30 @@
+name: RIE deterministic relation certificates
+on:
+  push:
+    branches: ['rie/typed-relations-20261226']
+    paths:
+      - '.github/workflows/rie-typed-relations.yml'
+      - 'rie/src/rie/relation_certificate.py'
+      - 'rie/tests/test_relation_certificate.py'
+      - 'experiments/typed-relations/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: PYTHONPATH=rie/src python3 experiments/typed-relations/build_reviews.py
+      - run: PYTHONPATH=rie/src python3 -m unittest discover -s rie/tests -p 'test_*.py' -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rie-typed-relation-certificates
+          path: |
+            experiments/typed-relations/reviews.json
+            experiments/typed-relations/certificates.json
+          retention-days: 7
