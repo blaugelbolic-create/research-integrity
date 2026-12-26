@@ -1,0 +1,81 @@
+name: RIE controlled contrast 72
+on:
+  push:
+    branches: ['rie/controlled-contrast72-20261226']
+    paths:
+      - '.github/workflows/rie-controlled-contrast72.yml'
+      - 'experiments/controlled-contrast72/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contracts:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: PYTHONPATH=rie/src python -m unittest discover -s rie/tests -p 'test_*.py'
+      - run: PYTHONPATH=rie/src python experiments/controlled-contrast72/run.py --check
+  model:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [qwen3-4b, qwen25-7b, mistral-7b, qwen25-14b]
+        shard: [0, 1, 2]
+    env:
+      MODEL_KEY: ${{ matrix.model }}
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download pinned runtime and model
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p out "$RUNNER_TEMP/rie-runtime" "$RUNNER_TEMP/rie-model" "$RUNNER_TEMP/rie-home"
+          free -h > out/memory.txt
+          df -h "$RUNNER_TEMP" > out/disk.txt
+          URL=https://github.com/ggml-org/llama.cpp/releases/download/b11147/llama-b11147-bin-ubuntu-x64.tar.gz
+          HASH=e595f4cf393b3c9846a19bea6cf4bc24ae97982aecd7042de92de99c0ed320bd
+          curl -fLsS --retry 2 --max-time 180 "$URL" -o "$RUNNER_TEMP/engine.tar.gz"
+          echo "$HASH  $RUNNER_TEMP/engine.tar.gz" | sha256sum -c -
+          printf '%s %s\n' "$HASH" "$URL" > out/release-receipt.txt
+          tar -xzf "$RUNNER_TEMP/engine.tar.gz" -C "$RUNNER_TEMP/rie-runtime"
+          python experiments/triad-followup/download_model.py "$MODEL_KEY" "$RUNNER_TEMP/rie-model" | tee out/model-sha256.txt
+          git rev-parse HEAD > out/commit.txt
+          sha256sum rie/src/rie/local_model.py rie/src/rie/cli.py experiments/controlled-contrast72/{run.py,PROTOCOL.md,prompts.json,key.json,original.json,contrast.py,README.md} experiments/triad-followup/{models.json,download_model.py} > out/input-sha256.txt
+      - name: Run actual model comparison via RIE CLI
+        shell: bash
+        run: |
+          set -euo pipefail
+          MODEL="$(cat "$RUNNER_TEMP/rie-model/entry.txt")"
+          BIN="$RUNNER_TEMP/rie-runtime/llama-b11147/llama-server"
+          test -x "$BIN"
+          HASH="$(sha256sum "$BIN" | cut -d' ' -f1)"
+          echo "$HASH b11147" > out/executable-sha256.txt
+          env -i HOME="$RUNNER_TEMP/rie-home" PATH=/usr/bin:/bin LD_LIBRARY_PATH="$(dirname "$BIN")" "$BIN" -m "$MODEL" --host 127.0.0.1 --port 8081 --alias rie-model --threads 4 --ctx-size 3072 --parallel 1 --n-gpu-layers 0 --no-webui --jinja > out/server.log 2>&1 &
+          PID=$!
+          trap 'kill "$PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 200); do
+            if curl -fsS --max-time 2 http://127.0.0.1:8081/health > out/health.json; then break; fi
+            if ! kill -0 "$PID" 2>/dev/null; then tail -60 out/server.log; exit 1; fi
+            sleep 2
+          done
+          curl -fsS --max-time 5 http://127.0.0.1:8081/health
+          MODEL_SHA="$(cut -d' ' -f1 out/model-sha256.txt)"
+          PYTHONPATH=rie/src python experiments/controlled-contrast72/run.py "$MODEL_KEY" "$SHARD" "$HASH" "$MODEL_SHA"
+      - name: Archive raw receipts, partial failures and versions
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rie-controlled-contrast72-${{ matrix.model }}-${{ matrix.shard }}
+          path: out/
+          retention-days: 7
+          if-no-files-found: warn

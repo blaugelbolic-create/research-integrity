@@ -1,0 +1,86 @@
+[
+  {
+    "case": "all-0",
+    "receipt": "8b56dc670940ac0c1809f5dd37d6e6a89b38dbe824af0e38f10bebfcb42e9d29",
+    "equal": true,
+    "irrelevant": "GRANTED",
+    "answer": "DENIED"
+  },
+  {
+    "case": "all-2",
+    "receipt": "aa486aa64c69bf27fa01fda5c43b463391add97ab044ec36b70b8d75cd2415ea",
+    "equal": false,
+    "irrelevant": "DENIED",
+    "answer": "DENIED"
+  },
+  {
+    "case": "any-0",
+    "receipt": "9c59260326ab228a87d30a815731360be9617931802e209601b0af9b849deb84",
+    "equal": true,
+    "irrelevant": "GRANTED",
+    "answer": "GRANTED"
+  },
+  {
+    "case": "any-2",
+    "receipt": "9f8364a3179689beed20ec9baa2cab8fbcdaf76a26271e8331d11cb0a41a43bc",
+    "equal": false,
+    "irrelevant": "DENIED",
+    "answer": "DENIED"
+  },
+  {
+    "case": "xor-0",
+    "receipt": "7eb51c375b56672a2ba823e0eeca26d5acc816c5d88eee28373aff490cd1196d",
+    "equal": true,
+    "irrelevant": "GRANTED",
+    "answer": "GRANTED"
+  },
+  {
+    "case": "xor-2",
+    "receipt": "349953814f9258296260ef73c13e90b026fea048b9388d851b6eaa1def7206a5",
+    "equal": false,
+    "irrelevant": "DENIED",
+    "answer": "DENIED"
+  },
+  {
+    "case": "all-1",
+    "receipt": "370d2e3c3348c73ba4c9eaaac0cf5507bb637bdc89d0753cea2e8c6a9dd61b84",
+    "equal": false,
+    "irrelevant": "DENIED",
+    "answer": "DENIED"
+  },
+  {
+    "case": "all-3",
+    "receipt": "5afcb4141c4827cf2a977dbcf58b779df5b6bc30df77fc701cd96bf8787134cc",
+    "equal": true,
+    "irrelevant": "GRANTED",
+    "answer": "GRANTED"
+  },
+  {
+    "case": "any-1",
+    "receipt": "9bf73e2f74eae8e69fe0425effca79ba62a47bb99813254e8180fac4a02a684b",
+    "equal": false,
+    "irrelevant": "DENIED",
+    "answer": "DENIED"
+  },
+  {
+    "case": "any-3",
+    "receipt": "020ef462c42b9ecb4f8093eaac61ee5e0c8584176fadba74553040fd6949788a",
+    "equal": true,
+    "irrelevant": "GRANTED",
+    "answer": "GRANTED"
+  },
+  {
+    "case": "xor-1",
+    "receipt": "766087dc6eb5ede0d42feb7e4a939978a9cf646ed2155cc173e1742ea0127438",
+    "equal": false,
+    "irrelevant": "DENIED",
+    "answer": "DENIED"
+  },
+  {
+    "case": "xor-3",
+    "receipt": "869bb36fda7a675d1d7136926c737583b7bfc742546379b0b4b3fc9b44ee7a80",
+    "equal": true,
+    "irrelevant": "GRANTED",
+    "answer": "DENIED"
+  }
+]

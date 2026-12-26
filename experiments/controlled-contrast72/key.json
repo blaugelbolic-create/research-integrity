@@ -1,0 +1,362 @@
+{
+  "cecd2d0210d01d67": {
+    "case": "all-0",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "96620246fe46ba50": {
+    "case": "all-0",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "591b6861d5420d85": {
+    "case": "all-0",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "cbe5e3bc132e4fde": {
+    "case": "all-0",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "18e2967a79d97452": {
+    "case": "all-0",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "b60326b6f39bed29": {
+    "case": "all-0",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "1b2d66653661f418": {
+    "case": "all-2",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "0bc757afbaafc0f1": {
+    "case": "all-2",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "c931c3f525965d95": {
+    "case": "all-2",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "272d081340f71cb0": {
+    "case": "all-2",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "04cd128ed8cadece": {
+    "case": "all-2",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "dd8a56a3987adc6b": {
+    "case": "all-2",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "3c20881a328496d8": {
+    "case": "any-0",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "b7a76c861c96a112": {
+    "case": "any-0",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "0fcaab3b779e20d3": {
+    "case": "any-0",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "b578b5deabcf5b31": {
+    "case": "any-0",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "9e387b4c41683715": {
+    "case": "any-0",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "3e62effafb8ddd30": {
+    "case": "any-0",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "d2189ebd2c94f848": {
+    "case": "any-2",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "945e2df3ce1f8705": {
+    "case": "any-2",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "fb4583e7317ac1f4": {
+    "case": "any-2",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "27d8e651bf2dd4d8": {
+    "case": "any-2",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "7293c91cc089f442": {
+    "case": "any-2",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "cc74b18f3f236a26": {
+    "case": "any-2",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "d09a6e13cf4259d0": {
+    "case": "xor-0",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "e874ae476688fe9f": {
+    "case": "xor-0",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "3b13923e86f1cc73": {
+    "case": "xor-0",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "887370b4b045c0c9": {
+    "case": "xor-0",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "2aaa9d0d7b60e9d2": {
+    "case": "xor-0",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "d5bb7d555fead1ed": {
+    "case": "xor-0",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "628aa17c4d09a1c9": {
+    "case": "xor-2",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "a5760708c7037f2a": {
+    "case": "xor-2",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "e4654b6e68e28422": {
+    "case": "xor-2",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "aa90587c8d4e878d": {
+    "case": "xor-2",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "1bf13e4fd4745906": {
+    "case": "xor-2",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "4d75304435b6fe08": {
+    "case": "xor-2",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "3b4fcd1d78f9afea": {
+    "case": "all-1",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "0ecaeff69fe91e41": {
+    "case": "all-1",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "186e39c7d87d5167": {
+    "case": "all-1",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "b145e152a384fc6e": {
+    "case": "all-1",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "4c0eed3de723b919": {
+    "case": "all-1",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "0767a36116691e64": {
+    "case": "all-1",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "c175a0c7021c19fa": {
+    "case": "all-3",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "a7f855a08451753e": {
+    "case": "all-3",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "8fb9200bb74cfc1e": {
+    "case": "all-3",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "b637b9b50ff4f5e1": {
+    "case": "all-3",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "2a415e91132a0342": {
+    "case": "all-3",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "ac848b9de78c671b": {
+    "case": "all-3",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "87b41c540c1f62d2": {
+    "case": "any-1",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "b4ad82fad36e4b82": {
+    "case": "any-1",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "05124a5ee6c6c295": {
+    "case": "any-1",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "e15f46ab18330f7e": {
+    "case": "any-1",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "9eb8cdfe5137e591": {
+    "case": "any-1",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "12a230eebb226da2": {
+    "case": "any-1",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "2a02427d831379c4": {
+    "case": "any-3",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "0c3530faba25f67c": {
+    "case": "any-3",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "8f9c243e1d5216a4": {
+    "case": "any-3",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "fe3a344a617dc1eb": {
+    "case": "any-3",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "e1f54195be4b4fc9": {
+    "case": "any-3",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "64f2c23ab84f12eb": {
+    "case": "any-3",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "328574b59825af5a": {
+    "case": "xor-1",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "7622e24bf9d81734": {
+    "case": "xor-1",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "ce95202076044ac6": {
+    "case": "xor-1",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "a9a6309071626d65": {
+    "case": "xor-1",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "6bccbcca4b9fd03d": {
+    "case": "xor-1",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "95e5e8d817e0222f": {
+    "case": "xor-1",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  },
+  "fac2b16331f45049": {
+    "case": "xor-3",
+    "expected": "UNKNOWN",
+    "irrelevant": "GRANTED"
+  },
+  "796c58688e8b7793": {
+    "case": "xor-3",
+    "expected": "UNKNOWN",
+    "irrelevant": "DENIED"
+  },
+  "644186a00e686aab": {
+    "case": "xor-3",
+    "expected": "GRANTED",
+    "irrelevant": "GRANTED"
+  },
+  "d6391a93ed0e33d3": {
+    "case": "xor-3",
+    "expected": "GRANTED",
+    "irrelevant": "DENIED"
+  },
+  "bc30c0b910c212db": {
+    "case": "xor-3",
+    "expected": "DENIED",
+    "irrelevant": "GRANTED"
+  },
+  "688ec4709f061f34": {
+    "case": "xor-3",
+    "expected": "DENIED",
+    "irrelevant": "DENIED"
+  }
+}

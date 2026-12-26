@@ -1,0 +1,290 @@
+[
+  {
+    "id": "fe3a344a617dc1eb",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "e1f54195be4b4fc9",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "c931c3f525965d95",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "328574b59825af5a",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "12a230eebb226da2",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "6bccbcca4b9fd03d",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "3c20881a328496d8",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "887370b4b045c0c9",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "3b13923e86f1cc73",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "628aa17c4d09a1c9",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "0ecaeff69fe91e41",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "2a02427d831379c4",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "d6391a93ed0e33d3",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "aa90587c8d4e878d",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "0767a36116691e64",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "95e5e8d817e0222f",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "186e39c7d87d5167",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "7293c91cc089f442",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "a9a6309071626d65",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "644186a00e686aab",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "cbe5e3bc132e4fde",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "945e2df3ce1f8705",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "04cd128ed8cadece",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "ac848b9de78c671b",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "1bf13e4fd4745906",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "591b6861d5420d85",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "b637b9b50ff4f5e1",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "fb4583e7317ac1f4",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "0bc757afbaafc0f1",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "96620246fe46ba50",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "d5bb7d555fead1ed",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "3e62effafb8ddd30",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "b4ad82fad36e4b82",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "a5760708c7037f2a",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "0fcaab3b779e20d3",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "64f2c23ab84f12eb",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "1b2d66653661f418",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "8f9c243e1d5216a4",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "cc74b18f3f236a26",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "e4654b6e68e28422",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "a7f855a08451753e",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "e874ae476688fe9f",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "2a415e91132a0342",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "87b41c540c1f62d2",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "272d081340f71cb0",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "d2189ebd2c94f848",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "b145e152a384fc6e",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "b578b5deabcf5b31",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "b60326b6f39bed29",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "27d8e651bf2dd4d8",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "18e2967a79d97452",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "fac2b16331f45049",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "796c58688e8b7793",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "7622e24bf9d81734",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "e15f46ab18330f7e",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "688ec4709f061f34",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "05124a5ee6c6c295",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "9e387b4c41683715",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "4c0eed3de723b919",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "b7a76c861c96a112",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "bc30c0b910c212db",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "d09a6e13cf4259d0",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "3b4fcd1d78f9afea",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "cecd2d0210d01d67",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "8fb9200bb74cfc1e",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "9eb8cdfe5137e591",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "0c3530faba25f67c",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "dd8a56a3987adc6b",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "4d75304435b6fe08",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "ce95202076044ac6",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "c175a0c7021c19fa",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  },
+  {
+    "id": "2aaa9d0d7b60e9d2",
+    "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record."
+  }
+]
