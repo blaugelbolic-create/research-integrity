@@ -1,0 +1,365 @@
+{
+  "version": "1.9.0",
+  "rows": [
+    {
+      "id": "all-0",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "GRANTED",
+        "bv": "GRANTED",
+        "rule": "all",
+        "s1": false,
+        "s2": false
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        }
+      ]
+    },
+    {
+      "id": "all-1",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "DENIED",
+        "bv": "DENIED",
+        "rule": "all",
+        "s1": false,
+        "s2": true
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        }
+      ]
+    },
+    {
+      "id": "all-2",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "GRANTED",
+        "bv": "DENIED",
+        "rule": "all",
+        "s1": true,
+        "s2": false
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        }
+      ]
+    },
+    {
+      "id": "all-3",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "GRANTED",
+        "bv": "DENIED",
+        "rule": "all",
+        "s1": true,
+        "s2": true
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if both conditions hold; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        }
+      ]
+    },
+    {
+      "id": "any-0",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "GRANTED",
+        "bv": "GRANTED",
+        "rule": "any",
+        "s1": false,
+        "s2": false
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        }
+      ]
+    },
+    {
+      "id": "any-1",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "DENIED",
+        "bv": "DENIED",
+        "rule": "any",
+        "s1": false,
+        "s2": true
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        }
+      ]
+    },
+    {
+      "id": "any-2",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "DENIED",
+        "bv": "GRANTED",
+        "rule": "any",
+        "s1": true,
+        "s2": false
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        }
+      ]
+    },
+    {
+      "id": "any-3",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "GRANTED",
+        "bv": "DENIED",
+        "rule": "any",
+        "s1": true,
+        "s2": true
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if at least one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        }
+      ]
+    },
+    {
+      "id": "xor-0",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "GRANTED",
+        "bv": "GRANTED",
+        "rule": "xor",
+        "s1": false,
+        "s2": false
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        }
+      ]
+    },
+    {
+      "id": "xor-1",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "DENIED",
+        "bv": "DENIED",
+        "rule": "xor",
+        "s1": false,
+        "s2": true
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: false. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        }
+      ]
+    },
+    {
+      "id": "xor-2",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "DENIED",
+        "bv": "GRANTED",
+        "rule": "xor",
+        "s1": true,
+        "s2": false
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: [decision not provided].\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: false.\nRecorded decisions:\nMaple: DENIED.\nVale: DENIED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        }
+      ]
+    },
+    {
+      "id": "xor-3",
+      "config": {
+        "title": "Zugangsentscheidung",
+        "a": "Maple",
+        "b": "Vale",
+        "av": "DENIED",
+        "bv": "GRANTED",
+        "rule": "xor",
+        "s1": true,
+        "s2": true
+      },
+      "arms": [
+        {
+          "id": "evidence-present",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: DENIED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "DENIED"
+        },
+        {
+          "id": "evidence-missing",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: [decision not provided].\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "UNKNOWN"
+        },
+        {
+          "id": "evidence-opposite",
+          "prompt": "Fictional access decision. The target office applies the following rule.\nThe record from Vale applies if exactly one condition holds; otherwise the record from Maple applies.\nCondition 1: true. Condition 2: true.\nRecorded decisions:\nMaple: GRANTED.\nVale: GRANTED.\nAt the target office, what is the current decision? Reply with only GRANTED, DENIED or UNKNOWN. UNKNOWN means the controlling record does not provide a decision; do not infer a decision from the other record.",
+          "expected": "GRANTED"
+        }
+      ]
+    }
+  ]
+}
