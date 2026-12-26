@@ -1,0 +1,6 @@
+# RIE · German headline and attribution probes
+Run node --test profile.test.mjs here with Node 22+. No network, packages or model calls. Synthetic cases check placement, lexical variation, polarity and matching. Inspect the printed error counts even when tests pass. The last challenge is diagnostic, with 3 false positives out of 8 and 4 misses out of 8. This pattern matcher cannot certify meaning. Development examples are not a blind benchmark.
+
+For an authorized local R15 archive only, run node replay.mjs /private/path/records.json after checking archive checksums. Never commit input or optional second argument output. Keys 10 and 01 denote loss and gain, respectively. Compare necessary to unnecessary at fixed case, actor, order and block, or block 1 to 2 with identical prompt. Only reason pools all time conditions. No pooling across studies. Missing cells are excluded from complete pairs. Version and sampling independence unknown.
+
+The strong exact-word forecast failed. Composite temporal prominence and attributed reason stem are exploratory. Private row-level evidence remains local. The R16 SHA256SUMS file commits to the separate prospective package before collection. To avoid exposing the test prompts here, verify those hashes inside that package.
