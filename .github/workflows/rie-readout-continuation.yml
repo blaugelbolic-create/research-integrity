@@ -1,0 +1,83 @@
+name: RIE capped continuation audit
+on:
+  push:
+    branches: ['rie/readout-continuation-20261226']
+    paths: ['experiments/readout-continuation/**', '.github/workflows/rie-readout-continuation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  frozen-plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          cd experiments/readout-continuation
+          python plan.py
+          test "$(sha256sum plan.json | cut -d' ' -f1)" = "$(cat plan.sha256)"
+  model:
+    needs: frozen-plan
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include:
+          - {version: medium, shard: 0}
+          - {version: medium, shard: 1}
+          - {version: larger, shard: 0}
+          - {version: larger, shard: 1}
+          - {version: larger, shard: 2}
+          - {version: larger, shard: 3}
+          - {version: larger, shard: 4}
+          - {version: larger, shard: 5}
+          - {version: larger, shard: 6}
+          - {version: larger, shard: 7}
+          - {version: larger, shard: 8}
+          - {version: larger, shard: 9}
+          - {version: larger, shard: 10}
+          - {version: larger, shard: 11}
+          - {version: larger, shard: 12}
+          - {version: larger, shard: 13}
+          - {version: larger, shard: 14}
+          - {version: larger, shard: 15}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '4'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      SHARD: ${{ matrix.shard }}
+      RESEARCH_MODEL: ${{ matrix.version == 'medium' && 'Qwen/Qwen2.5-1.5B-Instruct' || 'Qwen/Qwen3-4B-Instruct-2507' }}
+      RESEARCH_REVISION: ${{ matrix.version == 'medium' && '989aa7980e4cf806f80c7fef2b1adb7bc71aa306' || 'cdbee75f17c01a7cc42f958dc650907174af0554' }}
+      DTYPE: ${{ matrix.version == 'medium' && 'float32' || 'bfloat16' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned environment
+        run: |
+          python -m pip install 'torch==2.15.0' 'torchvision==0.29.2' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install 'lophius==1.0.0' 'transformers==5.24.1' 'tokenizers==0.23.3'
+          cd experiments/readout-continuation
+          python -m pip freeze > environment.txt
+      - name: Run exact frozen experiment
+        run: |
+          cd experiments/readout-continuation
+          python plan.py
+          python run.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: readout-continuation-${{ matrix.version }}-${{ matrix.shard }}
+          path: |
+            experiments/readout-continuation/output/report.json
+            experiments/readout-continuation/environment.txt
+          if-no-files-found: warn
+          retention-days: 30

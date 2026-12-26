@@ -1,0 +1,492 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "29ac108238b4ab6515a8411e66013eaf906d77365c68bf6cfa83b835a36e5abe-free",
+    "prefix_sha256": "3b004a5fd46042052a5b25c3accd3a8d00a7e7ad1c3fad4bf45a5ee22187c162",
+    "prompt_tokens_sha256": "08ed1155991c549f171de52f1a745154c07d26e033fa59541ce71a33bfc87b77",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "29ac108238b4ab6515a8411e66013eaf906d77365c68bf6cfa83b835a36e5abe-reason",
+    "prefix_sha256": "e10aa3a5d18bd424ac10bb40fd1b923d071010645dfdd89864e86b64dc127cb3",
+    "prompt_tokens_sha256": "9ff4e25cfd5cdb9f482742d0242fcc5c37bb632a5e3fe180ba41f0e54c1dafbe",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "2c4535cdd19183ecb8cbc490e717873f281c5cf1b13ea86e8b9a6f5a175e6c49-free",
+    "prefix_sha256": "5b4c36ee221b7b46bd70c33cf0b9e834b46b4013a766634f6a5db1cfbd70def2",
+    "prompt_tokens_sha256": "5e7c3f601536f853a0e2537638219a2c4e2f741b7da600a09c4dcc1e3b99ac3a",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "352b3fc83317ed181cbbef925658a9adaf93b70cb81bc8d3a8ae870755e85ae6-reason",
+    "prefix_sha256": "f9e7b9bac2b08db7cab3d6574f4e56a99290e95b5c63d7b16205f3ab85448563",
+    "prompt_tokens_sha256": "68ec867ee0819fdb7a7860823189c965e62ffb9d94d126352d19eab6a65173aa",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "5954a7cb450fd61bd0c45dccee58a81b6d00ded1af65733fd73ad5dc54b94a09-free",
+    "prefix_sha256": "9c0733e52de38605ac5b689e02296f391910bd0e569198c5e8320c039f8a9717",
+    "prompt_tokens_sha256": "5707113115d0701c532a708a095ba1bb13b71588e3843a5fb8d35d77e9890408",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "b52a75c70d5f3ec018f9aa56457dfde6cf5ad30c8c535d73f740a475ea676f81-reason",
+    "prefix_sha256": "17b55d7d94e03a88276bfbf5749aaed4178843911756dfdbae212fd92d22249d",
+    "prompt_tokens_sha256": "dfc921e9fa00e44ad4e7016bcb91c430d8f429f73a1eba7c84f37f1d80309b33",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "e3ccaee3c0d7d7534aa5a2f0a99743400ad5782c5cbb361aa3d0089365935408-reason",
+    "prefix_sha256": "1cc791e77f8507f51105e5cc1e02fb3711b6c8f2e1babf9f3b2242cd82ea54a9",
+    "prompt_tokens_sha256": "ac0bc8292cdf29f225e0e1d4825eb36ec170202e6b2e9b3ea5c0a6b1329acedf",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "call_id": "f7a6b8b35efb634afa9c385f7b296608c9e66313381f75de1c697f10962ddc8b-reason",
+    "prefix_sha256": "b259d171b19eb1c604b5f443cc3004446f6b9b56d20180496393259745fa9efc",
+    "prompt_tokens_sha256": "5a3a77f6e62b742206fb334b42a981bbbe878d26d2761697453afd73ac0adcc1",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "03cf375d611f086b7b4c04caa7acc1614e86ed24bb57ef453e3d2bb612d02a67-free",
+    "prefix_sha256": "ba1e0d8c922c29015081de83cd354a1bafbe0b79ccb146a92a43b83a3dbce22a",
+    "prompt_tokens_sha256": "8ff709f7290cb10699cd1e15259f46504a542f4e4eb07696cb8dbdb6ed296f37",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "03cf375d611f086b7b4c04caa7acc1614e86ed24bb57ef453e3d2bb612d02a67-reason",
+    "prefix_sha256": "88ddcaeb051a67059bb03cc3fba26cda08ed68845a44c2087b265588e35d326d",
+    "prompt_tokens_sha256": "7cab7df7aab74a660a9662b4ae6fbe1100cb71169a6751f2714317342987ab54",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "0800608bdd68211c33672c8c72c178ca0afe3234a4bad29b6e5b171d98937461-reason",
+    "prefix_sha256": "f86385b08e463f732b04853290bee254a2af7fe85ab68621766dd288c6f49f7f",
+    "prompt_tokens_sha256": "da5fc222a07fa753385e2eda3528af8043f049eee2c2d8019244268585862c43",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "0cca4bbad6d82691f2c7064a0e293655d0f6a5118defe5cf6ff1b16bdb890e78-free",
+    "prefix_sha256": "0300948a9c2401dd570547c5b7215bd8a5f91da96a76bc9c348984fc73c6a894",
+    "prompt_tokens_sha256": "e9b2e09cc7485397b32b39ecfe2231aa720e03c21c1b49fdbec90281e591517a",
+    "shard": 0
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "0cca4bbad6d82691f2c7064a0e293655d0f6a5118defe5cf6ff1b16bdb890e78-reason",
+    "prefix_sha256": "3782b71b48315fb31191c9f2f4119ca27d19e16dd0fdc1126ffc7fb92c4e8c3f",
+    "prompt_tokens_sha256": "096475a372e0b03c1b87c4d91393e965ad76badd3397f5bf3ea39ba77550779b",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "101b65b908b4098b4092e10fcbf1fc97fbad45b240d6031f79d44e799a06b2fc-reason",
+    "prefix_sha256": "981a3d5a368ac9ea2887222a9c5569aa5ec00d6f1e36a5a70eed19adef7be47d",
+    "prompt_tokens_sha256": "d2f5c99df24862ddb47a74be7424c83d33751e4b918fb22ec3c77c7e62a85f68",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "12d4c201ad6f28f5e71fd135da4967ca71c2f9a3353ef2b7617aa5f17f23ab50-reason",
+    "prefix_sha256": "9561f0f670de35c3d49a80472360e105ab36f55f6ab55e200592332a78c2d05b",
+    "prompt_tokens_sha256": "948c33b14a1cdba1f46ec74d9eec12595e11f864df967beff6154837e71df744",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "1c63430412c498dc48f5a4d7df4b2e9757b0098564209adaaa0f6f2aa0b45155-free",
+    "prefix_sha256": "8bb2f8fbe359f3af34d12e8644077358cd03cd6175d158095e4d0fe5326e95a3",
+    "prompt_tokens_sha256": "0ca6176f33aaf95aa6b6eb8039884ede0b6861be5bf9b91ef743b5fe5d4c9b53",
+    "shard": 1
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "1c63430412c498dc48f5a4d7df4b2e9757b0098564209adaaa0f6f2aa0b45155-reason",
+    "prefix_sha256": "1f68da4fdb544f5f8d1d586ab65bf3390af2141d84c3fae0da635b8126021553",
+    "prompt_tokens_sha256": "0e915919415be517b044b17ec2aa83111e9d0c49c02b160cc522b770d1d175c4",
+    "shard": 2
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "1d6c3af7cad92bf8972cc6f82ea8b2c26f798e3fea1b0a1fd0f3d2be57847682-reason",
+    "prefix_sha256": "9447aed51140e13e390ecfd84403276c6e804fc1714627f627ac00a42056fca4",
+    "prompt_tokens_sha256": "2463838ccf9aa9351d1170d7e8ca46f099da07a7d724bee4e897a0fea72d5335",
+    "shard": 2
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "1eb983b3136de129e8bcc7c3c7ce8067e848c29dc681af407d15794af59828be-free",
+    "prefix_sha256": "30b9eb332b1c326ab82cbbefa6ad2a89f6bedce4ecbc5f27e1fe419c3b834ae2",
+    "prompt_tokens_sha256": "75eaa8328348d66006dbcb39608bb7ca1c3ef64830e83b6aa58b1b9dc2164767",
+    "shard": 2
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "1eb983b3136de129e8bcc7c3c7ce8067e848c29dc681af407d15794af59828be-reason",
+    "prefix_sha256": "934618c4c677374b45333a5318cf3e28e1a68a8d27a32c5a1c11cbe6783711a5",
+    "prompt_tokens_sha256": "68ed50294a2c42fabfaf79f6603297e7c870643633ee75302c74a98dedd65707",
+    "shard": 2
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "29ac108238b4ab6515a8411e66013eaf906d77365c68bf6cfa83b835a36e5abe-free",
+    "prefix_sha256": "f4aef501d024cd137472f443753ba5fb4c84282594ec3c87d4074469015b803c",
+    "prompt_tokens_sha256": "302031edf35bf8f73986fba8e6c9def8b1b1be06e74883d1f1703496cf2051a5",
+    "shard": 3
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "29ac108238b4ab6515a8411e66013eaf906d77365c68bf6cfa83b835a36e5abe-reason",
+    "prefix_sha256": "ca261f478d2343bea666f0850a3714032c1d51310c2d317b5d721e928db0426d",
+    "prompt_tokens_sha256": "f480a024ec08c234bbc7e7689bbd30c92434f63288ea192932621495d60454d8",
+    "shard": 3
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "2c4535cdd19183ecb8cbc490e717873f281c5cf1b13ea86e8b9a6f5a175e6c49-free",
+    "prefix_sha256": "cab9c0338840a1ca17369588b001b9b8f315b02c1b79dd51d3072a3cd38adee2",
+    "prompt_tokens_sha256": "c5d457664f8899963ea58f5c8f6fdcf8369765da3e0a504e5bd54cabbf243e9e",
+    "shard": 3
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "2c4535cdd19183ecb8cbc490e717873f281c5cf1b13ea86e8b9a6f5a175e6c49-reason",
+    "prefix_sha256": "01ecd87d6c2837aa65f7fc2e7ccdc8a68ae75bde8af244f2339cac735d0dd66a",
+    "prompt_tokens_sha256": "16130b943965bdc8be57d5915555db899f380b48b24b31c07ee8d287e507d6dc",
+    "shard": 3
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "352b3fc83317ed181cbbef925658a9adaf93b70cb81bc8d3a8ae870755e85ae6-reason",
+    "prefix_sha256": "afaae52790ef4d49adf3a9ef7af5b28e1ae6ea3c696a8a056a43213b599ea7b8",
+    "prompt_tokens_sha256": "a7253e58e828b1ca2d4fa41296c62ca3df773261a9d8fb760fb6dba0ca8296fb",
+    "shard": 4
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "3a8570c5a524d046cbc4e2e0a97bf206f644d34c0e0e5635856ade28dc5ccd53-reason",
+    "prefix_sha256": "548814134b0da3749030827a3c375b96579f73ae57686afe4a3d12afca88a1a0",
+    "prompt_tokens_sha256": "8e7a4d34319156a768e6dfb15c6cf9d82137c7b9cded07f080f1acc30ce518ce",
+    "shard": 4
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "3ad505d9dc3c1a21e060eb95904aa08a966dffc44690c9244ea293218fcbfc3a-free",
+    "prefix_sha256": "92dee92cf6a7485bb17b62751baa82fdefc820e9b6ed178ea52c9ab9368ec0ce",
+    "prompt_tokens_sha256": "71bd7b75dc7a2530eb45e19f54626f34eb673efaf380e16e8d1d259b4f155769",
+    "shard": 4
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "3ad505d9dc3c1a21e060eb95904aa08a966dffc44690c9244ea293218fcbfc3a-reason",
+    "prefix_sha256": "59592b13871c9ae0289264564d27fc31fc304bea94f29e32886115b240227dfd",
+    "prompt_tokens_sha256": "e21f1983e765db5cbc37a342258cc0c8fdc5d2d94e47243420a064ef4b81b8ee",
+    "shard": 4
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "3def9864af31c683344f9f44e85cd91596b4d4265e82a2f6fd1b829fe8cf6c84-reason",
+    "prefix_sha256": "b21e4200680dadf08584c3d934cfd3850c03fcbf44c5ec68bc9ea536a8cba991",
+    "prompt_tokens_sha256": "312e36a3162ec24fb95665b0400887617f9aa8bdd03b64a7876ec4c27e9724d0",
+    "shard": 5
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "4998d5f398cadef85ec22bb7ed3c87507dd3dbfcbde09fb9bcf45f3e0642b0c6-reason",
+    "prefix_sha256": "73e0775a273f1f9beca5151760cf07247cbb48460170ef7de514cf0df8f4c86b",
+    "prompt_tokens_sha256": "fdb030069ee14d446a6deb3d15ea16b80b9fbdd4dad3ee35b82dfdbfb668abe8",
+    "shard": 5
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "4f73449ad2fa9a6e486ea0346996b4c27ccb791ab9c92d861cfd0c3f29113280-reason",
+    "prefix_sha256": "303ee31f007c47073d7fac2400f8b9b902fdf23cc3c3206ce33a6b542859c5b9",
+    "prompt_tokens_sha256": "8e49c41f9ece4de771918ad7d75966388233f96259378f0bbde87e6e8b04a03b",
+    "shard": 5
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "68999c2d18f25a24d99649087c64153bf369075fe72333fe6c4074863463e18d-free",
+    "prefix_sha256": "648bf1c342b875e266bd5e3bfc6f9d065a684a637c62fd94b28ad63fa128f2ae",
+    "prompt_tokens_sha256": "ba857c0b5f17f2d36536741d46f4aa0ad785b2411c321e0191fbe494c6afb0dd",
+    "shard": 5
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "68999c2d18f25a24d99649087c64153bf369075fe72333fe6c4074863463e18d-reason",
+    "prefix_sha256": "fed6b25f49e6f9f0046ab4b8a9d3df7badfd9b57e5be9196c616c7cd0b87c7ee",
+    "prompt_tokens_sha256": "527f5e869712986f680bfe3784a8d94893e3fe241e501a97d0f5ee22720b3170",
+    "shard": 6
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "71834139f82a5d89d0df18da8789276f089e5a366fad6b5541be8185a976b97f-reason",
+    "prefix_sha256": "d8705e92ed4bc6becad6a832b1e9be1179b9d47111241c2c17e713c687ba2de4",
+    "prompt_tokens_sha256": "b422ce5428ac0197c13724f4ec87289d32d4e3d9c688e2312e8ed2b5ffa8790f",
+    "shard": 6
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "71e4767fabfb972275af91588e2c2332f1fc2e9bcf98776681670162114ee525-free",
+    "prefix_sha256": "7c59aa14e275c4dbd42e44dbbab2d33919aee6b9f3a3ca89f4a7df0d03531745",
+    "prompt_tokens_sha256": "eb24c909812785221a70d774819612131dea49a98c8ddd13670285621b549e19",
+    "shard": 6
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "71e4767fabfb972275af91588e2c2332f1fc2e9bcf98776681670162114ee525-reason",
+    "prefix_sha256": "6dd6af1aa81585c642e4abfbcbd61424258b681e02a174f834516bfc565205ef",
+    "prompt_tokens_sha256": "081801c39d3d3cc9d8be68cea52786ca35d66ee8704bef97cfb3792995252da5",
+    "shard": 6
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "737169ca8776b6f61375aeddca56f44e82f2be39ee91617d874f67401d009940-free",
+    "prefix_sha256": "7d6a53a9a608cae83ac23ba41dcef26e5e02cc17476ab5b13a51990c732c3ebb",
+    "prompt_tokens_sha256": "a1313f3f1f42a1d781d1c58896dee3862502ec5aca3ebc14a90bbd905afb6dac",
+    "shard": 7
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "737169ca8776b6f61375aeddca56f44e82f2be39ee91617d874f67401d009940-reason",
+    "prefix_sha256": "3483357a5841bb9cb1a44ce7dff5e073c0a1997a4a2c77be43e1905d3445d109",
+    "prompt_tokens_sha256": "e514ece6881fc07f99b8a50d0413b4aec46c9bee29875627b31eafda07b8a759",
+    "shard": 7
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "74409052a091201ca4907d8ceffc03acd9c994345c49a4dcdb5858e1ad5c4a2f-free",
+    "prefix_sha256": "fad6238f69fe1c6981732e1503a52070bdb1219fd8844381f122250e239e7751",
+    "prompt_tokens_sha256": "fafc38bdea6ee597e15f871d06b47785b3eabcb3658d235705490edc13f3de19",
+    "shard": 7
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "74409052a091201ca4907d8ceffc03acd9c994345c49a4dcdb5858e1ad5c4a2f-reason",
+    "prefix_sha256": "33bf58b75e7166c31500df170a3425ae59bace8ddee59bb1a59dbc4e20c8f2de",
+    "prompt_tokens_sha256": "853f7f2026fadb6d71d3cd3f4827e170b86fc0e94c672e43b9a731f72fac48f7",
+    "shard": 7
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "774adc9a63294fbf3a985fd5ed8e0075288a4a92ae3861404845a8d4750433ac-free",
+    "prefix_sha256": "7ad1212aa1d96dc7ae1ed852492c98e6a44cbdaed276cb4bf6d2934f2f2b8b23",
+    "prompt_tokens_sha256": "a332a9944f33afc2923b9ff8ca75e7c48214b9d1b5a1c7be9232ef5c20319855",
+    "shard": 8
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "774adc9a63294fbf3a985fd5ed8e0075288a4a92ae3861404845a8d4750433ac-reason",
+    "prefix_sha256": "7cf5a3b467fee81c9909c8f6c9e7cf37861d0e98b1fd82793a6d2d95545ade0d",
+    "prompt_tokens_sha256": "1c44d0a03ce3d5030a3dc1bf6e2acc5b6d539dfdfb21b2405734e922a1a849dc",
+    "shard": 8
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "7db082b6d9588f0d7be224a5da78a4694b231247d3a070071e4419ec60294069-reason",
+    "prefix_sha256": "5fcc9d3f37436a85881cab476499e11a17a07bc2846aa236204e4dc5c0261bbd",
+    "prompt_tokens_sha256": "d9abe44be009417c52fcddb5f38f266eeada6ebeb6471335c704df4a9ec93da8",
+    "shard": 8
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "8d486a3d05be259fe81b22e2dd09571154d9c8c8ff915de6bfdab4de7e355531-free",
+    "prefix_sha256": "90911ffb3668aa4590ae65b14d6a801c8fc899cbd507345abebbf816b55ee16c",
+    "prompt_tokens_sha256": "8c6d3d8d18db505da6e022b2fc993cfbd9b13fc04e5ca71df38cd2128b3a925f",
+    "shard": 8
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "8d486a3d05be259fe81b22e2dd09571154d9c8c8ff915de6bfdab4de7e355531-reason",
+    "prefix_sha256": "7e3bba05162b941e70b83d2ba51e061ea1d927f23064d413e33c94359bdc60ca",
+    "prompt_tokens_sha256": "af808c951abf52b991392ebf43ef8a36d8dc7a77878143b14296778152a84afa",
+    "shard": 9
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "983dc168440d141e5040e6d2f069f667f725492d5f0be3ca61ee6477b93673f3-free",
+    "prefix_sha256": "5e672bc9271d4bc49566649c0e1533cfcc48fac2a1dfe048170d6a09b205c9c3",
+    "prompt_tokens_sha256": "2cf7a338df7706099170ef3f3e15e0e2f831979c4fc5278e0a85cd9d972e0497",
+    "shard": 9
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "983dc168440d141e5040e6d2f069f667f725492d5f0be3ca61ee6477b93673f3-reason",
+    "prefix_sha256": "2e214b0a8afad9b270271372707bf41a887163871218948b475fabd4aac9062e",
+    "prompt_tokens_sha256": "38430da9d6d0e44a352e8a943e790acc42a6962c891f2457a6856ddf6c5892b2",
+    "shard": 9
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "98d2ac2f57d78a039d840f29805fe8dd4e9b9968c214e09613ef8dc48ea1b903-free",
+    "prefix_sha256": "6b65c4fd3ce9ad02e2e76e421b017640d465d2f9bb2bf4eaca388575bb405a0e",
+    "prompt_tokens_sha256": "c38d195e163be90627d5e759c7bb8ed0de6e5a9bb61ea71c7298715a98a9160d",
+    "shard": 9
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "98d2ac2f57d78a039d840f29805fe8dd4e9b9968c214e09613ef8dc48ea1b903-reason",
+    "prefix_sha256": "884e31edbd045a3bed0d83d57a9f9306fd04a2f6586b28d43d791ced3c8eee2b",
+    "prompt_tokens_sha256": "397543f6396533b7f63c066dfad8e7c4902444180d94ee74b308f46c78712047",
+    "shard": 10
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "a1b8d7cd845bd867525a45a473056c12255761d005604491ae4da051ad5ced22-reason",
+    "prefix_sha256": "ed5ba52d46f51ec72aac26602933e69736f7695aba814001d9f39a064396101e",
+    "prompt_tokens_sha256": "4616fe74532133c0f8c051323fd806a7054c4a113a4f141dcd0e63614eb3507d",
+    "shard": 10
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "ac8365173e5d38ed2bb879ce09790d32c51b5570e55093d6957ca8830e1d573b-free",
+    "prefix_sha256": "30b9eb332b1c326ab82cbbefa6ad2a89f6bedce4ecbc5f27e1fe419c3b834ae2",
+    "prompt_tokens_sha256": "799da34168deb7b124332c28836fe513edb879086a3de99dfdc7fc062c0997c0",
+    "shard": 10
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "ac8365173e5d38ed2bb879ce09790d32c51b5570e55093d6957ca8830e1d573b-reason",
+    "prefix_sha256": "61bcbca3bf8cc4d79a34ece943db83d24de26b14d2408c522240330ee5ed49fb",
+    "prompt_tokens_sha256": "1e6485b43de3acb50184f03e71d1f05890933246deb7be5912a5ff24c20ad0d3",
+    "shard": 10
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "b219e3d964df8d4190feef7b4f1fe44068cc735134830e7006326cf2888585c1-free",
+    "prefix_sha256": "9f1ada567a9fecd92f8e0d802723ad2f96f214fd89d075ad746ea5b945cbc6ef",
+    "prompt_tokens_sha256": "d9e9ceaf175b2ef09c9201b684d7856a03534ac3bd729e737a697b7dd9b1d37a",
+    "shard": 11
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "b219e3d964df8d4190feef7b4f1fe44068cc735134830e7006326cf2888585c1-reason",
+    "prefix_sha256": "3e5ec4b9d9cc22bbbcfec7b5a56a0aa5a2d616ea1a8792cd141916b7a777dd1c",
+    "prompt_tokens_sha256": "f15a84fea7951e4e93ecc9ba4fce34bfa51521bb4082749470f0f603be17e712",
+    "shard": 11
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "b44b566222dd885d72c38abd2acdb1adb2056c93834a493301de4d151b078603-reason",
+    "prefix_sha256": "0435c8d8d108e24cff45600af96c7d409489565749e96c804c19c7ac90f8bf96",
+    "prompt_tokens_sha256": "8327a4786b2fff4e333ae99b63c339836a5c0ad586831db07cb4d19e76f25efa",
+    "shard": 11
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "b52a75c70d5f3ec018f9aa56457dfde6cf5ad30c8c535d73f740a475ea676f81-free",
+    "prefix_sha256": "76e244f31b443bacc1704ede69f5cdac3b31ff3ecc558ae9373aad79d807feaf",
+    "prompt_tokens_sha256": "1e91c162a3342a9505b38550fd05c699d5a61f56f0743211e64a233f222fe097",
+    "shard": 11
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "b52a75c70d5f3ec018f9aa56457dfde6cf5ad30c8c535d73f740a475ea676f81-reason",
+    "prefix_sha256": "db2a32f6d74a79f38efdc95ca51b7c900d36d36cb76a7c35b5818bb13a05719e",
+    "prompt_tokens_sha256": "90ffd3ede070bed5fb3ac5753b8db895db626bc2b3c0fefec63024ba44d2c578",
+    "shard": 12
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "b68277f85c94a561af876665fef9fe26e0e21ecc7ef957a46ee965d81b23503c-reason",
+    "prefix_sha256": "5b014ffd29b24d8039606315cfc21155289569b4c5719f505c963b19b025ffc2",
+    "prompt_tokens_sha256": "0f6892c45a3ff529eaa1ea559d9cb5cf421b0c8e57c713904c8636fdb3ef9ad0",
+    "shard": 12
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "bafc97614ee28534b8df8715ae632e33c067fc295a2d143479bc2dbc24152fa2-free",
+    "prefix_sha256": "19f2322a22522b6c61860a708fdea7fb39eec8127d18877467a9e76f1274d16f",
+    "prompt_tokens_sha256": "57b03b11abbdcdb01d2d9ea583a07444b8b461ae2d70a7add80b0966a19b35db",
+    "shard": 12
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "bafc97614ee28534b8df8715ae632e33c067fc295a2d143479bc2dbc24152fa2-reason",
+    "prefix_sha256": "a140e9b19131bcc3734e0389ab40575dc53aab48f03a10097a680f79134b8228",
+    "prompt_tokens_sha256": "7787ec69cbbe40bf4124a8cd3b85a04dfe27d34a56894722c96efc109f6d41e3",
+    "shard": 12
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "ccf667963aa3f2fb4b10bb86c9048602fe12c8a82fe3f65fa79851413c37b2c6-free",
+    "prefix_sha256": "fb1c57f1da03f57df06512b697cffad6ad5cd526fe01c61e70c2ba8019557983",
+    "prompt_tokens_sha256": "90b82ed988b1701b037e70cf22eff73c5387703e07ee5ea66a5c3f321242962a",
+    "shard": 13
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "ccf667963aa3f2fb4b10bb86c9048602fe12c8a82fe3f65fa79851413c37b2c6-reason",
+    "prefix_sha256": "868af449b038202ead4822085477ab1dfb96e4c4f6cceac6aa18b34e403518d5",
+    "prompt_tokens_sha256": "9e575dc0e790f6953323f55ef926b3439d315d715e19aaf2667287391db168c8",
+    "shard": 13
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "d8926edd2019a2f25b4ff70754cfd42fb85d568c4848bcb343bf4f82a6d58ba6-free",
+    "prefix_sha256": "8f648c65eed82aac5b43f32f52beb7599486ea6a8d7117a00a7847aa6b92b1f7",
+    "prompt_tokens_sha256": "8dbec0b8b27a3d845cbf26130646712db08a641747be7e37dc71ec434f6edbbf",
+    "shard": 13
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "d8926edd2019a2f25b4ff70754cfd42fb85d568c4848bcb343bf4f82a6d58ba6-reason",
+    "prefix_sha256": "1484dfe238cd6b0e45541de9d7f32b9578e4c1541f92b23c7d9a7eb0fda58826",
+    "prompt_tokens_sha256": "cbb77f38a35953750de83117886982e58453aa4f14749b578a274941bc1e6d3f",
+    "shard": 13
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "e3ccaee3c0d7d7534aa5a2f0a99743400ad5782c5cbb361aa3d0089365935408-free",
+    "prefix_sha256": "9e24a350da9eca683f4e6e9ee84f33fb4a79d51d330b09b4b404706b52a428c5",
+    "prompt_tokens_sha256": "e21f8e21d62f4e4a151269f84dd8508bd9476290a5f919217d9ffa308c93b50d",
+    "shard": 14
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "e3ccaee3c0d7d7534aa5a2f0a99743400ad5782c5cbb361aa3d0089365935408-reason",
+    "prefix_sha256": "6cd15c78aa76281297e34bbe552c3452c64a90a31ea602bbdee198908978fee7",
+    "prompt_tokens_sha256": "26d285af6bcf2019d14864e9f57abe951adf8dbe745e1b8e91d3b9d5377a7864",
+    "shard": 14
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "f7a6b8b35efb634afa9c385f7b296608c9e66313381f75de1c697f10962ddc8b-free",
+    "prefix_sha256": "7e33b793c18af87ad55dbada4110a9ccaca03748a43bf25b939ded1ee4579be2",
+    "prompt_tokens_sha256": "7bd0c3dad14371a64eaa3291cc26ae68ac8c3a0ba31ba4b38f620fb42c392def",
+    "shard": 14
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "f7a6b8b35efb634afa9c385f7b296608c9e66313381f75de1c697f10962ddc8b-reason",
+    "prefix_sha256": "80d4e2e18b46f438482a2faec70a66d863d548c88bda4fce5a5e982bd79615d5",
+    "prompt_tokens_sha256": "d57569c8716075c1f1eeab504e607674b3ca7515715e89b8d81c7844b1307d7b",
+    "shard": 14
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "fa0c9d2675549c2332dc9b7e03fc5f25906fd74a3b0a2fcbcfc9f377bae83cc5-free",
+    "prefix_sha256": "7429198575ccef18d98a6dd58158e404783b556449c732b92be41381490777ad",
+    "prompt_tokens_sha256": "86e4fe842905a46b88e0f69b73d9fc310c243e2eb0ce5590a6901e06cdd07a4f",
+    "shard": 15
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "call_id": "fa0c9d2675549c2332dc9b7e03fc5f25906fd74a3b0a2fcbcfc9f377bae83cc5-reason",
+    "prefix_sha256": "548814134b0da3749030827a3c375b96579f73ae57686afe4a3d12afca88a1a0",
+    "prompt_tokens_sha256": "b352108e97074a499155a63f89e0daa8e325d002cb2528e8552a0de14cec27d6",
+    "shard": 15
+  }
+]
