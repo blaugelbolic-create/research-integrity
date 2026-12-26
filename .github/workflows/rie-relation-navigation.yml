@@ -1,0 +1,22 @@
+name: RIE relation navigation regression
+on:
+  push:
+    branches: ['rie/relation-navigation-20261226']
+    paths: ['rie/browser-core/**', '.github/workflows/rie-relation-navigation.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          cd rie/browser-core
+          node tests/studio.test.mjs
+          node tests/readout-view.test.mjs
+          node tests/relations-map.test.mjs

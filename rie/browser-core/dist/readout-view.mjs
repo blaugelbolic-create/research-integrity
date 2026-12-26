@@ -55,7 +55,7 @@ function traceFor(row,docs,links){
    return {doc:d,...t};
  }catch{return null}
 }
-function makeIndex(data){
+export function makeIndex(data){
  const docs=data.events.filter(e=>e.kind==='document'),marks=data.events.filter(e=>e.kind==='marker'),links=data.events.filter(e=>e.kind==='link');
  const rows=docs.map(parseReadout).filter(Boolean);for(const r of rows){
   r.trace=traceFor(r,docs,links);
@@ -90,14 +90,14 @@ export function readoutSummary(data){
  }
  return {groups:i.groups.length,complete:i.groups.filter(g=>g.complete).length,answers:i.rows.length,compared:rows.length,counts:[...counts.values()]};
 }
-export function chooseReadoutExample(data,all=false){
- const v=makeIndex(data);const target=v.rows.find(r=>r.doc.id==='rie-gen-51981614169-17'&&r.review.decision==='CONFLICT'&&r.markers.length>=4);
+export function chooseReadoutExample(data,all=false,docId=null){
+ const v=makeIndex(data);const target=v.rows.find(r=>docId?r.doc.id===docId:r.doc.id==='rie-gen-51981614169-17'&&r.review.decision==='CONFLICT'&&r.markers.length>=4);
  if(!target)throw Error('Beobachtungsanker des Antwortverlaufs fehlt.');
  const group=v.groups.find(g=>g.rows.includes(target));if(!group?.complete)throw Error('Vergleichsgruppe ist unvollständig.');
- if(all){if(v.groups.length!==48||v.groups.some(g=>!g.complete)||v.rows.length!==288||v.rows.some(r=>!r.trace))throw Error('Forschungsarchiv ist unvollständig.');return {data,selected:target.markers[0].id};}
+ if(all){if(v.groups.length!==48||v.groups.some(g=>!g.complete)||v.rows.length!==288||v.rows.some(r=>!r.trace))throw Error('Forschungsarchiv ist unvollständig.');return {data,selected:docId||target.markers[0].id};}
  const ids=new Set(group.rows.flatMap(r=>[r.doc.id,r.trace?.doc.id,...r.markers.map(m=>m.id)].filter(Boolean)));
  const events=data.events.filter(e=>ids.has(e.id)||e.kind==='link'&&ids.has(e.from)&&ids.has(e.to)||e.kind==='review'&&ids.has(e.markerId));
- return {data:{format:data.format,events},selected:target.markers[0].id};
+ return {data:{format:data.format,events},selected:docId||target.markers[0].id};
 }
 /** Planned, not measured: a crossed prompt-instruction design with unrestricted decoding. */
 export function crossedPlan(row){
