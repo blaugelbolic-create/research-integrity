@@ -1,0 +1,19 @@
+name: RIE browser method regression
+on:
+  push:
+    paths:
+      - 'rie/browser-core/**'
+      - '.github/workflows/rie-browser-method.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-method:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd rie/browser-core
+          node tests/engine.test.mjs
+          node tests/span-coverage.test.mjs
+          node tests/compact-coverage-replay.test.mjs

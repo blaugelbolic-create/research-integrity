@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {spanCoverage} from '../dist/span-coverage.mjs';
+const a='A 😀 test, additional claim.';
+const b=spanCoverage(a,[{start:0,end:9,quote:a.slice(0,9)},{start:2,end:4,quote:'😀'}]);
+assert.equal(b.status,'OPEN');assert.equal(b.semanticStatus,'OPEN');assert.equal(b.gaps[0].quote,a.slice(9));
+const c=spanCoverage(a,[{start:0,end:a.length,quote:a}]);assert.equal(c.status,'TEXT_COVERED_ONLY');assert.equal(c.semanticStatus,'OPEN');
+assert.equal(spanCoverage(a,[{start:2,end:3,quote:a.slice(2,3)}]).rejected.length,1);
+assert.equal(spanCoverage(a,[{start:0,end:1,quote:'Z'}]).rejected.length,1);
+assert.equal(spanCoverage(a,[]).gaps[0].quote,a);
+assert.equal(spanCoverage('one two',[{start:0,end:3,quote:'one'},{start:4,end:7,quote:'two'}]).status,'TEXT_COVERED_ONLY');
+assert.equal(spanCoverage('one, two',[{start:0,end:3,quote:'one'},{start:5,end:8,quote:'two'}]).status,'OPEN');
+assert.equal(spanCoverage('abcdef',[{start:0,end:3,quote:'abc'},{start:2,end:5,quote:'cde'},{start:4,end:6,quote:'ef'}]).status,'TEXT_COVERED_ONLY');
+console.log('PASS exact offsets, overlapping spans, Unicode, wrong offsets and quotes, uncovered text, semantic abstention');

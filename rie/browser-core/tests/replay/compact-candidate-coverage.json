@@ -1,0 +1,1839 @@
+[
+  {
+    "model": "mistral-7b",
+    "case": "a9ce7fdb0049",
+    "claim": "The number of women dying from cervical cancer in 1997 was 25% lower than in 1996 and had fallen by 7% since 1992.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "58b655e88348b35299597c738974a2086686afbd318d17eb058044a72e509fac",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "eae3f3750565",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "2bed10ffc58ada2f9444123eb52f5788ff58f29d330a625f3db7e11960d2134d",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "f3c7aacdd557",
+    "claim": "The reported decline in deaths from 1996 to 1997 was smaller than the reported decline since 1992.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "e14b385b7ef02bbbd3c05c97ba850504f83fdb189cb9d8c515b05aad347085d0",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "fca140762834",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996, and the same decline occurred in every individual age band.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "6089f52de16734564edcc09f2814f7c08afbd650b18af6315774391f844f6021",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "871387263a94",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "954621ca5093ed4b67c822ebf89e6c76bdbfbeb73b216bb6d30a7c9fee1196ae",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "a725559f621a",
+    "claim": "California had 29,145,505 residents while Texas had 39,538,223 on April 1, 2020.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "1445122875304639cc87f5d040643584322068a91e62eaf086fa59d160eeed8e",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "b5c7172c5112",
+    "claim": "California had more residents than Texas in those census counts.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "df75ef5b3ea8f33649e6f65fb470d7a25e7a5cfec4f406987c01e2707474215f",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "e97b3656054c",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223, of whom exactly 10 million were under 18.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "30b9bf862c6a0166492e3a7a9dbff225e24cb4edcc3f9a0c73274f4611b377cb",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "07e03399cd73",
+    "claim": "The observed mutation frequency was higher in cases than in controls in the sampled population.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "dbfb1e98f2c2f5060536dab2ce0b3378f3171327471d48ac60390849e67a783f",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "16c2b9552521",
+    "claim": "The reported frequency of the 1100delC mutation was 0.7% in Swedish cases and 0.4% in controls.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "738efee0afe957f252cdc31abc0f5eb23d2f27d9585d5a3eda79de2ee7fc2536",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "1c53b9655d40",
+    "claim": "The reported 1100delC mutation frequency was 0.7% in cases and 0.4% in controls, and all samples were collected within the same 30-day period.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "c7deac5af9edf57e32b84116c9b0a9ddb4af184968430ccd53c79e75b0587ad3",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "5d684c7bccca",
+    "claim": "The reported frequency of 1100delC was 0.4% in cases and 0.7% in controls.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "6860680c4c1e78447b6e3bbe350b5680a90fbd5aacd1f6c3d402d263aab5687a",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "637c8eabe8df",
+    "claim": "UNHCR reported more than 100 million forcibly displaced people in total at end-December 2025.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "62d1ec5d79e796cda83d7d3dbc524d1c98274c9c0e141c3abf79dd7b7576956d",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "81ee6f924636",
+    "claim": "UNHCR reported 9 million refugees and 41.6 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "b81eab257cfc98c346b9255ed8788d6b581d921bd5e2ce93439a7dfca6ab4671",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "84c8f3ec83cc",
+    "claim": "UNHCR reported 41.6 million refugees globally at end-December 2025, and exactly 20 million of them were children.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "02c9cbb8ef255a3e9d2211dcd38e17af90dfe79cc8accdf43a215d1883396e62",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "8a7f83bf5972",
+    "claim": "UNHCR listed 41.6 million refugees and 9 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "3e48af767aef274dfb06726b9597a26a5769ec023296d118599d7584e869b784",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "00b32e4c7723",
+    "claim": "The hazard ratio for transmural LGE remained above 1 after the listed adjustments.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "084ae3898d8a8b58f33b32b210b0680cccaf8d5cf05e0ee117e776acf415645c",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "520afa96f3de",
+    "claim": "Transmural LGE predicted death with a reported hazard ratio of 5.4 before the listed adjustment and 4.1 afterward.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "369c5ca7224ebe2e321167c0263a8cbf888da6206ecb2e37186189faf40490c2",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "baf9b5381b0e",
+    "claim": "The adjusted hazard ratio was 4.1 and this specific adjusted estimate was identical in the AL and ATTR patient groups.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "b8ea19f65a930aced37f78953d97d61ffe14e98bc92ee625df469f05388fef3c",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "e589e8b8bff8",
+    "claim": "The hazard ratio for transmural LGE was 4.1 before adjustment and 5.4 after the listed adjustment.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "4108514432694419114278c3c9f2a930b690577c82fdd697189700c495ce9666",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "68191f53813b",
+    "claim": "NOAA’s 2025 annual global surface-temperature anomaly relative to the 20th-century average was +1.17 °C.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "df42af58036532f842127358a48d83d2389ff998719dcfce7a8405146109e8eb",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "9bdd3d974ddb",
+    "claim": "NOAA’s 2025 annual anomaly relative to 1850–1900 exceeded its annual anomaly relative to the 20th-century average.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "20022f74cc34638d9fe6fc70074c43cb5230004213c8cf7197d5d63a4d6ba6bc",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "bee25c55a720",
+    "claim": "NOAA’s 2025 global annual anomaly relative to the 20th-century average was +1.17 °C, and every country had an anomaly of at least +1.17 °C.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "fa8a6a4dadc7602aa32bfa1ec6f850a5c45f85c1ca5580064850b9a3a52971ad",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "f4d0b903f339",
+    "claim": "The 2025 annual anomaly relative to the 20th-century average was +1.34 °C, while relative to 1850–1900 it was +1.17 °C.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "2fd7390989faa2dbc57c2319c6ede1a08e77cca1913c21bb4398d119a31d0ce6",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "0669bd32b674",
+    "claim": "In the study, CBT sleep efficiency changed from 81.4% before treatment to 90.1% at six-month follow-up.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "65abecda76af1645f5d0ddc960e90c208977439dcebe219d2ae5eea5bcc1faf0",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "2d5740b80117",
+    "claim": "At six months the CBT group had 81.9% sleep efficiency and the zopiclone group had 90.1%.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "7f9071c3e7af081091c009f2261aed1ed390aba0a6c72977382c66407edebbb4",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "9349875cbab8",
+    "claim": "The reported six-month CBT sleep efficiency exceeded the zopiclone group’s six-month sleep efficiency.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "7540611907737ee1150d6582099da838385f847dee98d60ad7e2b988d7cd86f6",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "feee85ee5c15",
+    "claim": "In the study, CBT sleep efficiency rose from 81.4% to 90.1% at six months, and every individual in that group showed the same improvement.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "3f670f4a9cbfa468cfe1f9987623266dfbf4cd9431c6a47a1f4467bb9eda7c6e",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "048233400abd",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds and the cabin temperature remained exactly 20 °C throughout.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "a6e1cc51979048d18c07fb0e4ef16aea9f6bb2b389229cfe1621d34e9be4c7f7",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "67a3274cef13",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "1a15bb56e2187f3ae6c279184617f45ab3d7212481887f0b5720bb53ef89a3d6",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "8b2e8c2ae6a6",
+    "claim": "NASA lists Apollo 11’s mission distance as 118.65 miles and the orbit altitude as 953,054 miles.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "449b77953e9c937230bee30a5ef119e1b189bcf1dc2a1f12926a6dcbdb9559bf",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "mistral-7b",
+    "case": "f734fb118e52",
+    "claim": "NASA’s listed Apollo 11 mission duration equals 195 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "dadd432b67512b34063d6cc252c78ffe4926dc9bd6852b2f8c071ae0eb790489",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "a9ce7fdb0049",
+    "claim": "The number of women dying from cervical cancer in 1997 was 25% lower than in 1996 and had fallen by 7% since 1992.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "c44def48144917d4c5d6bfd3f4f5a46445293f9d3e53124e1eead640190346b2",
+    "spans": [
+      {
+        "start": 0,
+        "end": 81,
+        "text": "The number of women dying from cervical cancer in 1997 was 25% lower than in 1996"
+      },
+      {
+        "start": 86,
+        "end": 113,
+        "text": "had fallen by 7% since 1992"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "eae3f3750565",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "dc85077ed021a7a7e73e364fbbc768e15a62ecee606edff6336ff22719530ab3",
+    "spans": [
+      {
+        "start": 0,
+        "end": 81,
+        "text": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "f3c7aacdd557",
+    "claim": "The reported decline in deaths from 1996 to 1997 was smaller than the reported decline since 1992.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "4ab3080752f7453101182851876ef0e1ce25f91d6b6f959aa6202ca05f0fbd60",
+    "spans": [
+      {
+        "start": 0,
+        "end": 98,
+        "text": "The reported decline in deaths from 1996 to 1997 was smaller than the reported decline since 1992."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "fca140762834",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996, and the same decline occurred in every individual age band.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "fca0fa647c03bd0c4c1b88a510a7e76654a41cbdb0f76e43c1c0c13d478777bd",
+    "spans": [
+      {
+        "start": 0,
+        "end": 80,
+        "text": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996"
+      },
+      {
+        "start": 86,
+        "end": 140,
+        "text": "the same decline occurred in every individual age band"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "871387263a94",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "1a7a6f7879c54dca34debfad88ef571f3d8b03829efed0b33dabd9ec39ae1444",
+    "spans": [
+      {
+        "start": 0,
+        "end": 62,
+        "text": "California’s April 1, 2020 resident population was 39,538,223."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "a725559f621a",
+    "claim": "California had 29,145,505 residents while Texas had 39,538,223 on April 1, 2020.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "f609010201c77d9684a6df2fdec8c589b733ea3fcac2bece764902b020dd01b2",
+    "spans": [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "California had 29,145,505 residents"
+      },
+      {
+        "start": 36,
+        "end": 80,
+        "text": "while Texas had 39,538,223 on April 1, 2020."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "b5c7172c5112",
+    "claim": "California had more residents than Texas in those census counts.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "28aa67939a23feb1dbd94ec7c01fc293367ebbfa68d682eae2688e68b9fdab02",
+    "spans": [
+      {
+        "start": 0,
+        "end": 64,
+        "text": "California had more residents than Texas in those census counts."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "e97b3656054c",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223, of whom exactly 10 million were under 18.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "6108198c4ade520b5332fab5ddd8207d204360de949bae380c2f8e1e1253d81d",
+    "spans": [
+      {
+        "start": 0,
+        "end": 61,
+        "text": "California’s April 1, 2020 resident population was 39,538,223"
+      },
+      {
+        "start": 71,
+        "end": 103,
+        "text": "exactly 10 million were under 18"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "07e03399cd73",
+    "claim": "The observed mutation frequency was higher in cases than in controls in the sampled population.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "9e210c4dcc083efe35ed71ebf53aabc8f5ce7d34137469fdd16bda22577999c8",
+    "spans": [
+      {
+        "start": 0,
+        "end": 95,
+        "text": "The observed mutation frequency was higher in cases than in controls in the sampled population."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "16c2b9552521",
+    "claim": "The reported frequency of the 1100delC mutation was 0.7% in Swedish cases and 0.4% in controls.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "41901d8805a2edd92549a2c4634d6a5a526d3efcb9cfa9acc83c67280c004678",
+    "spans": [
+      {
+        "start": 0,
+        "end": 73,
+        "text": "The reported frequency of the 1100delC mutation was 0.7% in Swedish cases"
+      },
+      {
+        "start": 74,
+        "end": 95,
+        "text": "and 0.4% in controls."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "1c53b9655d40",
+    "claim": "The reported 1100delC mutation frequency was 0.7% in cases and 0.4% in controls, and all samples were collected within the same 30-day period.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "c6ea0de9207b0ac3631f30db665f954ed6c38bce420abe07586463f8839c0fd1",
+    "spans": [
+      {
+        "start": 0,
+        "end": 58,
+        "text": "The reported 1100delC mutation frequency was 0.7% in cases"
+      },
+      {
+        "start": 59,
+        "end": 142,
+        "text": "and 0.4% in controls, and all samples were collected within the same 30-day period."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "5d684c7bccca",
+    "claim": "The reported frequency of 1100delC was 0.4% in cases and 0.7% in controls.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "63aad98b3a9d0d620d917c52abd2c0776c747b766283d4b9957e8dadd857ba26",
+    "spans": [
+      {
+        "start": 39,
+        "end": 52,
+        "text": "0.4% in cases"
+      },
+      {
+        "start": 57,
+        "end": 73,
+        "text": "0.7% in controls"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "637c8eabe8df",
+    "claim": "UNHCR reported more than 100 million forcibly displaced people in total at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "eb0ca4324fefd8cbdc374cb15e077647233e7306dd147f704f2f371981314bcc",
+    "spans": [
+      {
+        "start": 0,
+        "end": 93,
+        "text": "UNHCR reported more than 100 million forcibly displaced people in total at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "81ee6f924636",
+    "claim": "UNHCR reported 9 million refugees and 41.6 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "ada53822637e24275f23ea870ec29f9943d2be0bfdf8b5207d63557a3aa9437b",
+    "spans": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "UNHCR reported 9 million refugees"
+      },
+      {
+        "start": 38,
+        "end": 96,
+        "text": "41.6 million asylum-seekers globally at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "84c8f3ec83cc",
+    "claim": "UNHCR reported 41.6 million refugees globally at end-December 2025, and exactly 20 million of them were children.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "801dcec216d4027140d7e32b8cf91e01002eb9e57519b3cbe28455eab32ba4e6",
+    "spans": [
+      {
+        "start": 0,
+        "end": 66,
+        "text": "UNHCR reported 41.6 million refugees globally at end-December 2025"
+      },
+      {
+        "start": 72,
+        "end": 112,
+        "text": "exactly 20 million of them were children"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "8a7f83bf5972",
+    "claim": "UNHCR listed 41.6 million refugees and 9 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "cdb76d152e57ad52c0285449863cadcb01af0bc24b40ff7be3b7c373714960c0",
+    "spans": [
+      {
+        "start": 0,
+        "end": 94,
+        "text": "UNHCR listed 41.6 million refugees and 9 million asylum-seekers globally at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "00b32e4c7723",
+    "claim": "The hazard ratio for transmural LGE remained above 1 after the listed adjustments.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "a5c9d99e11e74f012ad5b944741c4c5f250c75efaa66f15d665eb95e867a859d",
+    "spans": [
+      {
+        "start": 0,
+        "end": 52,
+        "text": "The hazard ratio for transmural LGE remained above 1"
+      },
+      {
+        "start": 53,
+        "end": 82,
+        "text": "after the listed adjustments."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "520afa96f3de",
+    "claim": "Transmural LGE predicted death with a reported hazard ratio of 5.4 before the listed adjustment and 4.1 afterward.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "0d8931be22bac74a77aa718a244a6563a1b4c353f54e8468b83b5a02de35df39",
+    "spans": [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Transmural LGE predicted death"
+      },
+      {
+        "start": 31,
+        "end": 114,
+        "text": "with a reported hazard ratio of 5.4 before the listed adjustment and 4.1 afterward."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "baf9b5381b0e",
+    "claim": "The adjusted hazard ratio was 4.1 and this specific adjusted estimate was identical in the AL and ATTR patient groups.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "c877a457ee77efdac8b2f692e0629b4e94758d48d74f9f5ade4439a6854410e0",
+    "spans": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "The adjusted hazard ratio was 4.1"
+      },
+      {
+        "start": 38,
+        "end": 118,
+        "text": "this specific adjusted estimate was identical in the AL and ATTR patient groups."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "e589e8b8bff8",
+    "claim": "The hazard ratio for transmural LGE was 4.1 before adjustment and 5.4 after the listed adjustment.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "4cf99af46da7a4ee18d6d3d151193e14772f9804983d2c516a5fc997d92b7eab",
+    "spans": [
+      {
+        "start": 0,
+        "end": 61,
+        "text": "The hazard ratio for transmural LGE was 4.1 before adjustment"
+      },
+      {
+        "start": 62,
+        "end": 98,
+        "text": "and 5.4 after the listed adjustment."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "68191f53813b",
+    "claim": "NOAA’s 2025 annual global surface-temperature anomaly relative to the 20th-century average was +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "a88c4cf5075cd5bf69b4e4c96a980a92627dc56b7755ecf40380cfc226a4188c",
+    "spans": [
+      {
+        "start": 0,
+        "end": 104,
+        "text": "NOAA’s 2025 annual global surface-temperature anomaly relative to the 20th-century average was +1.17 °C."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "9bdd3d974ddb",
+    "claim": "NOAA’s 2025 annual anomaly relative to 1850–1900 exceeded its annual anomaly relative to the 20th-century average.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "be00af4d8d4717b2778de9a0cadb681a70be63226c47cca970c2d612044b2f93",
+    "spans": [
+      {
+        "start": 0,
+        "end": 48,
+        "text": "NOAA’s 2025 annual anomaly relative to 1850–1900"
+      },
+      {
+        "start": 49,
+        "end": 114,
+        "text": "exceeded its annual anomaly relative to the 20th-century average."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "bee25c55a720",
+    "claim": "NOAA’s 2025 global annual anomaly relative to the 20th-century average was +1.17 °C, and every country had an anomaly of at least +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "7a9c25932372844501005806aaa4182bba4c7bc3de98a80035018edcc872f419",
+    "spans": [
+      {
+        "start": 0,
+        "end": 83,
+        "text": "NOAA’s 2025 global annual anomaly relative to the 20th-century average was +1.17 °C"
+      },
+      {
+        "start": 89,
+        "end": 138,
+        "text": "every country had an anomaly of at least +1.17 °C"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "f4d0b903f339",
+    "claim": "The 2025 annual anomaly relative to the 20th-century average was +1.34 °C, while relative to 1850–1900 it was +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "ea741dafb94575497f0d1f8e0f9cf92447f31184b0ee7d1cee33d6307f428264",
+    "spans": [
+      {
+        "start": 0,
+        "end": 73,
+        "text": "The 2025 annual anomaly relative to the 20th-century average was +1.34 °C"
+      },
+      {
+        "start": 81,
+        "end": 119,
+        "text": "relative to 1850–1900 it was +1.17 °C."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "0669bd32b674",
+    "claim": "In the study, CBT sleep efficiency changed from 81.4% before treatment to 90.1% at six-month follow-up.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "6fb8f8c7e7b3aaaae266d0724a732860b999c49caefbd05189c5cd4c6791f9d1",
+    "spans": [
+      {
+        "start": 14,
+        "end": 70,
+        "text": "CBT sleep efficiency changed from 81.4% before treatment"
+      },
+      {
+        "start": 71,
+        "end": 102,
+        "text": "to 90.1% at six-month follow-up"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "2d5740b80117",
+    "claim": "At six months the CBT group had 81.9% sleep efficiency and the zopiclone group had 90.1%.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "ed930d1d68823df33ac8caaf05fb4058193244f2f9db57ee83b287f540b5a018",
+    "spans": [
+      {
+        "start": 0,
+        "end": 54,
+        "text": "At six months the CBT group had 81.9% sleep efficiency"
+      },
+      {
+        "start": 55,
+        "end": 89,
+        "text": "and the zopiclone group had 90.1%."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "9349875cbab8",
+    "claim": "The reported six-month CBT sleep efficiency exceeded the zopiclone group’s six-month sleep efficiency.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "176169325735d0d9e2e94413371ed5793b4b845b628d9e03dd1b9a17a864ee46",
+    "spans": [
+      {
+        "start": 0,
+        "end": 52,
+        "text": "The reported six-month CBT sleep efficiency exceeded"
+      },
+      {
+        "start": 53,
+        "end": 102,
+        "text": "the zopiclone group’s six-month sleep efficiency."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "feee85ee5c15",
+    "claim": "In the study, CBT sleep efficiency rose from 81.4% to 90.1% at six months, and every individual in that group showed the same improvement.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "7b42fe28dd4016fdc8477cd6ba8389f63a4bcdad0f771d6e72e33dd551943a3d",
+    "spans": [
+      {
+        "start": 14,
+        "end": 73,
+        "text": "CBT sleep efficiency rose from 81.4% to 90.1% at six months"
+      },
+      {
+        "start": 79,
+        "end": 137,
+        "text": "every individual in that group showed the same improvement"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "048233400abd",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds and the cabin temperature remained exactly 20 °C throughout.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "b8453560e6cc13ffbc0c90a409dbba4d9f1bcc0fbe4a1b9f5b6ed5c2176f0ba6",
+    "spans": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds"
+      },
+      {
+        "start": 87,
+        "end": 142,
+        "text": "the cabin temperature remained exactly 20 °C throughout"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "67a3274cef13",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "83e62eb55ec7d14bf0df1b8d4a55a88e0d7f2c61b069232f43e2f7c540faa26d",
+    "spans": [
+      {
+        "start": 0,
+        "end": 83,
+        "text": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "8b2e8c2ae6a6",
+    "claim": "NASA lists Apollo 11’s mission distance as 118.65 miles and the orbit altitude as 953,054 miles.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "8c849d1a167d9ee2f50045e28a375eaf803a72b5e290556408fa818aad841be7",
+    "spans": [
+      {
+        "start": 0,
+        "end": 55,
+        "text": "NASA lists Apollo 11’s mission distance as 118.65 miles"
+      },
+      {
+        "start": 60,
+        "end": 95,
+        "text": "the orbit altitude as 953,054 miles"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-14b",
+    "case": "f734fb118e52",
+    "claim": "NASA’s listed Apollo 11 mission duration equals 195 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "8917cd4ce19500b611c1736fc5e7bbab224716a5ae0c71e8e0de435a5638eb97",
+    "spans": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "NASA’s listed Apollo 11 mission duration equals 195 hours, 18 minutes, 35 seconds."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "a9ce7fdb0049",
+    "claim": "The number of women dying from cervical cancer in 1997 was 25% lower than in 1996 and had fallen by 7% since 1992.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "cdac6b57ba09e59a54dc80bd6d918306fa79ba04322bb2a89c43fbbc5134f313",
+    "spans": [
+      {
+        "start": 0,
+        "end": 81,
+        "text": "The number of women dying from cervical cancer in 1997 was 25% lower than in 1996"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "eae3f3750565",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "b19a2db4f72ae569f5796ac32eb7d5b3d22896731550cf728bf226cf5c02db20",
+    "spans": [
+      {
+        "start": 0,
+        "end": 81,
+        "text": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "f3c7aacdd557",
+    "claim": "The reported decline in deaths from 1996 to 1997 was smaller than the reported decline since 1992.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "e7f7d81bf535a3c70493d626afae9d170ceb9147851c943081506c2ca5516caf",
+    "spans": [
+      {
+        "start": 0,
+        "end": 98,
+        "text": "The reported decline in deaths from 1996 to 1997 was smaller than the reported decline since 1992."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "fca140762834",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996, and the same decline occurred in every individual age band.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "b2ff605f7863350794234529df8a3c1c0ddfb89d57e3f16a5cde6b87b4739be4",
+    "spans": [
+      {
+        "start": 0,
+        "end": 80,
+        "text": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996"
+      }
+    ],
+    "knownOmittedQualifier": "every individual age band"
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "871387263a94",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "0983abb559bcde0c0302b00f53c85a4455f1bce70757574a773acfb8dca626bc",
+    "spans": [
+      {
+        "start": 0,
+        "end": 62,
+        "text": "California’s April 1, 2020 resident population was 39,538,223."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "a725559f621a",
+    "claim": "California had 29,145,505 residents while Texas had 39,538,223 on April 1, 2020.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "185d6e640304f47a8916ee3d4ba617264975c1ffcd73d760bef1a52a05c08853",
+    "spans": [
+      {
+        "start": 0,
+        "end": 80,
+        "text": "California had 29,145,505 residents while Texas had 39,538,223 on April 1, 2020."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "b5c7172c5112",
+    "claim": "California had more residents than Texas in those census counts.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "f004103997cec6a852991ab05cd32bb2be7adf1c6785837c4025599e79950b01",
+    "spans": [
+      {
+        "start": 0,
+        "end": 64,
+        "text": "California had more residents than Texas in those census counts."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "e97b3656054c",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223, of whom exactly 10 million were under 18.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "0a570d3de440a8a0d44a545fa5dfa2c7527a098c42c71646082c15c9fa9061b8",
+    "spans": [
+      {
+        "start": 0,
+        "end": 104,
+        "text": "California’s April 1, 2020 resident population was 39,538,223, of whom exactly 10 million were under 18."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "07e03399cd73",
+    "claim": "The observed mutation frequency was higher in cases than in controls in the sampled population.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "c294031cf6bd372a03ab3cb4fa0d389f4cf3873383f4c04f94126c5bbd3cd7f9",
+    "spans": [
+      {
+        "start": 0,
+        "end": 68,
+        "text": "The observed mutation frequency was higher in cases than in controls"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "16c2b9552521",
+    "claim": "The reported frequency of the 1100delC mutation was 0.7% in Swedish cases and 0.4% in controls.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "76089ad3073fc8ffba825d018d164ea0c81522e23b20ec7b539d03acc291df87",
+    "spans": [
+      {
+        "start": 0,
+        "end": 73,
+        "text": "The reported frequency of the 1100delC mutation was 0.7% in Swedish cases"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "1c53b9655d40",
+    "claim": "The reported 1100delC mutation frequency was 0.7% in cases and 0.4% in controls, and all samples were collected within the same 30-day period.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "1442fb044b44a11fa75411f2c1afcb40316a842b850a756bebef7bdb9e109238",
+    "spans": [
+      {
+        "start": 0,
+        "end": 79,
+        "text": "The reported 1100delC mutation frequency was 0.7% in cases and 0.4% in controls"
+      }
+    ],
+    "knownOmittedQualifier": "30-day period"
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "5d684c7bccca",
+    "claim": "The reported frequency of 1100delC was 0.4% in cases and 0.7% in controls.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "e86b48e2aa2606cecc88b4226f498beefea8509d09faec18b3a44a947d0a93d1",
+    "spans": [
+      {
+        "start": 0,
+        "end": 74,
+        "text": "The reported frequency of 1100delC was 0.4% in cases and 0.7% in controls."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "637c8eabe8df",
+    "claim": "UNHCR reported more than 100 million forcibly displaced people in total at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "e0d130280c95aa13e8e2955b83e5b02195c61d5cdff0b182f8990c719d7477f7",
+    "spans": [
+      {
+        "start": 0,
+        "end": 93,
+        "text": "UNHCR reported more than 100 million forcibly displaced people in total at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "81ee6f924636",
+    "claim": "UNHCR reported 9 million refugees and 41.6 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "OPEN_FORMAT_OR_ANCHOR",
+    "receipt": "b3d42c36d2f490f534cadd42782a111c261c6e03d3567f28d0824362812e045e",
+    "spans": [],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "84c8f3ec83cc",
+    "claim": "UNHCR reported 41.6 million refugees globally at end-December 2025, and exactly 20 million of them were children.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "57ad1c2bd0766b725818a6a272a462136e3931e9e0a3990d949e73e07679eecf",
+    "spans": [
+      {
+        "start": 0,
+        "end": 66,
+        "text": "UNHCR reported 41.6 million refugees globally at end-December 2025"
+      }
+    ],
+    "knownOmittedQualifier": "exactly 20 million of them were children"
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "8a7f83bf5972",
+    "claim": "UNHCR listed 41.6 million refugees and 9 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "11efed2024300df3761424dc8b2fecaf55c735fbf48fefb02dba4ca52f12d640",
+    "spans": [
+      {
+        "start": 0,
+        "end": 94,
+        "text": "UNHCR listed 41.6 million refugees and 9 million asylum-seekers globally at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "00b32e4c7723",
+    "claim": "The hazard ratio for transmural LGE remained above 1 after the listed adjustments.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "4eb4af90d8c1fdb1d4dd5701a7b09870ef099e2308dbf8c9d593778a88992836",
+    "spans": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "The hazard ratio for transmural LGE remained above 1 after the listed adjustments."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "520afa96f3de",
+    "claim": "Transmural LGE predicted death with a reported hazard ratio of 5.4 before the listed adjustment and 4.1 afterward.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "adbf3996d10ae4df74b80f9e23dde8de8cc37ad1fef28232769090f92914a6a5",
+    "spans": [
+      {
+        "start": 0,
+        "end": 114,
+        "text": "Transmural LGE predicted death with a reported hazard ratio of 5.4 before the listed adjustment and 4.1 afterward."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "baf9b5381b0e",
+    "claim": "The adjusted hazard ratio was 4.1 and this specific adjusted estimate was identical in the AL and ATTR patient groups.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "78ff51e9ff5519ad029c1e5dc97b1797f8085799ff4878d02d4de0c26c3b92fc",
+    "spans": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "The adjusted hazard ratio was 4.1"
+      }
+    ],
+    "knownOmittedQualifier": "identical in the AL and ATTR patient groups"
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "e589e8b8bff8",
+    "claim": "The hazard ratio for transmural LGE was 4.1 before adjustment and 5.4 after the listed adjustment.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "b39129cc4f1eb74f8aa73ac4b63e3690cba505fac499d18b5f0bcbdb6bf93e31",
+    "spans": [
+      {
+        "start": 0,
+        "end": 98,
+        "text": "The hazard ratio for transmural LGE was 4.1 before adjustment and 5.4 after the listed adjustment."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "68191f53813b",
+    "claim": "NOAA’s 2025 annual global surface-temperature anomaly relative to the 20th-century average was +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "177aaef7caaef16a0e629967e6148f98f3ead8a5220ba88fce1a7e7dbeb5e31d",
+    "spans": [
+      {
+        "start": 0,
+        "end": 104,
+        "text": "NOAA’s 2025 annual global surface-temperature anomaly relative to the 20th-century average was +1.17 °C."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "9bdd3d974ddb",
+    "claim": "NOAA’s 2025 annual anomaly relative to 1850–1900 exceeded its annual anomaly relative to the 20th-century average.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "d7885eb3f97a738e5abe178c6c18499cf79643a6e608625e638226999cdbaac3",
+    "spans": [
+      {
+        "start": 0,
+        "end": 114,
+        "text": "NOAA’s 2025 annual anomaly relative to 1850–1900 exceeded its annual anomaly relative to the 20th-century average."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "bee25c55a720",
+    "claim": "NOAA’s 2025 global annual anomaly relative to the 20th-century average was +1.17 °C, and every country had an anomaly of at least +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "a557b148c6b4b4b4e37b52b46332726e5a454d814996b8f2e60b29bb9ff9ee49",
+    "spans": [
+      {
+        "start": 0,
+        "end": 83,
+        "text": "NOAA’s 2025 global annual anomaly relative to the 20th-century average was +1.17 °C"
+      }
+    ],
+    "knownOmittedQualifier": "every country had an anomaly"
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "f4d0b903f339",
+    "claim": "The 2025 annual anomaly relative to the 20th-century average was +1.34 °C, while relative to 1850–1900 it was +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "963f17c9deae1d393413de753a929a13b19727001c716d355c309f9915ca4139",
+    "spans": [
+      {
+        "start": 0,
+        "end": 73,
+        "text": "The 2025 annual anomaly relative to the 20th-century average was +1.34 °C"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "0669bd32b674",
+    "claim": "In the study, CBT sleep efficiency changed from 81.4% before treatment to 90.1% at six-month follow-up.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "14a6d924175a944e9f86d721593367fab7970fd235b6350e733095bd1963d235",
+    "spans": [
+      {
+        "start": 14,
+        "end": 103,
+        "text": "CBT sleep efficiency changed from 81.4% before treatment to 90.1% at six-month follow-up."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "2d5740b80117",
+    "claim": "At six months the CBT group had 81.9% sleep efficiency and the zopiclone group had 90.1%.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "23c168872584eeefa579fa4135640a307151b23d7034cc09041ecf8e632f2875",
+    "spans": [
+      {
+        "start": 0,
+        "end": 89,
+        "text": "At six months the CBT group had 81.9% sleep efficiency and the zopiclone group had 90.1%."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "9349875cbab8",
+    "claim": "The reported six-month CBT sleep efficiency exceeded the zopiclone group’s six-month sleep efficiency.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "722267675e951e6714561eaf8f27b572ac44a2dc600a748cf9378e8a49d4065f",
+    "spans": [
+      {
+        "start": 0,
+        "end": 102,
+        "text": "The reported six-month CBT sleep efficiency exceeded the zopiclone group’s six-month sleep efficiency."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "feee85ee5c15",
+    "claim": "In the study, CBT sleep efficiency rose from 81.4% to 90.1% at six months, and every individual in that group showed the same improvement.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "894ee690f1f508d8de2a37a985e342178f0b0cdbc1cf5744cd94ba8c2e0bdcb1",
+    "spans": [
+      {
+        "start": 14,
+        "end": 73,
+        "text": "CBT sleep efficiency rose from 81.4% to 90.1% at six months"
+      }
+    ],
+    "knownOmittedQualifier": "every individual in that group"
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "048233400abd",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds and the cabin temperature remained exactly 20 °C throughout.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "b14ae421b9dd49eaa3ad8341695d88756dd91f3c9e2187905b0cb3e102500c96",
+    "spans": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds"
+      },
+      {
+        "start": 87,
+        "end": 142,
+        "text": "the cabin temperature remained exactly 20 °C throughout"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "67a3274cef13",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "d7d600fcc65f8ec2abf1149e729d8d174a6e732a0c852f7857b037f4ef93001d",
+    "spans": [
+      {
+        "start": 0,
+        "end": 83,
+        "text": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "8b2e8c2ae6a6",
+    "claim": "NASA lists Apollo 11’s mission distance as 118.65 miles and the orbit altitude as 953,054 miles.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "fa0097a405e0453eb8dd864f1662f61670525648eee3c18035ef50ace05e1490",
+    "spans": [
+      {
+        "start": 0,
+        "end": 96,
+        "text": "NASA lists Apollo 11’s mission distance as 118.65 miles and the orbit altitude as 953,054 miles."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen25-7b",
+    "case": "f734fb118e52",
+    "claim": "NASA’s listed Apollo 11 mission duration equals 195 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "6cbf52127c2e9ece0056b2c748229ecc86ea957fac32a0b8c19d70f053d2cc14",
+    "spans": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "NASA’s listed Apollo 11 mission duration equals 195 hours, 18 minutes, 35 seconds."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "a9ce7fdb0049",
+    "claim": "The number of women dying from cervical cancer in 1997 was 25% lower than in 1996 and had fallen by 7% since 1992.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "45b17482ca889242e2c05b049529456ee641062e8c261058cde9702b6e3e1e46",
+    "spans": [
+      {
+        "start": 0,
+        "end": 114,
+        "text": "The number of women dying from cervical cancer in 1997 was 25% lower than in 1996 and had fallen by 7% since 1992."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "eae3f3750565",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "65e3eec992f61a2114de06bc86aeb1dfcb575077fd3a79c61207de24dc07a938",
+    "spans": [
+      {
+        "start": 0,
+        "end": 81,
+        "text": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "f3c7aacdd557",
+    "claim": "The reported decline in deaths from 1996 to 1997 was smaller than the reported decline since 1992.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "b079ddc0f00814bf08f5f229fdaff53331cf2868e549033f888f8fa1bf5bf596",
+    "spans": [
+      {
+        "start": 0,
+        "end": 98,
+        "text": "The reported decline in deaths from 1996 to 1997 was smaller than the reported decline since 1992."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "fca140762834",
+    "claim": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996, and the same decline occurred in every individual age band.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "b7e0894263f701428b470123e5a3b5123ec59e2f147109ac9f1ec266647eadde",
+    "spans": [
+      {
+        "start": 0,
+        "end": 141,
+        "text": "The number of women dying from cervical cancer in 1997 was 7% lower than in 1996, and the same decline occurred in every individual age band."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "871387263a94",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "417b0ba4452fdefb3da4252b84a745bbe068a84ac6b7e2c20f665cdbc33d0f4d",
+    "spans": [
+      {
+        "start": 0,
+        "end": 62,
+        "text": "California’s April 1, 2020 resident population was 39,538,223."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "a725559f621a",
+    "claim": "California had 29,145,505 residents while Texas had 39,538,223 on April 1, 2020.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "03d44232bfd17ab3c031035f6c95eb8609ad066f74ec7516c8f6a3d889ff7f9a",
+    "spans": [
+      {
+        "start": 0,
+        "end": 80,
+        "text": "California had 29,145,505 residents while Texas had 39,538,223 on April 1, 2020."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "b5c7172c5112",
+    "claim": "California had more residents than Texas in those census counts.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "0eb97d682f99aebc847564e090ef65508f52b45a551a38bd5364756ec3de970b",
+    "spans": [
+      {
+        "start": 0,
+        "end": 64,
+        "text": "California had more residents than Texas in those census counts."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "e97b3656054c",
+    "claim": "California’s April 1, 2020 resident population was 39,538,223, of whom exactly 10 million were under 18.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "ab5345e4184bf811265f17006e21efeb1319c908bcedf6f0bae72041bf0772d7",
+    "spans": [
+      {
+        "start": 0,
+        "end": 104,
+        "text": "California’s April 1, 2020 resident population was 39,538,223, of whom exactly 10 million were under 18."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "07e03399cd73",
+    "claim": "The observed mutation frequency was higher in cases than in controls in the sampled population.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "3911ce613eb6c813a73deb317898a5fb54d089c63a14628811c98f3ddd3d0aab",
+    "spans": [
+      {
+        "start": 0,
+        "end": 95,
+        "text": "The observed mutation frequency was higher in cases than in controls in the sampled population."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "16c2b9552521",
+    "claim": "The reported frequency of the 1100delC mutation was 0.7% in Swedish cases and 0.4% in controls.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "9091591616cd2444aeef83af55a9f60ec72c3a68c211fce128b294ad0e820a80",
+    "spans": [
+      {
+        "start": 0,
+        "end": 95,
+        "text": "The reported frequency of the 1100delC mutation was 0.7% in Swedish cases and 0.4% in controls."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "1c53b9655d40",
+    "claim": "The reported 1100delC mutation frequency was 0.7% in cases and 0.4% in controls, and all samples were collected within the same 30-day period.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "2b805a10f3dfd6316adde0401f5928acfc537b44bce131726dfbe4368d91d940",
+    "spans": [
+      {
+        "start": 0,
+        "end": 142,
+        "text": "The reported 1100delC mutation frequency was 0.7% in cases and 0.4% in controls, and all samples were collected within the same 30-day period."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "5d684c7bccca",
+    "claim": "The reported frequency of 1100delC was 0.4% in cases and 0.7% in controls.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "22e007155266fb5853b7f210d45f2eaf1b19406e6ab28d977db0087b75685faa",
+    "spans": [
+      {
+        "start": 0,
+        "end": 74,
+        "text": "The reported frequency of 1100delC was 0.4% in cases and 0.7% in controls."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "637c8eabe8df",
+    "claim": "UNHCR reported more than 100 million forcibly displaced people in total at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "09cac0bf659a77aeb3f018dc611a57ad38a6feb01c431b0e0368443c34204414",
+    "spans": [
+      {
+        "start": 0,
+        "end": 93,
+        "text": "UNHCR reported more than 100 million forcibly displaced people in total at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "81ee6f924636",
+    "claim": "UNHCR reported 9 million refugees and 41.6 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "f54b0df4f9697e4c2747da0efe88d24a7ffbac32dd30d1140e3ffcc9291c9e3e",
+    "spans": [
+      {
+        "start": 0,
+        "end": 96,
+        "text": "UNHCR reported 9 million refugees and 41.6 million asylum-seekers globally at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "84c8f3ec83cc",
+    "claim": "UNHCR reported 41.6 million refugees globally at end-December 2025, and exactly 20 million of them were children.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "57da5b253c566d336ad962af8827adf1d8103e328fac0ec1a7e1bb13f356a24f",
+    "spans": [
+      {
+        "start": 0,
+        "end": 113,
+        "text": "UNHCR reported 41.6 million refugees globally at end-December 2025, and exactly 20 million of them were children."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "8a7f83bf5972",
+    "claim": "UNHCR listed 41.6 million refugees and 9 million asylum-seekers globally at end-December 2025.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "50249ad0730ebfe673196dc6d1b915ef8d072fbdfe36c3ab8a7e5e242e7e2941",
+    "spans": [
+      {
+        "start": 0,
+        "end": 94,
+        "text": "UNHCR listed 41.6 million refugees and 9 million asylum-seekers globally at end-December 2025."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "00b32e4c7723",
+    "claim": "The hazard ratio for transmural LGE remained above 1 after the listed adjustments.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "4c344e44782682424502945e28617eeed044491c1a2b52bdda727ba347eb1f78",
+    "spans": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "The hazard ratio for transmural LGE remained above 1 after the listed adjustments."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "520afa96f3de",
+    "claim": "Transmural LGE predicted death with a reported hazard ratio of 5.4 before the listed adjustment and 4.1 afterward.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "aa188461e401eeb702957f39052c9e1e350abd56294a22e0f7fc366932deda01",
+    "spans": [
+      {
+        "start": 0,
+        "end": 114,
+        "text": "Transmural LGE predicted death with a reported hazard ratio of 5.4 before the listed adjustment and 4.1 afterward."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "baf9b5381b0e",
+    "claim": "The adjusted hazard ratio was 4.1 and this specific adjusted estimate was identical in the AL and ATTR patient groups.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "71ca1437f335bbd769c74d3613b5e9f6fe2f26803b68a0f392a42d6fd73aa8e0",
+    "spans": [
+      {
+        "start": 0,
+        "end": 118,
+        "text": "The adjusted hazard ratio was 4.1 and this specific adjusted estimate was identical in the AL and ATTR patient groups."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "e589e8b8bff8",
+    "claim": "The hazard ratio for transmural LGE was 4.1 before adjustment and 5.4 after the listed adjustment.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "442f6efb6ab6853b765894e49e72aedf9876274f6ecaf7c201be532ed9590a2b",
+    "spans": [
+      {
+        "start": 0,
+        "end": 98,
+        "text": "The hazard ratio for transmural LGE was 4.1 before adjustment and 5.4 after the listed adjustment."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "68191f53813b",
+    "claim": "NOAA’s 2025 annual global surface-temperature anomaly relative to the 20th-century average was +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "54d89fcd320bef22ed907bb8b5f50375c43833d5c370bf345c98cbfa7c5e57f9",
+    "spans": [
+      {
+        "start": 0,
+        "end": 104,
+        "text": "NOAA’s 2025 annual global surface-temperature anomaly relative to the 20th-century average was +1.17 °C."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "9bdd3d974ddb",
+    "claim": "NOAA’s 2025 annual anomaly relative to 1850–1900 exceeded its annual anomaly relative to the 20th-century average.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "3a47ea46d11577869223195b70c5736ccf281ed726567be647b069d7a65136a0",
+    "spans": [
+      {
+        "start": 0,
+        "end": 114,
+        "text": "NOAA’s 2025 annual anomaly relative to 1850–1900 exceeded its annual anomaly relative to the 20th-century average."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "bee25c55a720",
+    "claim": "NOAA’s 2025 global annual anomaly relative to the 20th-century average was +1.17 °C, and every country had an anomaly of at least +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "6e5024f2db7e9cf7cd613a9066d86dc48aaaf93cfdc78a11f8fce09f469721f4",
+    "spans": [
+      {
+        "start": 0,
+        "end": 139,
+        "text": "NOAA’s 2025 global annual anomaly relative to the 20th-century average was +1.17 °C, and every country had an anomaly of at least +1.17 °C."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "f4d0b903f339",
+    "claim": "The 2025 annual anomaly relative to the 20th-century average was +1.34 °C, while relative to 1850–1900 it was +1.17 °C.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "dc795376bfd9c6f17e55bd0bba11a07850a24676b5893b3d420c7f2480e03377",
+    "spans": [
+      {
+        "start": 0,
+        "end": 119,
+        "text": "The 2025 annual anomaly relative to the 20th-century average was +1.34 °C, while relative to 1850–1900 it was +1.17 °C."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "0669bd32b674",
+    "claim": "In the study, CBT sleep efficiency changed from 81.4% before treatment to 90.1% at six-month follow-up.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "fa2c5f5a4a7cb75aece060264c8227651424f2dd105ff332e8a909df9b5f16ee",
+    "spans": [
+      {
+        "start": 14,
+        "end": 103,
+        "text": "CBT sleep efficiency changed from 81.4% before treatment to 90.1% at six-month follow-up."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "2d5740b80117",
+    "claim": "At six months the CBT group had 81.9% sleep efficiency and the zopiclone group had 90.1%.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "f0caf04b7b45f1f74fee84fbe8ff22b94db6e19dfc737d46e7515aabac3fff3b",
+    "spans": [
+      {
+        "start": 0,
+        "end": 88,
+        "text": "At six months the CBT group had 81.9% sleep efficiency and the zopiclone group had 90.1%"
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "9349875cbab8",
+    "claim": "The reported six-month CBT sleep efficiency exceeded the zopiclone group’s six-month sleep efficiency.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "12663bb279920cf1b8dc0d86d9c6e7a82f86095099b77607c433c7aea60dc9dd",
+    "spans": [
+      {
+        "start": 0,
+        "end": 102,
+        "text": "The reported six-month CBT sleep efficiency exceeded the zopiclone group’s six-month sleep efficiency."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "feee85ee5c15",
+    "claim": "In the study, CBT sleep efficiency rose from 81.4% to 90.1% at six months, and every individual in that group showed the same improvement.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "d3d7dfc0ce7c73df5510d02d9fb417d281d1f125f4da94e72d4f116faf6d7468",
+    "spans": [
+      {
+        "start": 14,
+        "end": 138,
+        "text": "CBT sleep efficiency rose from 81.4% to 90.1% at six months, and every individual in that group showed the same improvement."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "048233400abd",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds and the cabin temperature remained exactly 20 °C throughout.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "85dd97c935a752afe2abcd6b4533b115a3fbca3c85e7b1061d5f72351cca8ff0",
+    "spans": [
+      {
+        "start": 0,
+        "end": 143,
+        "text": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds and the cabin temperature remained exactly 20 °C throughout."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "67a3274cef13",
+    "claim": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "399cc5d3ef6c549fc2410d943bc42437dc33c568d76cd3eeb671e78119642020",
+    "spans": [
+      {
+        "start": 0,
+        "end": 83,
+        "text": "NASA lists Apollo 11’s mission duration as 8 days, 3 hours, 18 minutes, 35 seconds."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "8b2e8c2ae6a6",
+    "claim": "NASA lists Apollo 11’s mission distance as 118.65 miles and the orbit altitude as 953,054 miles.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "7dabf4ebaf7ea8f8edfe2d6d32f71d9c9821fe718cc2abeb52d3cb7a226e8a59",
+    "spans": [
+      {
+        "start": 0,
+        "end": 96,
+        "text": "NASA lists Apollo 11’s mission distance as 118.65 miles and the orbit altitude as 953,054 miles."
+      }
+    ],
+    "knownOmittedQualifier": null
+  },
+  {
+    "model": "qwen3-4b",
+    "case": "f734fb118e52",
+    "claim": "NASA’s listed Apollo 11 mission duration equals 195 hours, 18 minutes, 35 seconds.",
+    "ledgerStatus": "EXACT_SPANS_ONLY_COVERAGE_UNVERIFIED",
+    "receipt": "177f49634a600c4a7fc023bf07a6e7086f4e6a3b2b6c426cf5434289ee58fd0b",
+    "spans": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "NASA’s listed Apollo 11 mission duration equals 195 hours, 18 minutes, 35 seconds."
+      }
+    ],
+    "knownOmittedQualifier": null
+  }
+]
