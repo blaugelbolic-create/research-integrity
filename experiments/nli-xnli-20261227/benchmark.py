@@ -27,7 +27,9 @@ def selected(rows):
   indices.extend(eligible[:100])
  return sorted(indices)
 opts=ort.SessionOptions();opts.intra_op_num_threads=2;opts.inter_op_num_threads=1
-mp=hf_hub_download(MODEL,"onnx/model_quantized.onnx",revision=REV)
+weight=os.environ.get("RIE_WEIGHTS","model.onnx")
+assert weight in {"model.onnx","model_int8.onnx"}
+mp=hf_hub_download(MODEL,"onnx/"+weight,revision=REV)
 tok=AutoTokenizer.from_pretrained(MODEL,revision=REV,trust_remote_code=False)
 cfg=AutoConfig.from_pretrained(MODEL,revision=REV,trust_remote_code=False)
 labels=[str(cfg.id2label[i]).lower() for i in range(3)];assert set(labels)==set(CLASSES),labels
@@ -64,6 +66,6 @@ for lang in ["de","en"]:
 de={r["row"]:r for r in res if r["language"]=="de"};en={r["row"]:r for r in res if r["language"]=="en"}
 summary["cross_language"]={"matched_pairs":len(de),"argmax_agrees":sum(de[i]["argmax"]==en[i]["argmax"] for i in de),"both_correct_decisive":sum(de[i]["conservative"]==de[i]["gold"] and en[i]["conservative"]==en[i]["gold"] for i in de)}
 assert len(res)==600
-out={"model":MODEL,"revision":REV,"model_sha256":sha(mp),"dataset":DATA,"dataset_revision":DREV,"data_sha256":datahash,"runtime":{"python":platform.python_version(),"numpy":np.__version__,"ort":ort.__version__},"threshold":{"top":0.8,"margin":0.15},"summary":summary,"records":res}
+out={"model":MODEL,"revision":REV,"model_sha256":sha(mp),"weight_file":weight,"dataset":DATA,"dataset_revision":DREV,"data_sha256":datahash,"runtime":{"python":platform.python_version(),"numpy":np.__version__,"ort":ort.__version__},"threshold":{"top":0.8,"margin":0.15},"summary":summary,"records":res}
 Path("rie-nli-xnli-results.json").write_text(json.dumps(out,indent=2))
 print(json.dumps(summary,indent=2))
