@@ -1,0 +1,29 @@
+name: RIE verified relation graph
+on:
+  push:
+    branches: [rie/verified-relations-20261227]
+    paths:
+      - '.github/workflows/rie-verified-relations.yml'
+      - 'experiments/verified-relations-20261227/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node experiments/verified-relations-20261227/test.mjs | tee verified-relations-result.json
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-verified-relations-result
+          path: verified-relations-result.json
+          if-no-files-found: error
+          retention-days: 14
