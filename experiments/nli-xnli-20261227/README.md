@@ -1,0 +1,7 @@
+# RIE multilingual local NLI validation
+
+The public browser experiment uses the pinned Xenova mDeBERTa q8 model. In 18 constructed browser control pairs, 20/36 directions were decided correctly, 0 incorrectly, 16 open. In a separate subsequent 12-pair constructed test, 6/24 directions were decided correctly, 2 incorrectly, 16 open. Raw argmax matched 30/36 and 14/24 respectively. These are small, intentionally authored cases, not a population accuracy or automatic bias measure. The model failed on some numerical, role and scope relations. The deterministic field and explicit reference diagnostics remain independent.
+
+This workflow evaluates the same ONNX model and fixed threshold on 600 public XNLI test examples: 100 per class drawn by stable hash-ranked row index in each of German and English, same translated indices. No training, threshold tuning, or private input. CPU execution differs from browser WASM; compare inference values only under matched conditions. Artifacts retain row indices, class probabilities, exact asset hashes and per-class coverage/errors but not original text.
+
+The purpose is evaluating the semantic foundation of RIE, not asserting deception or actual reader effects.
