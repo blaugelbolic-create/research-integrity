@@ -16,3 +16,16 @@ for g,items in sorted(groups.items()):
  selected += [{"row":i,**r} for i,r in items[:8]]
 Path("pw-input.json").write_text(json.dumps({"revision":REV,"data_sha256":DIGEST,"total_theories":len(rows),"groups":{k:len(v) for k,v in groups.items()},"selected":selected}))
 print(json.dumps({"total_theories":len(rows),"selected_theories":len(selected),"selected_questions":sum(len(r["questions"]) for r in selected),"groups":{k:len(v) for k,v in groups.items()}}))
+
+# Audit typed schema without copying original text into public logs.
+from collections import Counter
+polarities=Counter(); invalid=Counter()
+for row in selected:
+ for typ,items in (("fact",row["facts"]),("rule_premise",[x for rr in row["rules"] for x in rr["premises"]]),("rule_conclusion",[rr["conclusion"] for rr in row["rules"]]),("query",[q["query"] for q in row["questions"]])):
+  for x in items:
+   polarities[(row["family"],typ,str(x.get("polarity")))]+=1
+   for key in ["subject","relation","object"]:
+    t=x.get(key)
+    if not isinstance(t,str) or not t.strip():invalid[(row["family"],typ,key,type(t).__name__)]+=1
+print("POLARITY_AUDIT",json.dumps([{"family":a,"field":b,"sign":c,"count":n} for (a,b,c),n in sorted(polarities.items())]))
+print("INVALID_SCHEMA",json.dumps([{"field":list(k),"count":v} for k,v in invalid.items()]))
