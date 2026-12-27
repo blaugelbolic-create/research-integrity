@@ -1,0 +1,61 @@
+name: RIE independent MPE robustness
+on:
+  push:
+    branches: [rie/mpe-robustness-20261227]
+    paths:
+      - '.github/workflows/rie-mpe-20261227.yml'
+      - 'experiments/mpe-robustness-20261227/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mpe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [q8, fp32, minilm, large_q8]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: aylai/MultiPremiseEntailment
+          ref: 7064edb6e942781cc5b757b8ddc4c54d6b862190
+          path: mpe_original
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check numpy==1.26.4 onnxruntime==1.20.1 transformers==4.48.3 tokenizers==0.21.0 huggingface_hub==0.28.1 sentencepiece==0.2.0
+      - run: python experiments/mpe-robustness-20261227/benchmark.py
+        env:
+          RIE_VARIANT: ${{ matrix.variant }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-mpe-${{ matrix.variant }}
+          path: rie-mpe-results.json
+          if-no-files-found: error
+          retention-days: 14
+  compare:
+    needs: mpe
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rie-mpe-*
+          path: mpe_artifacts
+      - run: python experiments/mpe-robustness-20261227/compare.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-mpe-comparison
+          path: rie-mpe-comparison.json
+          if-no-files-found: error
+          retention-days: 14
