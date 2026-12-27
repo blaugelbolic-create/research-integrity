@@ -5,7 +5,11 @@ import {createHash} from 'node:crypto';
 const input=JSON.parse(fs.readFileSync('pw-input.json','utf8'));
 const records=[],errors=[],stats={};const hash=x=>createHash('sha256').update(x).digest('hex');
 const isVar=s=>typeof s==='string'&&(['something','someone','anything','anyone'].includes(s.toLowerCase())||s.startsWith('?'));
-function atom(x,vars=false){
+function atom(x,vars=false,rulePremise=false){
+ // The pinned OWA mirror emits '~' only for 87 negative rule conditions in this sample.
+ // Under the documented OWA semantics, assess the hypothesis that it means explicit negation.
+ // This is an adapter variant for this particular OWA file, NEVER general NAF support.
+ if(rulePremise&&x?.polarity==='~')x={...x,polarity:'-'};
  if(!x||!['+','-'].includes(x.polarity)||[x.subject,x.relation,x.object].some(t=>typeof t!=='string'||!t.trim()))throw Error('unsupported atom representation');
  const conv=t=>{if(isVar(t)){if(!vars)throw Error('variable in a ground atom');return t.startsWith('?')?t:'?'+t.toLowerCase()}return t};
  return {predicate:'triple',args:[conv(x.subject),x.relation,conv(x.object)],sign:x.polarity};
@@ -19,7 +23,7 @@ for(const t of input.selected){
   rules=t.rules.map(e=>{
    const all=[...e.premises,e.conclusion],pronouns=new Set(all.flatMap(a=>[a.subject,a.object]).filter(isVar).map(x=>x.toLowerCase()));
    if(pronouns.size>1)throw Error('multiple ambiguous variable names');
-   return {id:e.id,body:e.premises.map(x=>atom(x,true)),head:atom(e.conclusion,true),anchor:anchor(e)};
+   return {id:e.id,body:e.premises.map(x=>atom(x,true,true)),head:atom(e.conclusion,true),anchor:anchor(e)};
   });
  }catch(e){error=e.message;errors.push({theory:t.id,reason:error})}
  for(const q of qs){
@@ -34,6 +38,6 @@ for(const t of input.selected){
   records.push(base);for(let g of ['all','depth:'+t.depth,'family:'+t.family,'answer:'+q.answer])tally(g,classification);
  }
 }
-const report={dataset_revision:input.revision,data_sha256:input.data_sha256,total_theories:input.total_theories,selected_theories:input.selected.length,selected_questions:records.length,stats,errors,records,notice:'Gold structured relation inputs, not semantic extraction. Synthetic external corpus. Incomplete results retained. Unknown does not mean false.'};
+const report={dataset_revision:input.revision,data_sha256:input.data_sha256,total_theories:input.total_theories,selected_theories:input.selected.length,selected_questions:records.length,stats,errors,records,notice:'OWA-only adapter hypothesis: ~ in rule premise mapped to explicit negative. Previous strict run retained separately. Gold structured inputs, not semantic extraction. Unknown does not mean false.'};
 fs.writeFileSync('proofwriter-graph-results.json',JSON.stringify(report,null,2));
 console.log(JSON.stringify({selected_theories:report.selected_theories,selected_questions:report.selected_questions,stats,errors:errors.slice(0,8),wrong_examples:records.filter(r=>r.classification==='wrong').slice(0,12)},null,2));
