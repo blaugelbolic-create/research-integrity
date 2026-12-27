@@ -1,0 +1,30 @@
+name: RIE quantized NLI independent XNLI benchmark
+on:
+  push:
+    branches:
+      - rie/nli-xnli-benchmark-20261227
+    paths:
+      - '.github/workflows/rie-nli-xnli-20261227.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  xnli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OMP_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check numpy==1.26.4 onnxruntime==1.20.1 pyarrow==18.1.0 transformers==4.48.3 tokenizers==0.21.0 huggingface_hub==0.28.1 sentencepiece==0.2.0
+      - run: python experiments/nli-xnli-20261227/benchmark.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-nli-xnli-600
+          path: rie-nli-xnli-results.json
+          if-no-files-found: error
