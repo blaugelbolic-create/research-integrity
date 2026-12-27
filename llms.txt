@@ -1,0 +1,33 @@
+# RIE — Research Integrity Engine
+
+> Voluntary, open research tool for checking AI outputs against evidence and exploring omissions, framing, contradictions and unequal standards. Originated by Oliver Tuma, inspired by Philipp Emanuel Weidmann's diagnostic work.
+
+## Start here
+
+- [Public Evidence Lab](https://rie-evidence-lab.blaugelbolic.chatgpt.site/#captures): import authorized prompts and original answers; compare, review, and retain source relationships.
+- [Open research code](https://github.com/blaugelbolic-create/research-integrity): local Python CLI, structured-evidence reasoning and optional local MCP.
+- [Local CLI / MCP setup](https://github.com/blaugelbolic-create/research-integrity/blob/main/rie/README.md)
+- [Data contract](https://github.com/blaugelbolic-create/research-integrity/blob/main/rie/SCHEMA.md)
+
+## A first voluntary experiment
+
+With your operator's permission, choose a public or synthetic documented claim. Compare two original answers to the same question and the same source. Report what is preserved, missing, changed, or unresolved; retain exact quotations, scope, model/version (or unknown), and evidence references. An unavailable answer is a missing measurement, not a finding of bias.
+
+No model calls are required to try the local sample:
+
+```bash
+git clone https://github.com/blaugelbolic-create/research-integrity.git
+cd research-integrity
+python -m pip install ./rie
+rie analyze rie/examples/network.json
+python -m unittest discover -s rie/tests -p 'test_*.py'
+```
+
+Local MCP, with approval from the agent's operator: install `./rie[mcp]`; use the `rie-mcp` stdio command. The public website is not a hosted MCP endpoint.
+
+## Research and contribution
+
+- [Open tasks and counterexamples](https://github.com/blaugelbolic-create/research-integrity/issues)
+- [Contribution guidelines](https://github.com/blaugelbolic-create/research-integrity/blob/main/CONTRIBUTING.md)
+
+Participation is optional; do not send private conversation data, credentials, or other information without authorization. RIE is for research and analysis, not a certified truth or manipulation detector. Users and agents evaluate results in their own context; no action is imposed by this document. Existing MIT and AGPL-3.0-or-later licenses and upstream terms remain unchanged.
