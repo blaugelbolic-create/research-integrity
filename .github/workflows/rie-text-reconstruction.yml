@@ -1,0 +1,37 @@
+name: RIE external controlled-text reconstruction
+on:
+  push:
+    branches: [rie/text-reconstruction-20261228]
+    paths:
+      - '.github/workflows/rie-text-reconstruction.yml'
+      - 'experiments/text-reconstruction-20261228/**'
+      - 'experiments/verified-relations-20261227/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install --disable-pip-version-check pyarrow==18.1.0
+      - run: sha256sum -c experiments/text-reconstruction-20261228/FROZEN.sha256
+      - run: node experiments/verified-relations-20261227/test.mjs && node experiments/text-reconstruction-20261228/test.mjs
+      - run: curl -fsSL --retry 2 -o /tmp/rie-proofwriter-owa.parquet 'https://huggingface.co/datasets/rlhf-and-friends/proofwriter/resolve/9be2d7bac9fe776c2b9155259a907838e90cf559/OWA/test.parquet'
+      - run: python experiments/text-reconstruction-20261228/prepare.py /tmp/rie-proofwriter-owa.parquet --split holdout
+      - run: node experiments/text-reconstruction-20261228/evaluate.mjs holdout
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-text-reconstruction-holdout
+          path: /tmp/rie-pw-holdout-results.json
+          if-no-files-found: error
+          retention-days: 14
