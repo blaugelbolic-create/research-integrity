@@ -36,7 +36,7 @@ jobs:
           HASH
       - run: |
           python experiments/anchored-bridge-20261228/links.py
-          python experiments/gated-bridge-20261228/gate.py /tmp/rie-links/hotpot.parquet /tmp/rie-links/reference.json /tmp/rie-links/e5 experiments/anchored-bridge-20261228/CHOICE.json /tmp/rie-links/gate-test.json
+          python experiments/gated-bridge-20261228/adapter.py /tmp/rie-links/hotpot.parquet /tmp/rie-links/reference.json /tmp/rie-links/e5 experiments/anchored-bridge-20261228/CHOICE.json /tmp/rie-links/gate-test.json
       - uses: actions/upload-artifact@v4
         with:
           name: rie-gated-bridge-results
