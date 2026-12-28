@@ -1,0 +1,62 @@
+name: RIE external dense and relational retrieval
+on:
+  push:
+    branches: [rie/dense-bridge-20261228]
+    paths:
+      - '.github/workflows/rie-dense-bridge.yml'
+      - 'experiments/dense-bridge-20261228/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy==2.5.5 pyarrow==25.0.1 onnxruntime==1.20.1 tokenizers==0.21.0
+      - run: |
+          sha256sum -c experiments/dense-bridge-20261228/FROZEN.sha256
+          sha256sum -c experiments/entailment-retrieval-20261228/FROZEN.sha256
+          mkdir -p /tmp/rie-semantic/e5 /tmp/rie-eb
+          curl -fsSL --retry 2 -o /tmp/rie-semantic/e5/tokenizer.json https://huggingface.co/Xenova/e5-small-v2/resolve/02af79985278377e65c724a76275707cb0333c70/tokenizer.json
+          curl -fsSL --retry 2 -o /tmp/rie-semantic/e5/model_quantized.onnx https://huggingface.co/Xenova/e5-small-v2/resolve/02af79985278377e65c724a76275707cb0333c70/onnx/model_quantized.onnx
+          curl -fsSL --retry 2 -o /tmp/rie-eb/validation.jsonl https://huggingface.co/datasets/sxiong/entailmentbank/resolve/8c6c148f7a21c21ff037a42d9a22446c9d42debc/task2/validation.jsonl
+          curl -fsSL --retry 2 -o /tmp/rie-semantic/hotpot.parquet https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/validation-00000-of-00001.parquet
+          cat <<'HASH' | sha256sum -c -
+          d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66  /tmp/rie-semantic/e5/tokenizer.json
+          7d9092cb25f2bd1c023b7e8d2aa459044a02030ac880e5a59fdaf27af69f1ded  /tmp/rie-semantic/e5/model_quantized.onnx
+          3271adc67c65149780adbd3729f6b19404ff288e1849905fc16c1c22814a28f7  /tmp/rie-eb/validation.jsonl
+          c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6  /tmp/rie-semantic/hotpot.parquet
+          HASH
+      - run: |
+          python experiments/entailment-retrieval-20261228/retrieval.py /tmp/rie-eb/validation.jsonl validation
+          python experiments/dense-bridge-20261228/eval.py dev /tmp/rie-eb/validation.jsonl /tmp/rie-semantic/e5 /tmp/rie-semantic/dev.json
+          python - <<'PY'
+          import json
+          a=json.load(open('/tmp/rie-eb/validation-results.json'))['rows']
+          b=json.load(open('/tmp/rie-semantic/dev.json'))['rows']
+          assert len(a)==len(b)==187
+          for x,y in zip(a,b):
+              assert x['id']==y['id']
+              assert x['ranks']['mixed']==y['ranks']['lexical']
+              assert x['ranks']['bridge0.5']==y['ranks']['old_bridge']
+          print("187/187 previous lexical and bridge ranking regressions passed")
+          PY
+      - run: |
+          python experiments/dense-bridge-20261228/adapter.py /tmp/rie-semantic/hotpot.parquet /tmp/rie-semantic/e5 /tmp/rie-semantic/hotpot.json
+          python experiments/dense-bridge-20261228/audit.py /tmp/rie-semantic/hotpot.parquet /tmp/rie-semantic/hotpot.json /tmp/rie-semantic/e5
+          python experiments/dense-bridge-20261228/fusion_control.py /tmp/rie-semantic/hotpot.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-dense-bridge-results
+          path: |
+            /tmp/rie-semantic/dev.json
+            /tmp/rie-semantic/hotpot.json
+          if-no-files-found: error
+          retention-days: 14
