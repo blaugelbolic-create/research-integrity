@@ -1,0 +1,38 @@
+name: RIE external evidence-chain retrieval
+on:
+  push:
+    branches: [rie/entailment-retrieval-20261228]
+    paths:
+      - '.github/workflows/rie-entailment-retrieval.yml'
+      - 'experiments/entailment-retrieval-20261228/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sha256sum -c experiments/entailment-retrieval-20261228/FROZEN.sha256
+      - run: |
+          mkdir -p /tmp/rie-eb
+          curl -fsSL --retry 2 -o /tmp/rie-eb/validation.jsonl https://huggingface.co/datasets/sxiong/entailmentbank/resolve/8c6c148f7a21c21ff037a42d9a22446c9d42debc/task2/validation.jsonl
+          curl -fsSL --retry 2 -o /tmp/rie-eb/test.jsonl https://huggingface.co/datasets/sxiong/entailmentbank/resolve/8c6c148f7a21c21ff037a42d9a22446c9d42debc/task2/test.jsonl
+          echo '3271adc67c65149780adbd3729f6b19404ff288e1849905fc16c1c22814a28f7  /tmp/rie-eb/validation.jsonl' | sha256sum -c -
+          echo '8bba350ef207f92f9d153e3b1651d90535586a157e444fe037756a8c1cb84f0f  /tmp/rie-eb/test.jsonl' | sha256sum -c -
+          python experiments/entailment-retrieval-20261228/deduplicate.py /tmp/rie-eb/test.jsonl /tmp/rie-eb/test-unique.jsonl
+          python experiments/entailment-retrieval-20261228/retrieval.py /tmp/rie-eb/validation.jsonl validation
+          python experiments/entailment-retrieval-20261228/retrieval.py /tmp/rie-eb/test-unique.jsonl test
+          python experiments/entailment-retrieval-20261228/audit.py /tmp/rie-eb/test-results.json /tmp/rie-eb/test-unique.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-entailment-retrieval-results
+          path: /tmp/rie-eb/*-results.json
+          if-no-files-found: error
+          retention-days: 14
