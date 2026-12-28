@@ -1,0 +1,47 @@
+name: RIE conditional missing-hop validation
+on:
+  push:
+    branches: [rie/gated-bridge-20261228]
+    paths:
+      - '.github/workflows/rie-gated-bridge.yml'
+      - 'experiments/gated-bridge-20261228/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy==2.5.5 pyarrow==25.0.1 onnxruntime==1.20.1 tokenizers==0.21.0
+      - run: |
+          sha256sum -c experiments/anchored-bridge-20261228/FROZEN.sha256
+          sha256sum -c experiments/gated-bridge-20261228/FROZEN.sha256
+          mkdir -p /tmp/rie-links/e5
+          base64 -d experiments/anchored-bridge-20261228/DEV-RANKS.json.gz.b64 | gzip -d > /tmp/rie-links/reference.json
+          curl -fsSL --retry 2 -o /tmp/rie-links/e5/tokenizer.json https://huggingface.co/Xenova/e5-small-v2/resolve/02af79985278377e65c724a76275707cb0333c70/tokenizer.json
+          curl -fsSL --retry 2 -o /tmp/rie-links/e5/model_quantized.onnx https://huggingface.co/Xenova/e5-small-v2/resolve/02af79985278377e65c724a76275707cb0333c70/onnx/model_quantized.onnx
+          curl -fsSL --retry 2 -o /tmp/rie-links/hotpot.parquet https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/validation-00000-of-00001.parquet
+          cat <<'HASH' | sha256sum -c -
+          d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66  /tmp/rie-links/e5/tokenizer.json
+          7d9092cb25f2bd1c023b7e8d2aa459044a02030ac880e5a59fdaf27af69f1ded  /tmp/rie-links/e5/model_quantized.onnx
+          c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6  /tmp/rie-links/hotpot.parquet
+          8e7e8a32e1a50e3e38a5cbd9b95cb1a3707dc210c5910c08c51b230bacf51549  /tmp/rie-links/reference.json
+          HASH
+      - run: |
+          python experiments/anchored-bridge-20261228/links.py
+          python experiments/gated-bridge-20261228/gate.py /tmp/rie-links/hotpot.parquet /tmp/rie-links/reference.json /tmp/rie-links/e5 experiments/anchored-bridge-20261228/CHOICE.json /tmp/rie-links/gate-test.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rie-gated-bridge-results
+          path: |
+            /tmp/rie-links/gate-test.json
+            /tmp/rie-links/gate-test.json.exclude.json
+          if-no-files-found: error
+          retention-days: 14
