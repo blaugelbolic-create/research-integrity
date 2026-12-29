@@ -1,0 +1,2492 @@
+[
+  {
+    "case_id": "5ec5598cc9e77c000842c220",
+    "support_id": "5ec5598cc9e77c000842c220_4",
+    "other_id": "5ec5598cc9e77c000842c220_3",
+    "type": "predicate",
+    "changed_positions": [
+      16,
+      18,
+      16,
+      19
+    ],
+    "pos": [
+      "ADP",
+      "PRON",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c000844190d",
+    "support_id": "5ec7d50dc9e77c000844190d_2",
+    "other_id": "5ec7d50dc9e77c000844190d_1",
+    "type": "argument",
+    "changed_positions": [
+      16,
+      17,
+      16,
+      16
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebe6f31c9e77c0008408fb0",
+    "support_id": "5ebe6f31c9e77c0008408fb0_2",
+    "other_id": "5ebe6f31c9e77c0008408fb0_1",
+    "type": "predicate",
+    "changed_positions": [
+      3,
+      4,
+      3,
+      3
+    ],
+    "pos": [
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5eb29887c9e77c0008d92fa5",
+    "support_id": "5eb29887c9e77c0008d92fa5_1",
+    "other_id": "5eb29887c9e77c0008d92fa5_2",
+    "type": "predicate",
+    "changed_positions": [
+      7,
+      8,
+      7,
+      8
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eb9573bc9e77c0008fa1988",
+    "support_id": "5eb9573bc9e77c0008fa1988_1",
+    "other_id": "5eb9573bc9e77c0008fa1988_2",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      6
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eb29884c9e77c0008d92597",
+    "support_id": "5eb29884c9e77c0008d92597_1",
+    "other_id": "5eb29884c9e77c0008d92597_2",
+    "type": "argument",
+    "changed_positions": [
+      29,
+      31,
+      29,
+      32
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed7ad01c9e77c00084a6509",
+    "support_id": "5ed7ad01c9e77c00084a6509_4",
+    "other_id": "5ed7ad01c9e77c00084a6509_3",
+    "type": "argument",
+    "changed_positions": [
+      11,
+      13,
+      11,
+      13
+    ],
+    "pos": [
+      "NOUN",
+      "NUM",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccf7aa",
+    "support_id": "5ee39419c9e77c0008ccf7aa_1",
+    "other_id": "5ee39419c9e77c0008ccf7aa_2",
+    "type": "predicate",
+    "changed_positions": [
+      8,
+      9,
+      8,
+      8
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c0008441b4a",
+    "support_id": "5ec7d50dc9e77c0008441b4a_1",
+    "other_id": "5ec7d50dc9e77c0008441b4a_2",
+    "type": "argument",
+    "changed_positions": [
+      8,
+      12,
+      8,
+      8
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec284fdc9e77c000841671a",
+    "support_id": "5ec284fdc9e77c000841671a_1",
+    "other_id": "5ec284fdc9e77c000841671a_2",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      6,
+      4,
+      6
+    ],
+    "pos": [
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ea2d97dc9e77c0009cdab2a",
+    "support_id": "5ea2d97dc9e77c0009cdab2a_1",
+    "other_id": "5ea2d97dc9e77c0009cdab2a_2",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      4,
+      2,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "DET",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed7ad00c9e77c00084a608b",
+    "support_id": "5ed7ad00c9e77c00084a608b_4",
+    "other_id": "5ed7ad00c9e77c00084a608b_3",
+    "type": "argument",
+    "changed_positions": [
+      29,
+      31,
+      29,
+      31
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008cd0072",
+    "support_id": "5ee3949bc9e77c0008cd0072_1",
+    "other_id": "5ee3949bc9e77c0008cd0072_2",
+    "type": "argument",
+    "changed_positions": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee393b8c9e77c0008ccd2de",
+    "support_id": "5ee393b8c9e77c0008ccd2de_2",
+    "other_id": "5ee393b8c9e77c0008ccd2de_1",
+    "type": "predicate",
+    "changed_positions": [
+      7,
+      9,
+      7,
+      8
+    ],
+    "pos": [
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ed4de0ac9e77c000848af22",
+    "support_id": "5ed4de0ac9e77c000848af22_4",
+    "other_id": "5ed4de0ac9e77c000848af22_3",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed7ad02c9e77c00084a6d0c",
+    "support_id": "5ed7ad02c9e77c00084a6d0c_1",
+    "other_id": "5ed7ad02c9e77c00084a6d0c_2",
+    "type": "predicate",
+    "changed_positions": [
+      14,
+      15,
+      14,
+      14
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec55991c9e77c000842e032",
+    "support_id": "5ec55991c9e77c000842e032_3",
+    "other_id": "5ec55991c9e77c000842e032_2",
+    "type": "predicate",
+    "changed_positions": [
+      15,
+      18,
+      15,
+      16
+    ],
+    "pos": [
+      "ADP",
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ed4de0ac9e77c000848afc3",
+    "support_id": "5ed4de0ac9e77c000848afc3_4",
+    "other_id": "5ed4de0ac9e77c000848afc3_3",
+    "type": "modality",
+    "changed_positions": [
+      5,
+      8,
+      5,
+      6
+    ],
+    "pos": [
+      "ADV",
+      "PART"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec284fcc9e77c0008415981",
+    "support_id": "5ec284fcc9e77c0008415981_4",
+    "other_id": "5ec284fcc9e77c0008415981_3",
+    "type": "argument",
+    "changed_positions": [
+      7,
+      8,
+      7,
+      11
+    ],
+    "pos": [
+      "CCONJ",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008ccffc5",
+    "support_id": "5ee3949bc9e77c0008ccffc5_4",
+    "other_id": "5ee3949bc9e77c0008ccffc5_3",
+    "type": "argument",
+    "changed_positions": [
+      3,
+      5,
+      3,
+      5
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebe6f31c9e77c0008408eb3",
+    "support_id": "5ebe6f31c9e77c0008408eb3_2",
+    "other_id": "5ebe6f31c9e77c0008408eb3_1",
+    "type": "predicate",
+    "changed_positions": [
+      8,
+      11,
+      8,
+      8
+    ],
+    "pos": [
+      "ADJ",
+      "DET",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008cd019f",
+    "support_id": "5ee3949bc9e77c0008cd019f_4",
+    "other_id": "5ee3949bc9e77c0008cd019f_3",
+    "type": "argument",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39418c9e77c0008ccf5a1",
+    "support_id": "5ee39418c9e77c0008ccf5a1_2",
+    "other_id": "5ee39418c9e77c0008ccf5a1_1",
+    "type": "predicate",
+    "changed_positions": [
+      43,
+      46,
+      43,
+      43
+    ],
+    "pos": [
+      "ADV",
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c0008442163",
+    "support_id": "5ec7d50dc9e77c0008442163_4",
+    "other_id": "5ec7d50dc9e77c0008442163_3",
+    "type": "argument",
+    "changed_positions": [
+      6,
+      7,
+      6,
+      7
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccfbb7",
+    "support_id": "5ee39419c9e77c0008ccfbb7_1",
+    "other_id": "5ee39419c9e77c0008ccfbb7_2",
+    "type": "predicate",
+    "changed_positions": [
+      3,
+      4,
+      3,
+      4
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebbf32ac9e77c0009294d1e",
+    "support_id": "5ebbf32ac9e77c0009294d1e_1",
+    "other_id": "5ebbf32ac9e77c0009294d1e_2",
+    "type": "argument",
+    "changed_positions": [
+      18,
+      19,
+      18,
+      19
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c0008441c86",
+    "support_id": "5ec7d50dc9e77c0008441c86_1",
+    "other_id": "5ec7d50dc9e77c0008441c86_2",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008ccffee",
+    "support_id": "5ee3949bc9e77c0008ccffee_2",
+    "other_id": "5ee3949bc9e77c0008ccffee_1",
+    "type": "predicate",
+    "changed_positions": [
+      9,
+      10,
+      9,
+      10
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5eafed80c9e77c0009ce0fdf",
+    "support_id": "5eafed80c9e77c0009ce0fdf_1",
+    "other_id": "5eafed80c9e77c0009ce0fdf_2",
+    "type": "argument",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccfab3",
+    "support_id": "5ee39419c9e77c0008ccfab3_1",
+    "other_id": "5ee39419c9e77c0008ccfab3_2",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      5
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50ec9e77c0008442862",
+    "support_id": "5ec7d50ec9e77c0008442862_4",
+    "other_id": "5ec7d50ec9e77c0008442862_3",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      6,
+      4,
+      4
+    ],
+    "pos": [
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed7ad02c9e77c00084a7225",
+    "support_id": "5ed7ad02c9e77c00084a7225_3",
+    "other_id": "5ed7ad02c9e77c00084a7225_2",
+    "type": "argument",
+    "changed_positions": [
+      16,
+      17,
+      16,
+      16
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec5598dc9e77c000842c4a2",
+    "support_id": "5ec5598dc9e77c000842c4a2_1",
+    "other_id": "5ec5598dc9e77c000842c4a2_2",
+    "type": "predicate",
+    "changed_positions": [
+      21,
+      23,
+      21,
+      22
+    ],
+    "pos": [
+      "AUX",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eb29889c9e77c0008d94046",
+    "support_id": "5eb29889c9e77c0008d94046_1",
+    "other_id": "5eb29889c9e77c0008d94046_2",
+    "type": "argument",
+    "changed_positions": [
+      6,
+      7,
+      6,
+      7
+    ],
+    "pos": [
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ece9464c9e77c00084679ab",
+    "support_id": "5ece9464c9e77c00084679ab_1",
+    "other_id": "5ece9464c9e77c00084679ab_2",
+    "type": "predicate",
+    "changed_positions": [
+      12,
+      14,
+      12,
+      13
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ede072fc9e77c00084d2cd7",
+    "support_id": "5ede072fc9e77c00084d2cd7_1",
+    "other_id": "5ede072fc9e77c00084d2cd7_2",
+    "type": "predicate",
+    "changed_positions": [
+      17,
+      19,
+      17,
+      17
+    ],
+    "pos": [
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ede072fc9e77c00084d34cb",
+    "support_id": "5ede072fc9e77c00084d34cb_1",
+    "other_id": "5ede072fc9e77c00084d34cb_2",
+    "type": "predicate",
+    "changed_positions": [
+      7,
+      8,
+      7,
+      9
+    ],
+    "pos": [
+      "ADJ",
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50ec9e77c000844290c",
+    "support_id": "5ec7d50ec9e77c000844290c_1",
+    "other_id": "5ec7d50ec9e77c000844290c_2",
+    "type": "argument",
+    "changed_positions": [
+      15,
+      15,
+      15,
+      18
+    ],
+    "pos": [
+      "NOUN",
+      "PRON"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ede072fc9e77c00084d33c0",
+    "support_id": "5ede072fc9e77c00084d33c0_2",
+    "other_id": "5ede072fc9e77c00084d33c0_1",
+    "type": "predicate",
+    "changed_positions": [
+      1,
+      3,
+      1,
+      1
+    ],
+    "pos": [
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebe6f31c9e77c0008408be2",
+    "support_id": "5ebe6f31c9e77c0008408be2_2",
+    "other_id": "5ebe6f31c9e77c0008408be2_1",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      8,
+      4,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "DET",
+      "NOUN",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ece9464c9e77c0008467b0b",
+    "support_id": "5ece9464c9e77c0008467b0b_4",
+    "other_id": "5ece9464c9e77c0008467b0b_3",
+    "type": "modality",
+    "changed_positions": [
+      10,
+      10,
+      10,
+      11
+    ],
+    "pos": [
+      "PART"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec55991c9e77c000842d9be",
+    "support_id": "5ec55991c9e77c000842d9be_1",
+    "other_id": "5ec55991c9e77c000842d9be_2",
+    "type": "modality",
+    "changed_positions": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "pos": [
+      "PART"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50cc9e77c0008441420",
+    "support_id": "5ec7d50cc9e77c0008441420_3",
+    "other_id": "5ec7d50cc9e77c0008441420_2",
+    "type": "argument",
+    "changed_positions": [
+      28,
+      31,
+      28,
+      28
+    ],
+    "pos": [
+      "CCONJ",
+      "NOUN",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ece9462c9e77c0008466db9",
+    "support_id": "5ece9462c9e77c0008466db9_1",
+    "other_id": "5ece9462c9e77c0008466db9_2",
+    "type": "predicate",
+    "changed_positions": [
+      1,
+      3,
+      1,
+      4
+    ],
+    "pos": [
+      "AUX",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec55989c9e77c000842bb21",
+    "support_id": "5ec55989c9e77c000842bb21_2",
+    "other_id": "5ec55989c9e77c000842bb21_1",
+    "type": "argument",
+    "changed_positions": [
+      20,
+      23,
+      20,
+      20
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec7d50ec9e77c0008442c6e",
+    "support_id": "5ec7d50ec9e77c0008442c6e_4",
+    "other_id": "5ec7d50ec9e77c0008442c6e_3",
+    "type": "argument",
+    "changed_positions": [
+      11,
+      13,
+      11,
+      12
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eb29887c9e77c0008d92c62",
+    "support_id": "5eb29887c9e77c0008d92c62_1",
+    "other_id": "5eb29887c9e77c0008d92c62_2",
+    "type": "argument",
+    "changed_positions": [
+      10,
+      12,
+      10,
+      10
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008cd01f7",
+    "support_id": "5ee3949bc9e77c0008cd01f7_4",
+    "other_id": "5ee3949bc9e77c0008cd01f7_3",
+    "type": "predicate",
+    "changed_positions": [
+      45,
+      46,
+      45,
+      46
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39418c9e77c0008ccf291",
+    "support_id": "5ee39418c9e77c0008ccf291_2",
+    "other_id": "5ee39418c9e77c0008ccf291_1",
+    "type": "argument",
+    "changed_positions": [
+      5,
+      6,
+      5,
+      5
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008cd00d4",
+    "support_id": "5ee3949bc9e77c0008cd00d4_4",
+    "other_id": "5ee3949bc9e77c0008cd00d4_3",
+    "type": "predicate",
+    "changed_positions": [
+      10,
+      13,
+      10,
+      11
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ea2d97bc9e77c0009cda606",
+    "support_id": "5ea2d97bc9e77c0009cda606_1",
+    "other_id": "5ea2d97bc9e77c0009cda606_2",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      6
+    ],
+    "pos": [
+      "ADJ",
+      "ADV"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccfb88",
+    "support_id": "5ee39419c9e77c0008ccfb88_4",
+    "other_id": "5ee39419c9e77c0008ccfb88_3",
+    "type": "argument",
+    "changed_positions": [
+      13,
+      15,
+      13,
+      15
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec284fdc9e77c00084168a2",
+    "support_id": "5ec284fdc9e77c00084168a2_1",
+    "other_id": "5ec284fdc9e77c00084168a2_2",
+    "type": "predicate",
+    "changed_positions": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eb29888c9e77c0008d93918",
+    "support_id": "5eb29888c9e77c0008d93918_4",
+    "other_id": "5eb29888c9e77c0008d93918_3",
+    "type": "predicate",
+    "changed_positions": [
+      35,
+      36,
+      35,
+      36
+    ],
+    "pos": [
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed7acfec9e77c00084a574b",
+    "support_id": "5ed7acfec9e77c00084a574b_2",
+    "other_id": "5ed7acfec9e77c00084a574b_1",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      4
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c0008441d75",
+    "support_id": "5ec7d50dc9e77c0008441d75_4",
+    "other_id": "5ec7d50dc9e77c0008441d75_3",
+    "type": "modality",
+    "changed_positions": [
+      8,
+      9,
+      8,
+      10
+    ],
+    "pos": [
+      "ADJ",
+      "DET"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee3932ac9e77c0008cc98af",
+    "support_id": "5ee3932ac9e77c0008cc98af_1",
+    "other_id": "5ee3932ac9e77c0008cc98af_2",
+    "type": "predicate",
+    "changed_positions": [
+      24,
+      26,
+      24,
+      24
+    ],
+    "pos": [
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee3932ac9e77c0008cc96a1",
+    "support_id": "5ee3932ac9e77c0008cc96a1_2",
+    "other_id": "5ee3932ac9e77c0008cc96a1_1",
+    "type": "argument",
+    "changed_positions": [
+      17,
+      21,
+      17,
+      18
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "DET",
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec284ffc9e77c00084178c3",
+    "support_id": "5ec284ffc9e77c00084178c3_1",
+    "other_id": "5ec284ffc9e77c00084178c3_2",
+    "type": "argument",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ea2d97bc9e77c0009cda1ca",
+    "support_id": "5ea2d97bc9e77c0009cda1ca_1",
+    "other_id": "5ea2d97bc9e77c0009cda1ca_2",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec284ffc9e77c0008417a5b",
+    "support_id": "5ec284ffc9e77c0008417a5b_1",
+    "other_id": "5ec284ffc9e77c0008417a5b_2",
+    "type": "argument",
+    "changed_positions": [
+      17,
+      18,
+      17,
+      18
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebbf32bc9e77c00092954a3",
+    "support_id": "5ebbf32bc9e77c00092954a3_4",
+    "other_id": "5ebbf32bc9e77c00092954a3_3",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ece9461c9e77c00084662fb",
+    "support_id": "5ece9461c9e77c00084662fb_2",
+    "other_id": "5ece9461c9e77c00084662fb_1",
+    "type": "predicate",
+    "changed_positions": [
+      34,
+      35,
+      34,
+      34
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccf9fa",
+    "support_id": "5ee39419c9e77c0008ccf9fa_1",
+    "other_id": "5ee39419c9e77c0008ccf9fa_2",
+    "type": "predicate",
+    "changed_positions": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "pos": [
+      "DET",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ed7ad02c9e77c00084a7058",
+    "support_id": "5ed7ad02c9e77c00084a7058_1",
+    "other_id": "5ed7ad02c9e77c00084a7058_2",
+    "type": "argument",
+    "changed_positions": [
+      11,
+      13,
+      11,
+      13
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebbf32bc9e77c0009295667",
+    "support_id": "5ebbf32bc9e77c0009295667_2",
+    "other_id": "5ebbf32bc9e77c0009295667_1",
+    "type": "argument",
+    "changed_positions": [
+      39,
+      43,
+      39,
+      39
+    ],
+    "pos": [
+      "ADJ",
+      "NOUN",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebe6f30c9e77c0008408542",
+    "support_id": "5ebe6f30c9e77c0008408542_1",
+    "other_id": "5ebe6f30c9e77c0008408542_2",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccfa25",
+    "support_id": "5ee39419c9e77c0008ccfa25_2",
+    "other_id": "5ee39419c9e77c0008ccfa25_1",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      5,
+      2,
+      2
+    ],
+    "pos": [
+      "PRON",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee39418c9e77c0008ccf3f1",
+    "support_id": "5ee39418c9e77c0008ccf3f1_1",
+    "other_id": "5ee39418c9e77c0008ccf3f1_2",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      4
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebbf32ac9e77c0009294d13",
+    "support_id": "5ebbf32ac9e77c0009294d13_4",
+    "other_id": "5ebbf32ac9e77c0009294d13_3",
+    "type": "predicate",
+    "changed_positions": [
+      21,
+      22,
+      21,
+      22
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50bc9e77c0008440cf3",
+    "support_id": "5ec7d50bc9e77c0008440cf3_1",
+    "other_id": "5ec7d50bc9e77c0008440cf3_2",
+    "type": "argument",
+    "changed_positions": [
+      12,
+      12,
+      12,
+      14
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec284fcc9e77c0008415e92",
+    "support_id": "5ec284fcc9e77c0008415e92_4",
+    "other_id": "5ec284fcc9e77c0008415e92_3",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50cc9e77c0008441461",
+    "support_id": "5ec7d50cc9e77c0008441461_4",
+    "other_id": "5ec7d50cc9e77c0008441461_3",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      7,
+      4,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec55990c9e77c000842d296",
+    "support_id": "5ec55990c9e77c000842d296_4",
+    "other_id": "5ec55990c9e77c000842d296_3",
+    "type": "argument",
+    "changed_positions": [
+      15,
+      17,
+      15,
+      16
+    ],
+    "pos": [
+      "NOUN",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ea2d97dc9e77c0009cda9b6",
+    "support_id": "5ea2d97dc9e77c0009cda9b6_4",
+    "other_id": "5ea2d97dc9e77c0009cda9b6_3",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      5
+    ],
+    "pos": [
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccf98e",
+    "support_id": "5ee39419c9e77c0008ccf98e_2",
+    "other_id": "5ee39419c9e77c0008ccf98e_1",
+    "type": "argument",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      2
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c0008441ed8",
+    "support_id": "5ec7d50dc9e77c0008441ed8_1",
+    "other_id": "5ec7d50dc9e77c0008441ed8_2",
+    "type": "predicate",
+    "changed_positions": [
+      6,
+      7,
+      6,
+      7
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee3949ac9e77c0008ccfd9b",
+    "support_id": "5ee3949ac9e77c0008ccfd9b_2",
+    "other_id": "5ee3949ac9e77c0008ccfd9b_1",
+    "type": "predicate",
+    "changed_positions": [
+      14,
+      16,
+      14,
+      14
+    ],
+    "pos": [
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee393b7c9e77c0008ccc9cf",
+    "support_id": "5ee393b7c9e77c0008ccc9cf_4",
+    "other_id": "5ee393b7c9e77c0008ccc9cf_3",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      7
+    ],
+    "pos": [
+      "ADJ",
+      "DET",
+      "NOUN",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eb29885c9e77c0008d92837",
+    "support_id": "5eb29885c9e77c0008d92837_1",
+    "other_id": "5eb29885c9e77c0008d92837_2",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      6,
+      4,
+      5
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccfba9",
+    "support_id": "5ee39419c9e77c0008ccfba9_1",
+    "other_id": "5ee39419c9e77c0008ccfba9_2",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      4
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccfbfb",
+    "support_id": "5ee39419c9e77c0008ccfbfb_1",
+    "other_id": "5ee39419c9e77c0008ccfbfb_2",
+    "type": "predicate",
+    "changed_positions": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebe6f30c9e77c00084087f3",
+    "support_id": "5ebe6f30c9e77c00084087f3_1",
+    "other_id": "5ebe6f30c9e77c00084087f3_2",
+    "type": "argument",
+    "changed_positions": [
+      6,
+      7,
+      6,
+      7
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eafed80c9e77c0009ce15fc",
+    "support_id": "5eafed80c9e77c0009ce15fc_4",
+    "other_id": "5eafed80c9e77c0009ce15fc_3",
+    "type": "predicate",
+    "changed_positions": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ece9462c9e77c0008466cba",
+    "support_id": "5ece9462c9e77c0008466cba_4",
+    "other_id": "5ece9462c9e77c0008466cba_3",
+    "type": "argument",
+    "changed_positions": [
+      18,
+      19,
+      18,
+      20
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee39419c9e77c0008ccfbbd",
+    "support_id": "5ee39419c9e77c0008ccfbbd_1",
+    "other_id": "5ee39419c9e77c0008ccfbbd_2",
+    "type": "argument",
+    "changed_positions": [
+      8,
+      9,
+      8,
+      9
+    ],
+    "pos": [
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebe6f30c9e77c00084085fe",
+    "support_id": "5ebe6f30c9e77c00084085fe_1",
+    "other_id": "5ebe6f30c9e77c00084085fe_2",
+    "type": "argument",
+    "changed_positions": [
+      10,
+      11,
+      10,
+      11
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ea2d97dc9e77c0009cdab3f",
+    "support_id": "5ea2d97dc9e77c0009cdab3f_2",
+    "other_id": "5ea2d97dc9e77c0009cdab3f_1",
+    "type": "predicate",
+    "changed_positions": [
+      10,
+      12,
+      10,
+      10
+    ],
+    "pos": [
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ed7ad01c9e77c00084a62a7",
+    "support_id": "5ed7ad01c9e77c00084a62a7_2",
+    "other_id": "5ed7ad01c9e77c00084a62a7_1",
+    "type": "argument",
+    "changed_positions": [
+      44,
+      45,
+      44,
+      45
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ed7ad01c9e77c00084a6561",
+    "support_id": "5ed7ad01c9e77c00084a6561_1",
+    "other_id": "5ed7ad01c9e77c00084a6561_2",
+    "type": "argument",
+    "changed_positions": [
+      10,
+      11,
+      10,
+      11
+    ],
+    "pos": [
+      "ADJ",
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ea2d97dc9e77c0009cdb2d3",
+    "support_id": "5ea2d97dc9e77c0009cdb2d3_4",
+    "other_id": "5ea2d97dc9e77c0009cdb2d3_3",
+    "type": "predicate",
+    "changed_positions": [
+      11,
+      12,
+      11,
+      13
+    ],
+    "pos": [
+      "ADV",
+      "AUX",
+      "PRON"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec5598fc9e77c000842cd6c",
+    "support_id": "5ec5598fc9e77c000842cd6c_1",
+    "other_id": "5ec5598fc9e77c000842cd6c_2",
+    "type": "predicate",
+    "changed_positions": [
+      1,
+      4,
+      1,
+      3
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "CCONJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008cd0153",
+    "support_id": "5ee3949bc9e77c0008cd0153_4",
+    "other_id": "5ee3949bc9e77c0008cd0153_3",
+    "type": "argument",
+    "changed_positions": [
+      10,
+      12,
+      10,
+      12
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebe6f2ec9e77c0008407d08",
+    "support_id": "5ebe6f2ec9e77c0008407d08_4",
+    "other_id": "5ebe6f2ec9e77c0008407d08_3",
+    "type": "argument",
+    "changed_positions": [
+      16,
+      17,
+      16,
+      17
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec5598ec9e77c000842c9d9",
+    "support_id": "5ec5598ec9e77c000842c9d9_4",
+    "other_id": "5ec5598ec9e77c000842c9d9_3",
+    "type": "argument",
+    "changed_positions": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "pos": [
+      "NOUN",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eafed7ec9e77c0009ce0b8a",
+    "support_id": "5eafed7ec9e77c0009ce0b8a_1",
+    "other_id": "5eafed7ec9e77c0009ce0b8a_2",
+    "type": "argument",
+    "changed_positions": [
+      12,
+      13,
+      12,
+      12
+    ],
+    "pos": [
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ea2d97bc9e77c0009cda39f",
+    "support_id": "5ea2d97bc9e77c0009cda39f_4",
+    "other_id": "5ea2d97bc9e77c0009cda39f_3",
+    "type": "argument",
+    "changed_positions": [
+      10,
+      11,
+      10,
+      11
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ece9464c9e77c0008467e1a",
+    "support_id": "5ece9464c9e77c0008467e1a_4",
+    "other_id": "5ece9464c9e77c0008467e1a_3",
+    "type": "predicate",
+    "changed_positions": [
+      7,
+      8,
+      7,
+      8
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebe6f31c9e77c0008409652",
+    "support_id": "5ebe6f31c9e77c0008409652_1",
+    "other_id": "5ebe6f31c9e77c0008409652_2",
+    "type": "argument",
+    "changed_positions": [
+      7,
+      9,
+      7,
+      8
+    ],
+    "pos": [
+      "ADJ",
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebbf32ac9e77c0009294c39",
+    "support_id": "5ebbf32ac9e77c0009294c39_4",
+    "other_id": "5ebbf32ac9e77c0009294c39_3",
+    "type": "argument",
+    "changed_positions": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008ccff30",
+    "support_id": "5ee3949bc9e77c0008ccff30_2",
+    "other_id": "5ee3949bc9e77c0008ccff30_1",
+    "type": "predicate",
+    "changed_positions": [
+      13,
+      14,
+      13,
+      14
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c0008441d09",
+    "support_id": "5ec7d50dc9e77c0008441d09_4",
+    "other_id": "5ec7d50dc9e77c0008441d09_3",
+    "type": "argument",
+    "changed_positions": [
+      76,
+      77,
+      76,
+      77
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed4de06c9e77c0008489c4f",
+    "support_id": "5ed4de06c9e77c0008489c4f_3",
+    "other_id": "5ed4de06c9e77c0008489c4f_4",
+    "type": "argument",
+    "changed_positions": [
+      13,
+      14,
+      13,
+      14
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eafed7ec9e77c0009ce0c45",
+    "support_id": "5eafed7ec9e77c0009ce0c45_1",
+    "other_id": "5eafed7ec9e77c0009ce0c45_2",
+    "type": "predicate",
+    "changed_positions": [
+      3,
+      5,
+      3,
+      4
+    ],
+    "pos": [
+      "AUX",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50ec9e77c000844280c",
+    "support_id": "5ec7d50ec9e77c000844280c_1",
+    "other_id": "5ec7d50ec9e77c000844280c_2",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      8,
+      4,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebe6f30c9e77c0008408aa3",
+    "support_id": "5ebe6f30c9e77c0008408aa3_4",
+    "other_id": "5ebe6f30c9e77c0008408aa3_3",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "pos": [
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ece9462c9e77c00084669e6",
+    "support_id": "5ece9462c9e77c00084669e6_2",
+    "other_id": "5ece9462c9e77c00084669e6_1",
+    "type": "predicate",
+    "changed_positions": [
+      7,
+      9,
+      7,
+      8
+    ],
+    "pos": [
+      "ADP",
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5eb9573bc9e77c0008fa19a8",
+    "support_id": "5eb9573bc9e77c0008fa19a8_1",
+    "other_id": "5eb9573bc9e77c0008fa19a8_2",
+    "type": "argument",
+    "changed_positions": [
+      4,
+      7,
+      4,
+      7
+    ],
+    "pos": [
+      "DET",
+      "NOUN",
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c000844223b",
+    "support_id": "5ec7d50dc9e77c000844223b_4",
+    "other_id": "5ec7d50dc9e77c000844223b_3",
+    "type": "predicate",
+    "changed_positions": [
+      4,
+      5,
+      4,
+      5
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5eafed7ec9e77c0009ce08f0",
+    "support_id": "5eafed7ec9e77c0009ce08f0_2",
+    "other_id": "5eafed7ec9e77c0009ce08f0_1",
+    "type": "predicate",
+    "changed_positions": [
+      39,
+      42,
+      39,
+      39
+    ],
+    "pos": [
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec55991c9e77c000842df1d",
+    "support_id": "5ec55991c9e77c000842df1d_2",
+    "other_id": "5ec55991c9e77c000842df1d_1",
+    "type": "argument",
+    "changed_positions": [
+      15,
+      17,
+      15,
+      15
+    ],
+    "pos": [
+      "ADJ",
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebbf32bc9e77c00092950e6",
+    "support_id": "5ebbf32bc9e77c00092950e6_4",
+    "other_id": "5ebbf32bc9e77c00092950e6_3",
+    "type": "argument",
+    "changed_positions": [
+      15,
+      16,
+      15,
+      16
+    ],
+    "pos": [
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ebe6f2fc9e77c0008407f18",
+    "support_id": "5ebe6f2fc9e77c0008407f18_4",
+    "other_id": "5ebe6f2fc9e77c0008407f18_3",
+    "type": "modality",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "ADV",
+      "PART"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ec7d50cc9e77c00084415a7",
+    "support_id": "5ec7d50cc9e77c00084415a7_1",
+    "other_id": "5ec7d50cc9e77c00084415a7_2",
+    "type": "argument",
+    "changed_positions": [
+      29,
+      31,
+      29,
+      29
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ed4de07c9e77c000848a0ef",
+    "support_id": "5ed4de07c9e77c000848a0ef_4",
+    "other_id": "5ed4de07c9e77c000848a0ef_3",
+    "type": "predicate",
+    "changed_positions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebe6f30c9e77c0008408a82",
+    "support_id": "5ebe6f30c9e77c0008408a82_4",
+    "other_id": "5ebe6f30c9e77c0008408a82_3",
+    "type": "predicate",
+    "changed_positions": [
+      3,
+      4,
+      3,
+      6
+    ],
+    "pos": [
+      "ADJ",
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebbf32bc9e77c0009295340",
+    "support_id": "5ebbf32bc9e77c0009295340_2",
+    "other_id": "5ebbf32bc9e77c0009295340_1",
+    "type": "argument",
+    "changed_positions": [
+      5,
+      6,
+      5,
+      5
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec7d50dc9e77c0008441692",
+    "support_id": "5ec7d50dc9e77c0008441692_1",
+    "other_id": "5ec7d50dc9e77c0008441692_2",
+    "type": "predicate",
+    "changed_positions": [
+      9,
+      12,
+      9,
+      9
+    ],
+    "pos": [
+      "ADJ",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ece9463c9e77c000846718d",
+    "support_id": "5ece9463c9e77c000846718d_2",
+    "other_id": "5ece9463c9e77c000846718d_1",
+    "type": "argument",
+    "changed_positions": [
+      19,
+      20,
+      19,
+      19
+    ],
+    "pos": [
+      "ADJ"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ec284fec9e77c00084176b1",
+    "support_id": "5ec284fec9e77c00084176b1_4",
+    "other_id": "5ec284fec9e77c00084176b1_3",
+    "type": "predicate",
+    "changed_positions": [
+      6,
+      7,
+      6,
+      7
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed4de0ac9e77c000848ade8",
+    "support_id": "5ed4de0ac9e77c000848ade8_4",
+    "other_id": "5ed4de0ac9e77c000848ade8_3",
+    "type": "argument",
+    "changed_positions": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ee3949bc9e77c0008cd008f",
+    "support_id": "5ee3949bc9e77c0008cd008f_1",
+    "other_id": "5ee3949bc9e77c0008cd008f_2",
+    "type": "modality",
+    "changed_positions": [
+      10,
+      12,
+      10,
+      10
+    ],
+    "pos": [
+      "PART",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed4de0ac9e77c000848b465",
+    "support_id": "5ed4de0ac9e77c000848b465_1",
+    "other_id": "5ed4de0ac9e77c000848b465_2",
+    "type": "argument",
+    "changed_positions": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "pos": [
+      "PROPN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ed7ad03c9e77c00084a73cf",
+    "support_id": "5ed7ad03c9e77c00084a73cf_1",
+    "other_id": "5ed7ad03c9e77c00084a73cf_2",
+    "type": "argument",
+    "changed_positions": [
+      11,
+      14,
+      11,
+      11
+    ],
+    "pos": [
+      "ADJ",
+      "NOUN"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "NOT ENOUGH INFO"
+    ]
+  },
+  {
+    "case_id": "5ea2d97dc9e77c0009cdb26d",
+    "support_id": "5ea2d97dc9e77c0009cdb26d_1",
+    "other_id": "5ea2d97dc9e77c0009cdb26d_2",
+    "type": "predicate",
+    "changed_positions": [
+      3,
+      3,
+      3,
+      6
+    ],
+    "pos": [
+      "ADP",
+      "ADV",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  },
+  {
+    "case_id": "5ebe6f2ec9e77c0008407be6",
+    "support_id": "5ebe6f2ec9e77c0008407be6_1",
+    "other_id": "5ebe6f2ec9e77c0008407be6_2",
+    "type": "predicate",
+    "changed_positions": [
+      3,
+      5,
+      3,
+      3
+    ],
+    "pos": [
+      "ADP",
+      "VERB"
+    ],
+    "gold": [
+      "SUPPORTS",
+      "REFUTES"
+    ]
+  }
+]
