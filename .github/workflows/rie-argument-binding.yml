@@ -1,0 +1,49 @@
+name: RIE external relation argument binding
+on:
+  push:
+    branches: [rie/argument-binding-20261229]
+    paths:
+      - '.github/workflows/rie-argument-binding.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: fp32
+            model: model.onnx
+            sha: 425210a8a917c6a5e7c5b6b33d0f942d5137a634755e0f916d822ba894163794
+          - variant: q8
+            model: model_quantized.onnx
+            sha: ccb655bf617edf1d3b0ccdc5b4576a4322e28cee5ce9ab8cd21af4b1f13e6836
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check numpy==2.5.5 onnxruntime==1.20.1 tokenizers==0.21.0
+      - run: |
+          cd experiments/argument-binding-20261229
+          echo '3b6ce6ad98d4ad8c1c8d5d6829490ac73e31fe4e097d6b25cab55c087dd4a265  binding.py' | sha256sum -c
+          echo 'a952589d28faf99d455a8a35a2cb20aa079cdfc3dee198e000a3b669b3b4c38d  README.md' | sha256sum -c
+          mkdir -p /tmp/rie-binding/model
+          curl -fsSL --retry 2 -o /tmp/rie-binding/test.json https://raw.githubusercontent.com/tonytan48/Re-DocRED/ccfb54f5ddf5836027c87badda10f6dfc56efaac/data/test_revised.json
+          base=https://huggingface.co/Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/resolve/0864ced79bf1ef851bfaf9dd9de0aa54d735d9d0
+          curl -fsSL --retry 2 -o /tmp/rie-binding/model/tokenizer.json "$base/tokenizer.json"
+          curl -fsSL --retry 2 -o /tmp/rie-binding/model/model.onnx "$base/onnx/${{ matrix.model }}"
+          echo 'ea673b7ef91e16510d7eb88863d3903e47318dc5653ef361266f27ae3b84723c  /tmp/rie-binding/test.json' | sha256sum -c
+          echo 'e23095eb61ba944c7be3a5d3e8ec19e37ce7ced0daa03550bde03e83c21b3f8a  /tmp/rie-binding/model/tokenizer.json' | sha256sum -c
+          echo '${{ matrix.sha }}  /tmp/rie-binding/model/model.onnx' | sha256sum -c
+          python binding.py /tmp/rie-binding/test.json /tmp/rie-binding/model /tmp/rie-binding/${{ matrix.variant }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: argument-binding-${{ matrix.variant }}
+          path: /tmp/rie-binding/${{ matrix.variant }}.json
+          if-no-files-found: error
+          retention-days: 14
