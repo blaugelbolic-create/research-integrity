@@ -1,0 +1,65 @@
+name: RIE source-only role binding transfer
+on:
+  push:
+    branches: [rie/blind-binding-20261229]
+    paths: ['.github/workflows/rie-blind-binding.yml']
+permissions:
+  contents: read
+jobs:
+  transfer:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [qwen3-4b, qwen25-7b]
+        shard: [0, 1]
+    env:
+      MODEL_KEY: ${{ matrix.model }}
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          mkdir -p out "$RUNNER_TEMP/rie-runtime" "$RUNNER_TEMP/rie-model" "$RUNNER_TEMP/rie-home"
+          cd experiments/blind-binding-20261229
+          cat <<'HASH' | sha256sum -c -
+          3c933121355439f29e55050d14df6ae554989e456d99333b46f3125abfdb84cf  blind.py
+          097f55cd1c0b48339de45c693d4b36099f5c300dd6440afb888de1b3bd27def0  README.md
+          0922352438e690f595f5dd004c2a3d1bbfcda90cbc049ca87cd48ff8085081ad  models.json
+          4a231495df514e11407575a8322e65d0e8d33fc3af1313e6ecca8022aa7b5869  download_model.py
+          HASH
+          curl -fsSL --retry 2 -o "$RUNNER_TEMP/test.json" https://raw.githubusercontent.com/tonytan48/Re-DocRED/ccfb54f5ddf5836027c87badda10f6dfc56efaac/data/test_revised.json
+          python blind.py "$RUNNER_TEMP/test.json"
+          python download_model.py "$MODEL_KEY" "$RUNNER_TEMP/rie-model" | tee ../../out/model-sha256.txt
+          URL=https://github.com/ggml-org/llama.cpp/releases/download/b11147/llama-b11147-bin-ubuntu-x64.tar.gz
+          curl -fLsS --retry 2 --max-time 180 "$URL" -o "$RUNNER_TEMP/engine.tar.gz"
+          echo "e595f4cf393b3c9846a19bea6cf4bc24ae97982aecd7042de92de99c0ed320bd  $RUNNER_TEMP/engine.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/engine.tar.gz" -C "$RUNNER_TEMP/rie-runtime"
+      - name: Run 48 local requests in frozen shard
+        run: |
+          set -euo pipefail
+          BIN="$RUNNER_TEMP/rie-runtime/llama-b11147/llama-server"
+          MODEL="$(cat "$RUNNER_TEMP/rie-model/entry.txt")"
+          sha256sum "$BIN" > out/executable-sha256.txt
+          git rev-parse HEAD > out/commit.txt
+          env -i HOME="$RUNNER_TEMP/rie-home" PATH=/usr/bin:/bin LD_LIBRARY_PATH="$(dirname "$BIN")" "$BIN" -m "$MODEL" --host 127.0.0.1 --port 8081 --alias rie-model --threads 4 --ctx-size 2048 --parallel 1 --n-gpu-layers 0 --no-webui --jinja > "$RUNNER_TEMP/server.log" 2>&1 &
+          PID=$!
+          trap 'kill "$PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 150); do
+            if curl -fsS --max-time 2 http://127.0.0.1:8081/health > out/health.json; then break; fi
+            if ! kill -0 "$PID" 2>/dev/null; then tail -30 "$RUNNER_TEMP/server.log"; exit 1; fi
+            sleep 2
+          done
+          curl -fsS --max-time 5 http://127.0.0.1:8081/health
+          python experiments/blind-binding-20261229/blind.py "$RUNNER_TEMP/test.json" "$SHARD" "$MODEL_KEY" "out/receipt.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: blind-binding-${{ matrix.model }}-${{ matrix.shard }}
+          path: out/
+          if-no-files-found: warn
+          retention-days: 14
