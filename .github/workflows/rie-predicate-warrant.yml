@@ -1,0 +1,62 @@
+name: RIE predicate-warrant revision contrast
+on:
+  push:
+    branches: [rie/predicate-warrant-20261229]
+    paths: ['.github/workflows/rie-predicate-warrant.yml']
+permissions:
+  contents: read
+jobs:
+  transfer:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: fp32
+            model: model.onnx
+            sha: 425210a8a917c6a5e7c5b6b33d0f942d5137a634755e0f916d822ba894163794
+          - variant: q8
+            model: model_quantized.onnx
+            sha: ccb655bf617edf1d3b0ccdc5b4576a4322e28cee5ce9ab8cd21af4b1f13e6836
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          mkdir -p /tmp/rie-predicate/model
+          curl -fsSL --retry 2 -o /tmp/en_core_web_sm-3.8.0-py3-none-any.whl https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          echo '1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85  /tmp/en_core_web_sm-3.8.0-py3-none-any.whl' | sha256sum -c
+          python -m pip install --disable-pip-version-check numpy==2.6.0 spacy==3.8.7 thinc==8.3.11 click==8.1.8 onnxruntime==1.20.1 tokenizers==0.21.0 /tmp/en_core_web_sm-3.8.0-py3-none-any.whl
+          python -m pip freeze > /tmp/rie-predicate/environment.txt
+          cd experiments/predicate-warrant-20261229
+          cat <<'HASH' | sha256sum -c -
+          a6b00488e70395d0cc9ade9ef0e44e9a1a86d48758312a0e78e75a537723da29  select_pairs.py
+          5b26f4941398841809c46b63a33d4a26c5ce725f748f9b230ea49a32b9e9d3a5  warrant.py
+          816660fd7956d2e724486ed2deadd3c9dd3537488811f3f5cbfb1ff8a5d03a30  run.py
+          ecfc669b5d93183df07c1551e302a68bdee9c086ea3a05e10bb4a741123e6288  test_warrant.py
+          a51b55fdf335f6f48e199e15477e89f8150ca1078d88ac120355dfae6720c662  plan.json
+          db759cb89c51cd0a7ba005e56a0e7f05d8a69d8d997e6fa69d49e1ae0c3a79ca  README.md
+          HASH
+          python test_warrant.py
+          curl -fsSL --retry 2 -o /tmp/rie-predicate/vitamin-test.jsonl https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/test.jsonl
+          echo '7ad1808dbc30c62e0a1427a53022d0dfaff668a1fde3c4b612a2d266edd753ad  /tmp/rie-predicate/vitamin-test.jsonl' | sha256sum -c
+          base=https://huggingface.co/Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7/resolve/0864ced79bf1ef851bfaf9dd9de0aa54d735d9d0
+          curl -fsSL --retry 2 -o /tmp/rie-predicate/model/tokenizer.json "$base/tokenizer.json"
+          curl -fsSL --retry 2 -o /tmp/rie-predicate/model/model.onnx "$base/onnx/${{ matrix.model }}"
+          echo 'e23095eb61ba944c7be3a5d3e8ec19e37ce7ced0daa03550bde03e83c21b3f8a  /tmp/rie-predicate/model/tokenizer.json' | sha256sum -c
+          echo '${{ matrix.sha }}  /tmp/rie-predicate/model/model.onnx' | sha256sum -c
+          python run.py /tmp/rie-predicate/vitamin-test.jsonl plan.json /tmp/rie-predicate/model /tmp/rie-predicate/result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: predicate-warrant-${{ matrix.variant }}
+          path: |
+            /tmp/rie-predicate/result.json
+            /tmp/rie-predicate/environment.txt
+          retention-days: 14
+          if-no-files-found: error
