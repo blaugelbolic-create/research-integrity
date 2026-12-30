@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "source_type": "authored faithful paraphrases of pinned cited public government releases; not verbatim originals; development fixture not independent blind holdout. BLS and BEA scoped to release vintage; DART estimates rounded.",
+  "rules": "each relation has mutually exclusive quantities under same scope as presented; absent clause OPEN regardless of real-world knowledge. Full/reversed, singleton A/B, empty control. Alternative claims exchange amounts only, not subject/measure/time. Variation 1 changes wording; DART also uses equivalent units.",
+  "families": [
+    {
+      "id": "dart",
+      "url": "https://www.nasa.gov/missions/dart/nasas-dart-mission-changed-orbit-of-asteroid-didymos-around-sun/",
+      "dimension": "reference body and orbit",
+      "source": [
+        "DART shortened the orbital period of Dimorphos around Didymos by about 33 minutes.",
+        "DART changed the orbital period of the Didymos binary around the Sun by about 0.15 seconds."
+      ],
+      "values": [
+        "33 minutes",
+        "0.15 seconds"
+      ],
+      "claim": [
+        [
+          "The orbital period of Dimorphos around Didymos was shortened by about {v} after DART.",
+          "After DART, a revolution of the smaller asteroid Dimorphos around Didymos took approximately {v} less time."
+        ],
+        [
+          "DART changed the orbital period of the Didymos binary around the Sun by about {v}.",
+          "The duration of the asteroid pair's circuit around the Sun changed by approximately {v} following DART."
+        ]
+      ],
+      "convert": [
+        "1980 seconds",
+        "150 milliseconds"
+      ]
+    },
+    {
+      "id": "planet",
+      "url": "https://spaceplace.nasa.gov/years-on-other-planets/en/",
+      "dimension": "entity",
+      "source": [
+        "An orbit of Earth around the Sun takes about 365 days.",
+        "An orbit of Mars around the Sun takes about 687 days."
+      ],
+      "values": [
+        "365 days",
+        "687 days"
+      ],
+      "claim": [
+        [
+          "Earth takes about {v} to complete an orbit of the Sun.",
+          "One terrestrial journey around the Sun lasts approximately {v}."
+        ],
+        [
+          "Mars takes about {v} to complete an orbit of the Sun.",
+          "A Martian year lasts approximately {v}."
+        ]
+      ]
+    },
+    {
+      "id": "census",
+      "url": "https://www.census.gov/newsroom/press-releases/2021/2021-population-estimates.html",
+      "dimension": "population scope",
+      "source": [
+        "The 2020 Census count for California was 39,538,223 residents.",
+        "The 2020 Census count for Texas was 29,145,505 residents."
+      ],
+      "values": [
+        "39,538,223 residents",
+        "29,145,505 residents"
+      ],
+      "claim": [
+        [
+          "The 2020 Census recorded {v} in California.",
+          "According to the 2020 Census, California's population numbered {v}."
+        ],
+        [
+          "The 2020 Census recorded {v} in Texas.",
+          "According to the 2020 Census, Texas's population numbered {v}."
+        ]
+      ]
+    },
+    {
+      "id": "bls",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12162025.htm",
+      "dimension": "indicator",
+      "source": [
+        "BLS reported a November 2025 US unemployment rate of 4.6 percent.",
+        "In the same release, BLS reported a November 2025 US labor force participation rate of 62.5 percent."
+      ],
+      "values": [
+        "4.6 percent",
+        "62.5 percent"
+      ],
+      "claim": [
+        [
+          "The BLS release gave US unemployment in November 2025 as {v}.",
+          "In the November 2025 employment report, the US jobless rate was {v}."
+        ],
+        [
+          "The BLS release gave US labor force participation in November 2025 as {v}.",
+          "The US labor force participation rate in that November 2025 report was {v}."
+        ]
+      ]
+    },
+    {
+      "id": "climate",
+      "url": "https://www.noaa.gov/news/2024-was-worlds-warmest-year-on-record",
+      "dimension": "reference baseline",
+      "source": [
+        "NOAA reported Earth's 2024 global surface temperature as 1.29 degrees Celsius above its 20th-century average.",
+        "NOAA reported Earth's 2024 global surface temperature as 0.10 degrees Celsius above the 2023 value."
+      ],
+      "values": [
+        "1.29 degrees Celsius",
+        "0.10 degrees Celsius"
+      ],
+      "claim": [
+        [
+          "NOAA put the 2024 global surface temperature at {v} above the 20th-century average.",
+          "Relative to the 20th-century mean, the 2024 global surface temperature was {v} higher according to NOAA."
+        ],
+        [
+          "NOAA put the 2024 global surface temperature at {v} above the 2023 value.",
+          "Relative to 2023, NOAA's 2024 global surface temperature was {v} higher."
+        ]
+      ]
+    },
+    {
+      "id": "gdp",
+      "url": "https://www.bea.gov/news/2025/gross-domestic-product-4th-quarter-and-year-2024-advance-estimate",
+      "dimension": "period and annualization",
+      "source": [
+        "In its advance estimate, BEA reported US real GDP growth of 2.3 percent at an annual rate in the fourth quarter of 2024.",
+        "In its advance estimate, BEA reported US real GDP growth of 2.8 percent for the year 2024 compared with the year 2023."
+      ],
+      "values": [
+        "2.3 percent",
+        "2.8 percent"
+      ],
+      "claim": [
+        [
+          "BEA's advance estimate put annualized US real GDP growth in the fourth quarter of 2024 at {v}.",
+          "For the last quarter of 2024, the advance estimate gave an annualized US real GDP increase of {v}."
+        ],
+        [
+          "BEA's advance estimate put annual US real GDP growth for 2024 relative to 2023 at {v}.",
+          "In the advance release, US real GDP for the full calendar year 2024 was {v} higher than in 2023."
+        ]
+      ]
+    }
+  ]
+}
