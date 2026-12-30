@@ -1,0 +1,27 @@
+name: RIE quantity binding independent audit
+on:
+  push:
+    branches: [rie/quantity-binding-audit-20261230]
+    paths:
+      - '.github/workflows/rie-quantity-binding-audit.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: quantity-binding-fp32
+          path: audit
+          run-id: 52730619693
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          cd audit
+          sha256sum result.json
+          cd ..
+          sed 's@results/result.json@audit/result.json@' audit/manifest.sha256 | sha256sum -c
+          python3 experiments/quantity-binding-20261230/audit.py
