@@ -1,0 +1,38 @@
+name: RIE source-bound quantities
+on:
+  push:
+    branches: [rie/quantity-binding-20261230]
+    paths:
+      - '.github/workflows/rie-quantity-binding.yml'
+      - 'experiments/quantity-binding-20261230/**'
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.2
+          python experiments/quantity-binding-20261230/run.py
+      - name: Pinned public model weights, CPU only
+        run: |
+          mkdir -p model results
+          BASE=https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-mnli-xnli/resolve/704310ca0bb8eb15bca150fc1e11083cd423dd02
+          for f in config.json tokenizer.json; do curl -fL --retry 2 --max-time 120 "$BASE/$f" -o "model/$f"; done
+          curl -fL --retry 2 --max-time 240 "$BASE/onnx/model.onnx" -o model/model.onnx
+          sha256sum model/* > results/model.sha256
+          python -m pip freeze > results/pip.txt
+      - run: |
+          python experiments/quantity-binding-20261230/run.py model results/result.json | tee results/stdout.txt
+          sha256sum experiments/quantity-binding-20261230/* results/result.json > results/manifest.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quantity-binding-fp32
+          path: results/
+          retention-days: 30
