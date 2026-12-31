@@ -1,0 +1,33 @@
+name: RIE external quantitative transfer
+on:
+  push:
+    branches: [rie/equate-transfer-20261231]
+    paths: ['.github/workflows/rie-equate-transfer.yml']
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.2
+          mkdir -p model results
+          curl -fL --retry 2 --max-time 120 https://media.githubusercontent.com/media/AbhilashaRavichander/EQUATE/3f19e77c119940ebcfb4b77d19bbdd82180faa01/ProcessedDatasets/RTE_Quant.jsonl -o /tmp/rte.jsonl
+          echo 'fb4245022b9d3c3b8a3e188c9fdbce33755dca2cfdee438add5aff7b0d98fbaa  /tmp/rte.jsonl' | sha256sum -c
+          BASE=https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-mnli-xnli/resolve/704310ca0bb8eb15bca150fc1e11083cd423dd02
+          for f in config.json tokenizer.json; do curl -fL --retry 2 --max-time 120 "$BASE/$f" -o "model/$f"; done
+          curl -fL --retry 2 --max-time 240 "$BASE/onnx/model.onnx" -o model/model.onnx
+          sha256sum model/* > results/model.sha256
+          python -m pip freeze > results/environment.txt
+          python experiments/equate-transfer-20261231/run.py /tmp/rte.jsonl model results/results.json
+          sha256sum results/results.json > results/results.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: equate-transfer
+          path: results/
+          if-no-files-found: error
