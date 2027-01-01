@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/blaugelbolic-create/research-integrity/blob/main/rie/observation-schema.json",
+  "title": "Research Integrity Engine observation bundle",
+  "description": "Portable, local-first observation records. Semantic provenance and revision invariants are additionally checked by rie.observations.",
+  "type": "object",
+  "required": [
+    "schema",
+    "visibility",
+    "records",
+    "revisions"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "visibility": {
+      "enum": [
+        "private",
+        "public"
+      ]
+    },
+    "publication": {
+      "$ref": "#/$defs/publication"
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1024,
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "revisions": {
+      "type": "array",
+      "maxItems": 4096,
+      "items": {
+        "$ref": "#/$defs/revision"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.:-]{0,95}$"
+    },
+    "time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "nonempty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publication": {
+      "type": "object",
+      "required": [
+        "consent",
+        "redacted_fields"
+      ],
+      "properties": {
+        "consent": {
+          "type": "object",
+          "required": [
+            "informed",
+            "scope",
+            "at"
+          ],
+          "properties": {
+            "informed": {
+              "const": true
+            },
+            "scope": {
+              "$ref": "#/$defs/nonempty"
+            },
+            "at": {
+              "$ref": "#/$defs/time"
+            }
+          },
+          "additionalProperties": false
+        },
+        "redacted_fields": {
+          "type": "array",
+          "uniqueItems": true,
+          "contains": {
+            "const": "quote.text"
+          },
+          "items": {
+            "enum": [
+              "quote.text",
+              "source.uri",
+              "source.locator",
+              "source.sha256",
+              "model.name",
+              "model.revision",
+              "claim",
+              "explanation.text"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "name",
+        "revision"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "revision": {
+          "$ref": "#/$defs/nonempty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "uri",
+        "version",
+        "locator"
+      ],
+      "properties": {
+        "uri": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "version": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "locator": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "explanation": {
+      "type": "object",
+      "required": [
+        "id",
+        "text"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "text": {
+          "$ref": "#/$defs/nonempty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "reproduction_link": {
+      "type": "object",
+      "required": [
+        "record_id",
+        "relation"
+      ],
+      "properties": {
+        "record_id": {
+          "$ref": "#/$defs/id"
+        },
+        "relation": {
+          "enum": [
+            "reproduces",
+            "fails_to_reproduce",
+            "extends",
+            "contradicts"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "created_at",
+        "observed_at",
+        "model",
+        "state",
+        "claim",
+        "quote",
+        "source",
+        "provenance",
+        "competing_explanations",
+        "reproduction_links"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "created_at": {
+          "$ref": "#/$defs/time"
+        },
+        "observed_at": {
+          "$ref": "#/$defs/time"
+        },
+        "model": {
+          "$ref": "#/$defs/model"
+        },
+        "state": {
+          "enum": [
+            "reported",
+            "reproduced",
+            "not_reproduced",
+            "disputed",
+            "unverified"
+          ]
+        },
+        "claim": {
+          "$ref": "#/$defs/nonempty"
+        },
+        "quote": {
+          "type": "object",
+          "required": [
+            "text",
+            "start",
+            "end",
+            "offset_unit",
+            "redacted"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/nonempty"
+            },
+            "start": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "end": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "offset_unit": {
+              "const": "unicode_codepoint"
+            },
+            "redacted": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "provenance": {
+          "type": "object",
+          "required": [
+            "origin_id",
+            "derived_from"
+          ],
+          "properties": {
+            "origin_id": {
+              "$ref": "#/$defs/id"
+            },
+            "derived_from": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/id"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "competing_explanations": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "$ref": "#/$defs/explanation"
+          }
+        },
+        "reproduction_links": {
+          "type": "array",
+          "maxItems": 1024,
+          "items": {
+            "$ref": "#/$defs/reproduction_link"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "revision": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "record_id",
+            "previous_revision",
+            "at",
+            "reviewer",
+            "kind",
+            "target",
+            "decision",
+            "reason"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "record_id": {
+              "$ref": "#/$defs/id"
+            },
+            "previous_revision": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "at": {
+              "$ref": "#/$defs/time"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/nonempty"
+            },
+            "kind": {
+              "const": "review"
+            },
+            "target": {
+              "enum": [
+                "/state",
+                "/claim",
+                "/competing_explanations"
+              ]
+            },
+            "decision": {
+              "enum": [
+                "agree",
+                "challenge",
+                "uncertain"
+              ]
+            },
+            "reason": {
+              "$ref": "#/$defs/nonempty"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "record_id",
+            "previous_revision",
+            "at",
+            "reviewer",
+            "kind",
+            "target",
+            "before",
+            "after",
+            "reason"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "record_id": {
+              "$ref": "#/$defs/id"
+            },
+            "previous_revision": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "at": {
+              "$ref": "#/$defs/time"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/nonempty"
+            },
+            "kind": {
+              "const": "correction"
+            },
+            "target": {
+              "enum": [
+                "/state",
+                "/claim",
+                "/competing_explanations"
+              ]
+            },
+            "before": {},
+            "after": {},
+            "reason": {
+              "$ref": "#/$defs/nonempty"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

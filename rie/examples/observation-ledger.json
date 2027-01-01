@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "visibility": "private",
+  "records": [
+    {
+      "id": "obs-copied",
+      "created_at": "2026-12-08T10:05:00Z",
+      "observed_at": "2026-12-08T10:00:00Z",
+      "model": {
+        "name": "synthetic-model",
+        "revision": "fixture-r1"
+      },
+      "state": "reported",
+      "claim": "Two reports repeat the same source passage.",
+      "quote": {
+        "text": "P holds.",
+        "start": 0,
+        "end": 8,
+        "offset_unit": "unicode_codepoint",
+        "redacted": false
+      },
+      "source": {
+        "uri": "urn:rie:synthetic:primary-report",
+        "version": "1",
+        "locator": "paragraph-1"
+      },
+      "provenance": {
+        "origin_id": "origin-primary",
+        "derived_from": [
+          "obs-primary"
+        ]
+      },
+      "competing_explanations": [
+        {
+          "id": "copy",
+          "text": "The wording was copied from the primary report."
+        },
+        {
+          "id": "independent",
+          "text": "The reports may have reached the same conclusion independently."
+        }
+      ],
+      "reproduction_links": []
+    },
+    {
+      "id": "obs-independent",
+      "created_at": "2026-12-08T11:05:00Z",
+      "observed_at": "2026-12-08T11:00:00Z",
+      "model": {
+        "name": "synthetic-model",
+        "revision": "fixture-r1"
+      },
+      "state": "reproduced",
+      "claim": "A separately sourced test also reports P.",
+      "quote": {
+        "text": "P holds.",
+        "start": 0,
+        "end": 8,
+        "offset_unit": "unicode_codepoint",
+        "redacted": false
+      },
+      "source": {
+        "uri": "urn:rie:synthetic:independent-test",
+        "version": "1",
+        "locator": "result-1"
+      },
+      "provenance": {
+        "origin_id": "origin-independent",
+        "derived_from": []
+      },
+      "competing_explanations": [
+        {
+          "id": "replication",
+          "text": "The test independently reproduces the observation."
+        }
+      ],
+      "reproduction_links": [
+        {
+          "record_id": "obs-primary",
+          "relation": "reproduces"
+        }
+      ]
+    },
+    {
+      "id": "obs-primary",
+      "created_at": "2026-12-08T09:05:00Z",
+      "observed_at": "2026-12-08T09:00:00Z",
+      "model": {
+        "name": "synthetic-model",
+        "revision": "fixture-r1"
+      },
+      "state": "reported",
+      "claim": "The synthetic primary report states P.",
+      "quote": {
+        "text": "P holds.",
+        "start": 0,
+        "end": 8,
+        "offset_unit": "unicode_codepoint",
+        "redacted": false
+      },
+      "source": {
+        "uri": "urn:rie:synthetic:primary-report",
+        "version": "1",
+        "locator": "paragraph-1"
+      },
+      "provenance": {
+        "origin_id": "origin-primary",
+        "derived_from": []
+      },
+      "competing_explanations": [
+        {
+          "id": "source-error",
+          "text": "The primary report may have misread its underlying source."
+        },
+        {
+          "id": "valid-report",
+          "text": "The report may accurately reflect its underlying source."
+        }
+      ],
+      "reproduction_links": []
+    }
+  ],
+  "revisions": [
+    {
+      "id": "review-one",
+      "record_id": "obs-primary",
+      "previous_revision": null,
+      "at": "2026-12-08T12:00:00Z",
+      "reviewer": "local-reviewer-a",
+      "kind": "review",
+      "target": "/state",
+      "decision": "agree",
+      "reason": "The supplied quote matches the synthetic fixture."
+    },
+    {
+      "id": "review-two",
+      "record_id": "obs-primary",
+      "previous_revision": "review-one",
+      "at": "2026-12-08T12:05:00Z",
+      "reviewer": "local-reviewer-b",
+      "kind": "review",
+      "target": "/state",
+      "decision": "challenge",
+      "reason": "The source is synthetic and does not independently establish the claim."
+    }
+  ]
+}
