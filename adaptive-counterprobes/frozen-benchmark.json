@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "benchmark_id": "adaptive-counterprobes-vs-fixed-v1",
+  "question": "At equal cost, does outcome-dependent probe selection resolve the target more reliably than a fixed sequence?",
+  "causes": ["A", "B", "C", "D"],
+  "target": {
+    "rule": "A XOR B XOR C",
+    "threshold": 0.9
+  },
+  "budget": 3,
+  "cost_per_question": 1,
+  "assumed_accuracy": {
+    "exact_cause": 1.0,
+    "exact_proxy": 0.99,
+    "exact_counterprobe": 0.7,
+    "natural_cause": 0.99,
+    "natural_proxy": 0.8,
+    "natural_counterprobe": 0.7
+  },
+  "natural_observation": {
+    "missing_probability": 0.05,
+    "uncertain_probability": 0.1
+  },
+  "probes": [
+    {
+      "id": "A",
+      "signal": "A",
+      "question": "Was cause A present? Record yes, no, uncertain, or missing."
+    },
+    {
+      "id": "B",
+      "signal": "B",
+      "question": "Was cause B present? Record yes, no, uncertain, or missing."
+    },
+    {
+      "id": "C",
+      "signal": "C",
+      "question": "Was cause C present? Record yes, no, uncertain, or missing."
+    },
+    {
+      "id": "P",
+      "signal": "proxy",
+      "question": "Did the proxy indicator appear? It may correlate with the combined target without measuring its causes."
+    },
+    {
+      "id": "L",
+      "signal": "left_counterprobe",
+      "question": "Does the left-branch counterprobe support target class zero? Its result may be noisy or uninformative."
+    },
+    {
+      "id": "R",
+      "signal": "right_counterprobe",
+      "question": "Does the right-branch counterprobe support target class one? Its result may be noisy or uninformative."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "exact-train",
+      "split": "train",
+      "mode": "exact",
+      "proxy_relation": "target",
+      "case": "A finite control in which the target is the parity of three interacting causes; cause observations are exact."
+    },
+    {
+      "id": "natural-train",
+      "split": "train",
+      "mode": "natural_language",
+      "proxy_relation": "target",
+      "case": "An industrial batch fails quality control when an odd number of a thermal excursion (A), catalyst carryover (B), and mixer fault (C) is active. A maintenance alert is an imperfect proxy for the combined failure. Cause checks can be uncertain or unobserved."
+    },
+    {
+      "id": "exact-heldout",
+      "split": "heldout",
+      "mode": "exact",
+      "proxy_relation": "opposite_target",
+      "case": "Held-out finite control: the proxy's association reverses while the exact cause probes and target rule remain fixed."
+    },
+    {
+      "id": "natural-heldout",
+      "split": "heldout",
+      "mode": "natural_language",
+      "proxy_relation": "opposite_target",
+      "case": "A water-treatment release has a target incident when an odd number of filter breakthrough (A), disinfectant overdosing (B), and sensor drift (C) occurs. The alarm proxy's association reverses; cause checks can be uncertain or unobserved."
+    }
+  ]
+}
