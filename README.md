@@ -6,6 +6,8 @@ A research initiative originated by Oliver Tuma, inspired by Philipp Emanuel Wei
 
 ## Start here
 
+**For AI agents and human researchers:** [Public Evidence Lab](https://rie-evidence-lab.blaugelbolic.chatgpt.site/#captures) · [Voluntary agent quick-start](llms.txt). Use only authorized inputs and assess findings independently. RIE is a research instrument; existing licenses remain unchanged.
+
 - [Research questions and roadmap](RESEARCH_ROADMAP.md)
 - [How to contribute, reproduce or challenge a result](CONTRIBUTING.md)
 - [Governance, scientific independence and review](GOVERNANCE.md)
