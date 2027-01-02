@@ -45,6 +45,129 @@ MCP methods: analyze_evidence, compare_versions, choose_evidence_query, compare_
 
 Read SCHEMA.md before using the outputs as research evidence.
 
+## Exact grouped recovery certificates
+
+`python -m rie.exact_recovery` reads one JSON object from standard input and
+prints JSON. For example, from the repository root:
+
+```bash
+printf '%s\n' '{"A":[[1,1],[2,2]],"C":[[1,0],[0,1]],"ell":[1,1]}' |
+  PYTHONPATH=rie/src python -m rie.exact_recovery
+```
+
+The output is `FINITE`, with `radius2` equal to `"1/5"`. To check a saved
+certificate independently of the solver, pass
+`{"instance": <original object>, "certificate": <returned object>}` to the
+same entry point. The verifier checks the equations, pair coverage and maximum,
+not the generator's elimination. A false result means the certificate was not
+accepted. Invalid or over-limit instances raise errors, not partial results.
+
+Inputs are exact JSON integers or strings `"numerator/denominator"` (or
+integer strings); floats, decimal strings, booleans and zero denominators are
+rejected. Values denote exact declared numbers, not measurements with implicit
+precision. `A` has at most 12 rows and 12 columns, `ell` has 1–12 entries,
+`C` is a symmetric **full** positive-definite rational matrix (including
+the vacuous 0-by-0 case), and `epsilon` is nonnegative, default 1. This full
+SPD condition guarantees every retained marginal is SPD and makes the full
+ellipsoidal model well-defined. A group maps a name to zero-based row indices;
+groups may overlap or repeat rows. Unlisted rows cannot be corrupted. With
+groups, supply exactly one of:
+
+* `k`: all sets of at most `k` groups are individually admissible.
+* `patterns`: an explicit nonempty list of individually admissible group-name
+  lists. Every ordered pair, including equal patterns, is compared.
+* `pairs`: an explicit nonempty list of pairs of group-name lists. The output
+  is labeled `restricted_pair_comparison`, **not** a general robust estimator
+  or a minimax guarantee for individual patterns.
+
+Without groups the default is `k=0`. There are at most 8 groups, 64 explicit
+patterns, 4096 pairs, 144 row entries per group, and 64 names per pattern;
+group names have at most 128 characters. Inputs have at most 256 bits per
+integer numerator or denominator; intermediate and certificate rationals
+have at most 4096 bits per numerator or denominator. The CLI accepts at most
+1,000,000 input characters. Limits raise errors rather than silently dropping
+cases. These are conservative computational bounds, not a polynomial-time
+guarantee.
+
+### Model and exact argument
+
+Assume `y=Ax+e+u`, unrestricted real `x`, corruption `u` supported on the
+union of one admissible pattern's groups, and `e^T C^-1 e <= epsilon^2`.
+For two patterns F,G, write R for rows outside their union. The projection of
+the noise ellipsoid to R has covariance `C_RR`, not the R block of `C^-1`.
+For each inclusion-maximal affected-row union, the certificate contains F,G,
+R, and either:
+
+* `w,v,q2` with `A_R^T w=ell`, `A_R v=C_RR w`, and
+  `q2=w^T C_RR w=ell^T v`; or
+* a rational `v` with `A_R v=0`, `ell^T v!=0`, proving
+  `NONIDENTIFIABLE` and unbounded error, even when `epsilon=0`.
+
+For any other feasible weight `w+d`, `A_R^T d=0`, hence
+`d^T C_RR w=0`; its variance differs by `d^T C_RR d >= 0`. Thus `q2` is the
+exact minimum variance, including for singular designs. Conversely, if no
+such weight exists, rational elimination supplies a target-changing null
+direction. `ell=0` gives `q2=0`, including when R is empty. If identifiable
+and `epsilon=0`, `radius2=0`; a target-changing null direction remains
+unbounded regardless of epsilon.
+
+For `R subset R'`, any feasible weight on R can be zero-padded on R' without
+changing its marginal variance. Thus the minimum variance cannot increase
+when rows are added, and estimability is preserved; an unidentifiable R'
+also implies an unidentifiable R. Consequently it suffices to retain unions
+maximal **within the enumerated pair-union family**, not to assume every
+2k-group deletion is admissible. Every omitted union is contained in a
+reported one. The verifier rechecks the supplied witnesses and coverage.
+
+The sharp scalar minimax squared radius is `epsilon^2 * max(q2)` over all
+pair unions. For each observation, the midpoint between the infimum and
+supremum of its feasible scalar target values achieves half their diameter.
+For sharpness, take a maximizing finite case with `q=sqrt(q2)>0`, and set
+`x+ = epsilon*v/q`, `x- = -epsilon*v/q`,
+`e+ = -epsilon*C[:,R]*w/q`, `e- = -e+`. These full noise vectors both have
+ellipsoid norm epsilon and their clean observations agree outside F union G.
+Where only one pattern allows corruption, set the common reported value to
+the other state's clean observation; where both allow it, choose any value.
+The resulting two states have exactly the same observation and target gap
+`2*epsilon*q`. When `q=0`, the target is identically zero; when epsilon is
+zero and a null witness exists, scale the two states as `x+=t*v`, `x-=-t*v`
+and use zero noise to obtain arbitrarily large gaps. The test suite also
+constructs the two states explicitly in a rational example.
+
+### Evidence and limitations
+
+This is a self-contained successor based on current main, not a merge of
+proposal [PR #19](https://github.com/blaugelbolic-create/research-integrity/pull/19)
+at `ce85e5239b1046bb5b66d138204494e8b07ed1ce`. Its floating tolerance can
+classify the target `(1,1+2^-42)` on `A=[[1,1]]` as finite; the exact
+certificate here gives a nonzero null shift. Its correlated-noise,
+singular-design, known/unknown-location and overlapping-group examples are
+regressions here. The proof is conditional on the declared mathematical model,
+not empirical evidence about source behavior or statistical confidence.
+
+Prior work includes Fawzi, Tabuada and Diggavi,
+[arXiv:1205.5073v1](https://arxiv.org/abs/1205.5073v1), on adversarial
+linear-system estimation and control, and Mishra, Shoukry, Karamchandani,
+Diggavi and Tabuada, [arXiv:1504.05566v1](https://arxiv.org/abs/1504.05566v1),
+on optimal guarantees for noisy sparse sensor attacks. Indexed abstracts and
+search excerpts were consulted; direct arXiv retrieval was unavailable.
+Full texts, theorem-by-theorem comparison and an exhaustive literature review
+remain open, so no novelty or priority claim is made. The central remaining
+research blocker is that comparison; the next step is to obtain both versioned
+full texts and compare their hypotheses and exact theorem statements with
+the overlapping-group scalar-functional model.
+
+Reproduction (Python standard library, synthetic public data):
+
+```text
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=rie/src python -m unittest discover -s rie/tests -p 'test_exact_recovery.py' -q
+Ran 9 tests in 0.398s
+OK
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=rie/src python -m unittest discover -s rie/tests -p 'test_*.py' -q
+Ran 38 tests in 0.917s
+OK
+```
+
 ## Original Weidmann tools
 Optional installations, intentionally separate from the core:
 ```bash

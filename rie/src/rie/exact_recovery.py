@@ -167,7 +167,7 @@ def _instance(data):
         left, right = unions[u]
         cases.append({"retained_rows": [i for i in range(m) if i not in u],
                       "left": sorted(left), "right": sorted(right)})
-    return a, c, ell, eps, cases, ("restricted_pair_comparison" if mode == "pairs" else "minimax")
+    return a, c, ell, eps, cases, ("restricted_pair_comparison" if mode == "pairs" else "minimax"), pairs
 
 
 def _case(a, c, ell, base):
@@ -196,7 +196,7 @@ def _case(a, c, ell, base):
 
 
 def certify(data):
-    a, c, ell, eps, cases, scope = _instance(data)
+    a, c, ell, eps, cases, scope, _ = _instance(data)
     cases = [_case(a, c, ell, case) for case in cases]
     if any(case["status"] == "NONIDENTIFIABLE" for case in cases):
         return {"scope": scope, "status": "NONIDENTIFIABLE", "radius2": None, "cases": cases}
@@ -207,19 +207,31 @@ def certify(data):
 
 def verify(data, certificate):
     """Check equations and exhaustive pair-union coverage without solving them."""
-    a, c, ell, eps, expected, scope = _instance(data)
+    a, c, ell, eps, _, scope, pairs = _instance(data)
     if not isinstance(certificate, dict) or certificate.get("scope") != scope:
         return False
     cases = certificate.get("cases")
-    if not isinstance(cases, list) or len(cases) != len(expected):
+    if not isinstance(cases, list) or not 1 <= len(cases) <= len(pairs):
         return False
     nonidentifiable = False
     max_q = Fraction(0)
     try:
-        for case, base in zip(cases, expected):
-            if not isinstance(case, dict) or any(case.get(k) != v for k, v in base.items()):
+        groups = data.get("groups", {})
+        allowed = set(pairs)
+        covered = set()
+        for case in cases:
+            if not isinstance(case, dict) or not isinstance(case["left"], list) or not isinstance(case["right"], list):
                 return False
-            rows = base["retained_rows"]
+            left, right = frozenset(case["left"]), frozenset(case["right"])
+            if (left, right) not in allowed:
+                return False
+            affected = frozenset(i for name in left | right for i in groups[name])
+            if affected in covered:
+                return False
+            covered.add(affected)
+            rows = [i for i in range(len(a)) if i not in affected]
+            if case.get("retained_rows") != rows:
+                return False
             if not isinstance(case["v"], list) or len(case["v"]) != len(ell):
                 return False
             v = [_rat(x, MAX_BITS) for x in case["v"]]
@@ -240,6 +252,11 @@ def verify(data, certificate):
                     return False
                 max_q = max(max_q, q)
             else:
+                return False
+        # Check coverage directly, rather than trusting maximal-union generation.
+        for left, right in pairs:
+            affected = {i for name in left | right for i in groups[name]}
+            if not any(affected <= union for union in covered):
                 return False
         if nonidentifiable:
             return certificate.get("status") == "NONIDENTIFIABLE" and certificate.get("radius2") is None

@@ -113,6 +113,20 @@ class ExactRecoveryTests(unittest.TestCase):
         self.assertEqual(sum(e * e for e in e2), 1)
         self.assertEqual(abs(x1 - x2), 2)
 
+    def test_random_correlated_marginal_against_closed_form(self):
+        rng = random.Random(875)
+        for _ in range(120):
+            c00, c11 = rng.randint(1, 8), rng.randint(1, 8)
+            c01 = rng.randint(-2, 2)
+            if c00 * c11 <= c01 * c01:
+                continue
+            a0, a1, ell = (rng.randint(-2, 2) for _ in range(3))
+            information_numerator = c11*a0*a0 - 2*c01*a0*a1 + c00*a1*a1
+            expected = (F(ell*ell*(c00*c11-c01*c01), information_numerator)
+                        if information_numerator else (F(0) if not ell else None))
+            data = {"A": [[a0], [a1]], "C": [[c00, c01], [c01, c11]], "ell": [ell]}
+            self.check_result(data, expected)
+
     def test_certificate_tampering(self):
         data = {"A": [[1], [1]], "C": [[1, 0], [0, 1]], "ell": [1]}
         original = certify(data)
@@ -126,6 +140,15 @@ class ExactRecoveryTests(unittest.TestCase):
         result = copy.deepcopy(original)
         result["radius2"] = "0"
         self.assertFalse(verify(data, result))
+        data = {"A": [[1], [1], [1]], "C": [[1, 0, 0], [0, 1, 0], [0, 0, 1]],
+                "ell": [1], "groups": {"a": [0], "b": [1], "c": [2]}, "k": 1}
+        result = certify(data)
+        result["cases"].pop()
+        self.assertFalse(verify(data, result))
+        data = {"A": [[1, 1]], "C": [[1]], "ell": [1, 0]}
+        result = certify(data)
+        result["cases"][0]["v"] = ["0", "0"]
+        self.assertFalse(verify(data, result))
 
     def test_reject_uncertain_or_unbounded_inputs(self):
         data = {"A": [[1]], "C": [[1]], "ell": [1]}
@@ -135,6 +158,8 @@ class ExactRecoveryTests(unittest.TestCase):
             {**data, "ell": [True]},
             {**data, "C": [[0]]},
             {**data, "C": [[-1]]},
+            {"A": [[1], [1]], "C": [[1, 2], [2, 1]], "ell": [1]},
+            {"A": [[1], [1]], "C": [[1, 0], [1, 1]], "ell": [1]},
             {**data, "epsilon": -1},
             {**data, "groups": {"g": [0]}},
             {**data, "groups": {"g": [1]}, "k": 1},
