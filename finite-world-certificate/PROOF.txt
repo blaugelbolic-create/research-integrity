@@ -1,0 +1,126 @@
+Consistent finite-world certificates and correlated failures
+============================================================
+
+Question and definitions
+------------------------
+Given finite enumerated worlds W, target T subset W, items i with support
+S_i subset W, and nonempty provenance sets G_i, find a smallest selection C.
+The intersection I(C) = intersection of S_i over i in C, with I(empty) = W.
+It is inconsistent if I(C) is empty, insufficient if I(C) contains a
+non-target world, and valid otherwise. A robust selection is valid both
+before and after deletion of all items containing any one group g. Items may
+have several groups: deleting any one removes the entire item. This is a
+specified failure model, not an independence or probability assumption.
+
+The output witness is the first surviving world in input order; an insufficient
+selection additionally reports the first surviving non-target world. This is
+a deterministic minimal counterexample under that order, not a smaller world
+under some unprovided structure. Inconsistency reports a deterministic
+inclusion-minimal inconsistent core, not necessarily a minimum-size core.
+An optimum reports a failing classification after each item is removed, with
+the failing group if needed. These are local indispensability witnesses;
+global minimum cardinality follows from the exact search below.
+
+Exact reduction and proof
+-------------------------
+Let B = W \ T and E_i = W \ S_i. Every valid C has some witness w in T
+contained in every S_i, so only items satisfying w can belong to C. Moreover,
+I(C) contains no world of B exactly when union(E_i for i in C) covers B.
+Conversely, any cover by items satisfying w has w in its intersection and
+contains no non-target world. Thus minimizing the cover for each w in T,
+then minimizing over w, gives exactly the smallest consistent certificate.
+With no target world there is no solution; if W is nonempty and B empty, the
+empty selection is optimal. The empty universe is inconsistent even for the
+empty selection.
+
+For robust certificates, a valid baseline witness w survives every deletion,
+because deletion only removes intersection constraints. For each x in B and
+each scenario d in {baseline} union all declared groups, create an obligation
+(x,d). An item satisfying w covers (x,d) iff x is not in S_i and either d
+is baseline or d is not in G_i. A cover of all obligations is equivalent to
+validity in every scenario: w remains a witness, and each bad x is excluded
+in each scenario. Conversely, every robust selection satisfies these
+obligations and has a baseline witness. Minimize over w as above. Declared
+groups with no selected items merely repeat the baseline check.
+
+For an already valid C, deletion checks change the conclusion exactly when
+some x in B has all its selected excluders in the deleted group: there exists
+g such that g belongs to G_i for every selected i with x not in S_i. The set
+of these excluders is nonempty by baseline validity. For single-membership
+groups this means that, for some x, all excluders share one origin; overlapping
+memberships use the intersection of their group sets. This per-world condition,
+not the number of items or of group labels, is decisive. For example, two
+copies from one wire can exclude the same bad world and be valid but fragile.
+Even two distinct groups can be fragile when one excludes only f1 and the
+other only f2. Conversely, if every world is a target, zero items are robust.
+
+The solver encodes obligations as integer bitsets, branches on an uncovered
+obligation, and considers every item that covers it. It prunes only when a
+cardinality lower bound exceeds the incumbent, keeping equal-size branches to
+obtain the lexicographically first optimum. The independent test oracle instead
+enumerates subsets in cardinality/lexicographic order, directly intersects
+supports, and checks each group deletion, with no witness/cover reduction.
+
+Complexity and literal restriction
+----------------------------------
+The decision problem is NP-complete for explicit finite inputs: membership
+in NP follows by intersecting supports; for NP-hardness reduce set cover on U
+to W = {t} union U, T = {t}, with each set A represented by support W \ A
+and an arbitrary group. All items retain t, and selecting at most k items is
+valid exactly when their sets cover U. Robust search is also exponential in
+general: duplicating each set with one copy in group A and one in group B
+makes a robust solution of size at most 2k equivalent to a cover of size at
+most k (each surviving group must independently cover U). This establishes
+NP-completeness for robust decision as well. The solver is exact, not a
+polynomial-time or bounded-resource guarantee.
+
+For W = {00,01,10,11}, target W minus one specified pair, and evidence
+restricted to single literals p, not-p, q, not-q, any feasible certificate
+must exclude that pair. At least one selected literal already excludes it.
+That single literal retains two worlds, all targets, so one item suffices.
+There is no zero-item certificate because the excluded pair exists. This does
+not apply to conjunction-valued items, other targets, multiple bad pairs, or
+the robust problem. Tests exhaust all subsets of the four literal items for
+each excluded pair.
+
+Reproduction (repository root)
+------------------------------
+  PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s finite-world-certificate -p 'test_*.py' -v
+  printf '%s\n' '{"worlds":["t","f"],"target":["t"],"items":[{"id":"a","support":["t"],"groups":["wire"]},{"id":"b","support":["t"],"groups":["wire"]},{"id":"c","support":["t"],"groups":["other"]}],"selection":["a","b"]}' | python finite-world-certificate/certificates.py
+
+The actual JSON entry point reads stdin and emits the selection audit and both
+minimum solutions. It rejects missing group information rather than silently
+assuming independence. Omit selection to audit all items; a null solution
+means no certificate exists within the supplied model. World and support names
+and group memberships are explicit lists of unique nonempty strings; items
+have unique IDs. Target and supports must be subsets of worlds. Both sets and
+worlds may be empty; every item must have at least one group.
+
+Evidence and limits
+-------------------
+The independent oracle checks 500 fixed-seed synthetic models (seed 160116),
+both objectives and every subset's fragile-world characterization, plus
+contradiction, repeated evidence, overlapping groups, ties, disjoint supports,
+empty/incomplete descriptions and actual CLI cases. These checks complement
+the mathematical proof; they do not prove Python correct for arbitrary inputs.
+No network datasets, model calls, or probabilistic source claims are involved.
+World completeness, source reliability, group assignment and missing common
+causes are not inferred: an omitted world or unknown shared provenance can
+invalidate a real-world conclusion. The hard remaining blocker for external
+application is a justified complete world model and failure-group inventory;
+next, independently elicit and audit those inputs for a bounded real task
+before treating any certificate as evidence about that task.
+
+Local prior sources inspected at repository base a74c24c8d0f79f39b2abf44d0b94ca5f26decbc1:
+feedback/2026-12-08-literature-causal-provenance.md is a dated, non-exhaustive
+literature screen; it cites de Kleer, "An assumption-based TMS" (1986),
+DOI 10.1016/0004-3702(86)90080-9, on alternative assumption sets. The actual
+paper and current literature were not retrieved under the no-external-calls
+constraint. weidmann-behavior/certificate_transfer.py concerns rule traces
+and frozen model diagnostics, not the finite-world theorem above.
+research-context/build.py pins public Lean revision
+58ae95b6f96af6f7955a19b6ef8699cb4f520ec0, but its source-linked dossier
+and pinned Lean sources are not present locally and concern a different
+source graph; they were not treated as proof. The issue's two-proposition
+audit is context, not independently recovered evidence. No claim of novelty,
+publication readiness, or real LLM accuracy is made.

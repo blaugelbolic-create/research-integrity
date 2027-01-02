@@ -69,6 +69,15 @@ class CertificatesTest(unittest.TestCase):
         self.assertIsNone(model.minimum())
         self.assertIsNone(model.minimum(True))
 
+    def test_group_count_is_not_coverage(self):
+        data = {"worlds": ["t", "f1", "f2"], "target": ["t"], "items": [
+            item("a", ["t", "f2"], "A"), item("b", ["t", "f1"], "B")]}
+        model = Model(data)
+        self.assertEqual(model.classify(["a", "b"])["status"], "valid")
+        self.assertFalse(model.audit(["a", "b"])["robust"])
+        self.assertEqual(model.audit(["a", "b"])["deleted_groups"]["A"]["counterexample"], "f1")
+        self.assertIsNone(model.minimum(True))
+
     def test_empty_and_incomplete_models(self):
         for data, expected in [
             ({"worlds": [], "target": [], "items": []}, None),
@@ -112,6 +121,19 @@ class CertificatesTest(unittest.TestCase):
                 if not entry["groups"]:
                     entry["groups"] = [rng.choice(groups)]
             model = Model(data)
+            for mask in range(1 << len(data["items"])):
+                selected = [entry for i, entry in enumerate(data["items"]) if mask & (1 << i)]
+                audit = model.audit([entry["id"] for entry in selected])
+                survivors = set(worlds)
+                for entry in selected:
+                    survivors &= set(entry["support"])
+                baseline = bool(survivors) and survivors <= set(data["target"])
+                if baseline:
+                    fragile = any(
+                        all(w in entry["support"] or group in entry["groups"] for entry in selected)
+                        for w in set(worlds) - set(data["target"]) for group in model.groups
+                    )
+                    self.assertEqual(audit["robust"], not fragile)
             for robust in (False, True):
                 with self.subTest(case=case, robust=robust):
                     actual = model.minimum(robust)
