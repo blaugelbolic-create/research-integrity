@@ -39,11 +39,17 @@ MCP methods: analyze_evidence, compare_versions, choose_evidence_query, compare_
 - Alternative inclusion-minimal supports (facts AND rules), minimal deletion sets hitting every support, shared declared provenance roots, unknown origins.
 - Version regression for statuses, proof alternatives, source versions, item content and origin changes. Explicit scope matching prevents silent cross-scope comparison.
 - Exact minimax planning over a finite **explicitly declared** set of countermodels and positive integer query costs. Stop when all remaining models agree, not when every unknown is resolved. No promise of completeness of supplied alternatives.
+- Target recovery under arbitrary errors on explicit, possibly overlapping provenance groups; exact indistinguishability witnesses, minimum-cost observation design, and a grouped linear/ellipsoidal minimax bound. See [adversarial provenance](adversarial-provenance.md); this is a separate model, not an automatic extension of evidence-source counts.
 - Matched recorded-response evaluation separating correct invariance, invariant errors and correct evidence sensitivity.
 - A combined research review with open obligations and a source-linked, curated literature/experiment registry.
 - Bounded input sizes and computations; failures are errors, never silently truncated complete proofs.
 
 Read SCHEMA.md before using the outputs as research evidence.
+
+The target-aware API is available from `rie.adversarial` (`World`,
+`audit_worlds`, `minimum_cost_observation_design`,
+`minimum_cost_hitting_set`, and `linear_minimax_target_error`). It uses only
+the Python standard library; see the linked note for assumptions and examples.
 
 ## Original Weidmann tools
 Optional installations, intentionally separate from the core:
