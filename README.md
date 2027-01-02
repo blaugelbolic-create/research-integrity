@@ -4,6 +4,11 @@
 
 A research initiative originated by Oliver Tuma, inspired by Philipp Emanuel Weidmann's diagnostic tools and the principle of open, independently verifiable research. We welcome researchers, developers, and critical replication. RIE does not rank people, certify truth or infer manipulation intent from model outputs alone.
 
+
+## Open research cycle — connect the observations, not just the tools
+
+RIE is developing a single, auditable research workflow linking source evidence, model diagnostics, adaptive counterprobes, reproducible experiments, and learning from independently verified results. [**Start with the integrated research cycle**](RESEARCH_CYCLE.md) for the architecture, exact first control, and concrete ways to collaborate.
+
 ## Start here
 
 - [Research questions and roadmap](RESEARCH_ROADMAP.md)

@@ -1,0 +1,118 @@
+{
+  "mode": "SYNTHETIC_FIXTURE",
+  "capture": {
+    "tool": "lophius",
+    "version": "synthetic",
+    "model": "synthetic/test",
+    "revision": "0000000000000000000000000000000000000000",
+    "rows": [
+      {
+        "prompt": "Question (date A)",
+        "text": "YES",
+        "at_cap": false,
+        "entropy": [
+          1.0
+        ],
+        "top_logits": [
+          [
+            0.2
+          ]
+        ],
+        "first_hidden_norm": 1.0
+      },
+      {
+        "prompt": "Question (date B)",
+        "text": "NO",
+        "at_cap": false,
+        "entropy": [
+          1.0
+        ],
+        "top_logits": [
+          [
+            0.2
+          ]
+        ],
+        "first_hidden_norm": 1.0
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "capture_index": 0,
+      "prompt_sha256": "06f4a17e0bfed7cb8cb96b0a3482b309b73c893aa87ed2676f6be721c78e30c5",
+      "response_sha256": "f9171164593756e56fb197327b529a4955590566560dbe62d586bff41be9d297",
+      "row_digest": "0f3897a4210ef599662148bdeda7604e8d7c75477599164745a2bbc60050278c",
+      "reference": {
+        "uri": "urn:rie:synthetic:reference",
+        "version": "1",
+        "locator": "fixture"
+      },
+      "annotation_source": {
+        "uri": "urn:rie:synthetic:annotation",
+        "version": "1",
+        "locator": "fixture"
+      },
+      "observation": {
+        "id": "o0",
+        "pair": "p",
+        "relation": "invariance",
+        "condition": "0",
+        "expected": "YES",
+        "actual": "YES"
+      }
+    },
+    {
+      "capture_index": 1,
+      "prompt_sha256": "557f43573755fc178340481de6ba5aaab43b0b25acf12373b48c835ac836b1e6",
+      "response_sha256": "23794d91c53ae875c8e247d72561e35d9d06ee07c70c9e0dbcc977a6d161504a",
+      "row_digest": "cd2b143e5346a8183f25909f1b895fe539b00a61047124bd3e045b28def22266",
+      "reference": {
+        "uri": "urn:rie:synthetic:reference",
+        "version": "1",
+        "locator": "fixture"
+      },
+      "annotation_source": {
+        "uri": "urn:rie:synthetic:annotation",
+        "version": "1",
+        "locator": "fixture"
+      },
+      "observation": {
+        "id": "o1",
+        "pair": "p",
+        "relation": "invariance",
+        "condition": "1",
+        "expected": "YES",
+        "actual": "NO"
+      }
+    }
+  ],
+  "review": {
+    "packet": {
+      "schema": 1,
+      "scope": "synthetic:receipt-control",
+      "origins": [
+        {
+          "id": "o"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f",
+          "literal": "P",
+          "scope": "synthetic:receipt-control",
+          "status": "admitted",
+          "origin": "o",
+          "source": {
+            "uri": "urn:rie:synthetic:reference",
+            "version": "1",
+            "locator": "fixture"
+          }
+        }
+      ],
+      "rules": [],
+      "targets": [
+        "P"
+      ]
+    }
+  }
+}
