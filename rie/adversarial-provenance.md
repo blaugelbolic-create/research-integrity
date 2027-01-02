@@ -55,10 +55,11 @@ columns and 10,000,000 dimension-cubed work across failure-pattern cases (so
 the effective dimension is the smaller of 256 and
 `floor((10,000,000 / pattern_pairs) ** (1/3))`). Exact optimization has a
 default 250,000-node and 5,000,000 counted-work limit; reaching either returns
-`LIMIT`, never a false optimality claim. The work counter covers constraint
-reduction, per-node constraint scans, and branch choices, not wall-clock time.
-Pass
-`node_limit=None` only when an unbounded exact search is intended. An empty
+`LIMIT`, never a false optimality claim. The search work counter covers
+per-node constraint scans and branch choices, not wall-clock time.
+Preprocessing and constraint-reduction size limits raise `ValueError` before
+search. Passing `node_limit=None` disables only the node cap; the work cap
+still applies. A `LIMIT` result may have no incumbent selection. An empty
 discriminator constraint is reported as `IMPOSSIBLE`.
 
 ### Falsifying simple criteria
