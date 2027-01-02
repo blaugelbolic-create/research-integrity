@@ -148,10 +148,10 @@ def _instance(data):
             patterns = sorted(set(pattern(p) for p in raw), key=lambda x: tuple(sorted(x)))
         else:
             k = data.get("k", 0)
-            if type(k) is not int or not 0 <= k <= len(groups):
+            if type(k) is not int or k < 0 or k.bit_length() > MAX_INPUT_BITS:
                 raise ValueError("invalid failure budget")
             names = sorted(groups)
-            patterns = [frozenset(p) for size in range(k + 1)
+            patterns = [frozenset(p) for size in range(min(k, len(names)) + 1)
                         for p in itertools.combinations(names, size)]
         if len(patterns) ** 2 > MAX_PAIRS:
             raise ValueError("pair enumeration limit exceeded")

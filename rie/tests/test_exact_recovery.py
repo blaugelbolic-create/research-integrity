@@ -76,6 +76,7 @@ class ExactRecoveryTests(unittest.TestCase):
         restricted = {**data, "pairs": [[["a"], ["a"]]]}
         self.check_result(restricted, F(1), "restricted_pair_comparison")
         self.check_result({**data, "k": 1}, None)
+        self.assertEqual(certify({**data, "k": 100}), certify({**data, "k": 3}))
 
     def test_exhaustive_small_designs_and_independent_pair_enumeration(self):
         rows = list(itertools.product((-1, 0, 1), repeat=2))
