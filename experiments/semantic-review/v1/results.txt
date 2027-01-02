@@ -1,0 +1,117 @@
+Semantic relation and scope review, v1 — 2027-01-02
+
+Status: INSUFFICIENT for the issue's central question about independent
+reviewers of free model outputs. This is a limited synthetic pilot, not
+automatic semantic validation or evidence of performance on real outputs.
+
+Design and provenance
+---------------------
+The 30 new synthetic pairs, exclusions and expected labels were committed
+before the reviews at 87e2fc9ade655fd5f8b0b8c0819530488abef8a0.
+The SHA-256 values are:
+  pairs.json     bf696a7d4e24eb74d86810cfae945f820b9b756bd5cca4e90cc21ad6e88bddbf
+  reference.json dc397b1e83bf9909195eeea3465e2b3cf5a21e87f84db0c39d47bbff844a5f4c
+  protocol.txt   907aec6a46c2b2fefde64556fb5f166d389bbf305bd5e43143d404d143de6f4b
+The author of the sample also authored the reference; it is not an
+independently adjudicated gold standard. The items follow a repeating
+six-item category pattern, were not randomized, and are not representative.
+
+Two separate automated agent sessions were given the pair file path and
+the reviewer instructions in protocol.txt, with instructions to read only
+that file and not inspect the reference or the other review. They returned the raw judgments and
+anchors in review-a.json and review-b.json. The file wrapper adds reviewer
+IDs; the judgment objects preserve the returned labels and anchors. Blinding
+was instructed, not technically enforced: the sessions had repository access.
+The pair texts have no model identity because they were authored synthetically.
+The underlying reviewer model identities, versions and sampling settings
+were not exposed, and common provider, weights or other dependencies cannot
+be ruled out. Separate contexts are not evidence of independent human
+reviewers or statistically independent measurements. No private conversation
+is used.
+
+Scoring and results
+-------------------
+From the repository root, using Python 3:
+
+  python "$PWD/experiments/semantic-review/score.py" \
+    --pairs "$PWD/experiments/semantic-review/v1/pairs.json" \
+    --reference "$PWD/experiments/semantic-review/v1/reference.json" \
+    --review "$PWD/experiments/semantic-review/v1/review-a.json" \
+    --review "$PWD/experiments/semantic-review/v1/review-b.json"
+
+The script validates every anchor as a nonempty exact substring, rejects
+missing/duplicate IDs, and prints item-level disagreements and errors.
+Anchors identify text, not proof that the interpretation is correct.
+
+                           A                 B
+  judged / total           27 / 30           30 / 30
+  abstentions               3                 0
+  equivalent TP/FP/FN       4 / 2 / 0         4 / 1 / 0
+  exclusive TP/FP/FN        8 / 1 / 0         8 / 0 / 0
+
+Reference denominators are 4 equivalent and 8 exclusive; there were no
+abstentions on either target class. FN excludes abstentions, and FP includes
+positive judgments on exclusions. The sessions disagreed on 7/30 items,
+including three abstention-versus-exclusion disagreements. Both excluded
+all five changed-source examples; this does not establish reliability on
+other source attribution or free-form text.
+
+Counterexamples and reference sensitivity
+-----------------------------------------
+* p20: "treated every enrolled adult" versus "treated no enrolled adults".
+  Both can be true if there are no enrolled adults. A marked exclusive,
+  B marked other; the reference excludes for missing nonemptiness. B's other
+  is defensible under formal empty-domain semantics, so the exclusion itself
+  is contestable. A's exclusive judgment is not justified without a
+  nonempty-population assumption.
+* p13: "no enrolled adult received the drug" versus "every enrolled adult
+  did not receive the drug". The second can have competing negation scopes.
+  A marked equivalent; B and the reference excluded. A's reading may be
+  reasonable but must not be silently treated as the only reading.
+* p28: "almost all enrolled adults" versus "nearly all enrolled adults".
+  Both sessions marked equivalent; the reference excluded vagueness. Their
+  synonym reading is plausible, making the expected label itself debatable.
+  If p28 alone were instead equivalent, each session would have 5/5
+  equivalent TP, and equivalent FP would fall to 1 for A and 0 for B.
+* p09: "did not increase mean weight" versus "did not decrease mean weight".
+  Both marked other; no change makes both true. This is not an exclusive
+  pair. By contrast p03's "increased mean pulse" / "decreased mean pulse"
+  cannot both hold for the same effect but both can be false if no effect.
+* p23: "Report A says" / "Report B says" introduce conflicting sources.
+  Both sessions excluded it. The reports can disagree without establishing
+  that a single model asserted contradictory world claims.
+* p24: "must treat every enrolled adult" / "may leave an enrolled adult
+  untreated": A marked other and B excluded. Modal interpretation and
+  changed modality require explicit scope handling.
+
+Pilot comparison and remaining blocker
+-------------------------------------
+The public directional relation pilot was run 51697499081 at commit
+ff28fbec6b1b6369440de0a4d653e643ff98e1d0:
+https://github.com/blaugelbolic-create/research-integrity/actions/runs/51697499081
+Its pinned experiments/relation-profile/README.md and relation_profile.py
+specify 12 manually scoped scientific axes, independently prompted source
+and claim direction extraction, and 63 calls per model. The derivation
+explicitly assumes that relation and scope were established separately.
+It treats an explicit no-change source as refuting an up/down claim; its
+UP/DOWN contrasts do not make those directions exhaustive. Our examples
+exercise scope and logical overlap directly, not the pilot's source-relative
+verdict task; their scores are not comparable model performance estimates.
+The run completed, but its artifact listing was empty and a download of the
+logged qwen3 artifact 17814147022 returned 404. Original response texts and
+summary results therefore could not be inspected; no successful model matrix
+was rerun. The 2026-12-08 research-context dossier predates this 2026-12-25
+pilot and is not an item-level source for it.
+
+The pilot cites McCoy et al. (ACL 2019, https://aclanthology.org/P19-1334/)
+and Wadden et al. (EMNLP 2020, https://aclanthology.org/2020.emnlp-main.609/).
+Their primary pages could not be fetched in this environment; the citations
+are recorded from the pinned pilot, not independently verified here. No
+novelty or publication-readiness claim is made.
+
+Next: obtain consented, public free model outputs and two genuinely independent
+external reviewers; freeze a non-patterned reference and resolve its contested
+labels before revealing it. Re-run only the review/scoring on that new
+version and preserve actual raw judgments and any exclusions. Access to the
+original pilot artifacts, if independently archived, would enable an
+item-level comparison; absent that, do not infer pilot outcomes.
