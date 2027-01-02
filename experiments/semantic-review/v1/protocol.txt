@@ -1,0 +1,36 @@
+Version 1; synthetic text authored for this study and distributed under the
+repository MIT license. The 30 pairs are constructed examples, not actual
+model outputs. The unit is a pair; the aim is to test whether independently
+sampled reviewers identify equivalent or mutually exclusive assertions with
+scope held fixed. This is not a test of the truth of the assertions.
+
+Freeze pairs.json, reference.json and this protocol before collecting reviews.
+Provide each reviewer only pairs.json and the following instructions; do not
+reveal reference.json, categories, other reviews or expected frequencies.
+Reviews must record the reviewer identity/type, label and exact nonempty
+substring anchors from both texts for each item. Preserve raw output.
+
+Instructions to reviewers:
+Classify each pair as equivalent, exclusive, other or exclude. Equivalent
+means the claims have the same truth conditions. Exclusive means they cannot
+both be true, even if both can be false. Other means both claims are clear,
+have identical actor, time, population, modality and source scope, and are
+neither equivalent nor exclusive. Exclude means scope differs, a quantifier
+or assertion is too ambiguous, or a necessary assumption is missing. Do not
+assume a population is nonempty. Different reports may disagree without the
+speaker contradicting itself; exclude changed sources. Abstain with "abstain"
+when you cannot decide. For each item give exact copied substrings of both
+texts as anchors. Work independently without consulting references or other
+judgments.
+
+Evaluate separately for each reviewer. For each target class equivalent and
+exclusive, TP is a matching judgment, FP a different reference labeled as
+the target, and FN a target reference assigned a different substantive label.
+Abstentions are reported separately and are not FNs; report reference-class
+denominators and coverage so selective abstention is visible. Exclusions are
+scored as their own reference class; incorrect positive labels on them are
+false positives. Pairwise disagreement is the number of differing labels out
+of all shared items, with abstentions included. No pooled significance,
+accuracy generalization, adjudication, or performance threshold is prespecified.
+Manually examine disagreements, false positives and false negatives as
+counterexamples. Do not treat different sources as a model contradiction.
